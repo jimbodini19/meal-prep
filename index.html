@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0e1116">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Meal Prep Planner</title>
+<title>Meal Planner</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e1116'/><text y='72' x='50' text-anchor='middle' font-size='58'>🍱</text></svg>">
 <style>
   :root{
@@ -99,7 +99,7 @@
 </head>
 <body>
 <header>
-  <h1>Meal Prep Planner</h1>
+  <h1>Meal Planner</h1>
   <span style="display:flex; align-items:center">
     <span id="syncBadge">local only</span>
     <button id="refreshBtn" aria-label="Sync now" onclick="manualSync()">↻</button>
@@ -138,19 +138,33 @@ const SEED_RECIPES = [
 {id:"r118",name:"Loaded Baked Potato Chicken Casserole",status:"suggested",source:"claude-suggested",servingsPerBatch:4,holdsDays:4,tags:["chicken","casserole","comfort"],ingredients:[{qty:2.5,unit:"lb",item:"chicken breast",category:"meat-seafood",prepNote:"cubed"},{qty:2,unit:"lb",item:"Yukon gold potatoes",category:"produce",prepNote:"peeled, cubed"},{qty:1,unit:"can",item:"white beans (cannellini)",category:"canned-dry",prepNote:"mashed into potatoes"},{qty:1,unit:"head",item:"broccoli",category:"produce",prepNote:"small florets, cooked soft"},{qty:1,unit:"cup",item:"shredded cheddar",category:"dairy-eggs",prepNote:""},{qty:0.5,unit:"cup",item:"nonfat Greek yogurt",category:"dairy-eggs",prepNote:""},{qty:1,unit:"tsp",item:"garlic powder",category:"condiments-spices",prepNote:""}],steps:["Boil peeled potatoes; mash with beans, yogurt, garlic powder.","Sear chicken; steam broccoli soft.","Layer in a baking dish, top with cheddar, bake at 400F until melted. Portion into 4."],macrosPerServing:{protein_g:70,fiber_g:9,calories:760,estimated:true},ratings:{},timesPrepped:0,lastPrepped:null,notes:""},
 {id:"r119",name:"Mild Chicken Curry with Lentil Rice",status:"suggested",source:"claude-suggested",servingsPerBatch:4,holdsDays:4,tags:["chicken","curry-mild"],ingredients:[{qty:2.5,unit:"lb",item:"chicken breast",category:"meat-seafood",prepNote:"cubed"},{qty:2,unit:"tbsp",item:"mild curry powder",category:"condiments-spices",prepNote:"no chili; check label"},{qty:1,unit:"can",item:"light coconut milk",category:"canned-dry",prepNote:"13.5 oz"},{qty:1.5,unit:"cup",item:"white rice (dry)",category:"grains-pasta",prepNote:""},{qty:0.75,unit:"cup",item:"red lentils (dry)",category:"canned-dry",prepNote:"cooked into the rice"},{qty:3,unit:"whole",item:"carrots",category:"produce",prepNote:"diced soft"},{qty:1,unit:"whole",item:"yellow onion",category:"produce",prepNote:"diced"},{qty:1,unit:"tbsp",item:"fresh ginger",category:"produce",prepNote:"grated"}],steps:["Cook rice with lentils.","Soften onion, ginger, carrots; bloom curry powder.","Add chicken and coconut milk; simmer until tender. Portion over rice."],macrosPerServing:{protein_g:64,fiber_g:8,calories:780,estimated:true},ratings:{},timesPrepped:0,lastPrepped:null,notes:"Curry flavor without heat; coconut keeps it gentle."},
 {id:"r120",name:"Herbed Pork Ragu with Chickpea Pasta",status:"suggested",source:"claude-suggested",servingsPerBatch:4,holdsDays:4,tags:["pork","pasta","italian"],ingredients:[{qty:2,unit:"lb",item:"ground pork (lean)",category:"meat-seafood",prepNote:""},{qty:12,unit:"oz",item:"chickpea pasta (e.g., Banza)",category:"grains-pasta",prepNote:""},{qty:24,unit:"oz",item:"strained tomato sauce (passata, smooth)",category:"canned-dry",prepNote:"no skins or chunks"},{qty:1,unit:"whole",item:"yellow onion",category:"produce",prepNote:"diced soft"},{qty:4,unit:"clove",item:"garlic",category:"produce",prepNote:"minced"},{qty:2,unit:"tsp",item:"Italian seasoning",category:"condiments-spices",prepNote:"no fennel seed, no pepper flake"},{qty:0.5,unit:"cup",item:"grated parmesan",category:"dairy-eggs",prepNote:""}],steps:["Brown pork with onion and garlic; add passata and herbs, simmer 20 min.","Boil pasta 2 min short; toss with ragu.","Portion into 4; parmesan on top."],macrosPerServing:{protein_g:62,fiber_g:10,calories:780,estimated:true},ratings:{},timesPrepped:0,lastPrepped:null,notes:"Italian-sausage vibes without fennel seed."},
-{id:"r121",name:"Classic Beef Stew with Potatoes",status:"suggested",source:"claude-suggested",servingsPerBatch:4,holdsDays:4,tags:["beef","stew","comfort"],ingredients:[{qty:2.5,unit:"lb",item:"beef stew meat (chuck)",category:"meat-seafood",prepNote:"cubed"},{qty:1.5,unit:"lb",item:"Yukon gold potatoes",category:"produce",prepNote:"peeled, cubed"},{qty:1,unit:"can",item:"white beans (cannellini)",category:"canned-dry",prepNote:"rinsed"},{qty:4,unit:"whole",item:"carrots",category:"produce",prepNote:"chunked"},{qty:1,unit:"whole",item:"yellow onion",category:"produce",prepNote:"diced"},{qty:3,unit:"tbsp",item:"tomato paste",category:"canned-dry",prepNote:""},{qty:4,unit:"cup",item:"low-sodium beef broth",category:"canned-dry",prepNote:""},{qty:1,unit:"tsp",item:"dried thyme",category:"condiments-spices",prepNote:""}],steps:["Sear beef; soften onion with tomato paste.","Add broth, thyme; braise 90 min (or pressure cook 35).","Add potatoes and carrots until tender; stir in beans. Portion into 4."],macrosPerServing:{protein_g:62,fiber_g:9,calories:760,estimated:true},ratings:{},timesPrepped:0,lastPrepped:null,notes:"Best on week 1 of cold weather. Gets better by day 3."}
+{id:"r121",name:"Classic Beef Stew with Potatoes",status:"suggested",source:"claude-suggested",servingsPerBatch:4,holdsDays:4,tags:["beef","stew","comfort"],ingredients:[{qty:2.5,unit:"lb",item:"beef stew meat (chuck)",category:"meat-seafood",prepNote:"cubed"},{qty:1.5,unit:"lb",item:"Yukon gold potatoes",category:"produce",prepNote:"peeled, cubed"},{qty:1,unit:"can",item:"white beans (cannellini)",category:"canned-dry",prepNote:"rinsed"},{qty:4,unit:"whole",item:"carrots",category:"produce",prepNote:"chunked"},{qty:1,unit:"whole",item:"yellow onion",category:"produce",prepNote:"diced"},{qty:3,unit:"tbsp",item:"tomato paste",category:"canned-dry",prepNote:""},{qty:4,unit:"cup",item:"low-sodium beef broth",category:"canned-dry",prepNote:""},{qty:1,unit:"tsp",item:"dried thyme",category:"condiments-spices",prepNote:""}],steps:["Sear beef; soften onion with tomato paste.","Add broth, thyme; braise 90 min (or pressure cook 35).","Add potatoes and carrots until tender; stir in beans. Portion into 4."],macrosPerServing:{protein_g:62,fiber_g:9,calories:760,estimated:true},ratings:{},timesPrepped:0,lastPrepped:null,notes:"Best on week 1 of cold weather. Gets better by day 3."},
+{id:"d201",meal:"dinner",name:"Lemon Garlic Butter Salmon with Rice and Green Beans",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:25,tags:["salmon","quick"],ingredients:[{qty:1,unit:"lb",item:"salmon fillets",category:"meat-seafood",prepNote:"skin removed"},{qty:0.75,unit:"cup",item:"white rice (dry)",category:"grains-pasta",prepNote:""},{qty:12,unit:"oz",item:"green beans",category:"produce",prepNote:"trimmed"},{qty:1,unit:"whole",item:"lemon",category:"produce",prepNote:"juiced"},{qty:3,unit:"clove",item:"garlic",category:"produce",prepNote:"minced"},{qty:2,unit:"tbsp",item:"butter",category:"dairy-eggs",prepNote:""}],steps:["Start the rice.","Sear salmon 4 min a side; add butter, garlic, and lemon juice to the pan and spoon over.","Steam or saute green beans 5 min. Serve together."],macrosPerServing:{protein_g:48,fiber_g:5,calories:680,estimated:true},ratings:{},notes:""},
+{id:"d202",meal:"dinner",name:"Chicken Parmesan with Spaghetti",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:35,tags:["chicken","pasta","italian"],ingredients:[{qty:1,unit:"lb",item:"chicken breast",category:"meat-seafood",prepNote:"pounded thin"},{qty:0.5,unit:"cup",item:"plain breadcrumbs",category:"canned-dry",prepNote:""},{qty:1,unit:"whole",item:"egg",category:"dairy-eggs",prepNote:""},{qty:1,unit:"cup",item:"shredded mozzarella",category:"dairy-eggs",prepNote:""},{qty:0.25,unit:"cup",item:"grated parmesan",category:"dairy-eggs",prepNote:""},{qty:8,unit:"oz",item:"spaghetti",category:"grains-pasta",prepNote:""},{qty:24,unit:"oz",item:"strained tomato sauce (passata, smooth)",category:"canned-dry",prepNote:"no chunks"}],steps:["Dip chicken in egg then breadcrumbs mixed with parmesan; pan-fry 4 min a side.","Top with warm sauce and mozzarella; broil 2 min.","Boil spaghetti; toss with remaining sauce."],macrosPerServing:{protein_g:68,fiber_g:6,calories:980,estimated:true},ratings:{},notes:""},
+{id:"d203",meal:"dinner",name:"Garlic Butter Steak Bites with Mashed Potatoes",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:30,tags:["beef","potatoes"],ingredients:[{qty:1,unit:"lb",item:"sirloin steak",category:"meat-seafood",prepNote:"1-inch cubes"},{qty:1.5,unit:"lb",item:"Yukon gold potatoes",category:"produce",prepNote:"peeled"},{qty:3,unit:"tbsp",item:"butter",category:"dairy-eggs",prepNote:""},{qty:0.25,unit:"cup",item:"milk",category:"dairy-eggs",prepNote:""},{qty:4,unit:"clove",item:"garlic",category:"produce",prepNote:"minced"},{qty:12,unit:"oz",item:"broccoli florets",category:"produce",prepNote:""}],steps:["Boil potatoes until soft; mash with milk and half the butter.","Sear steak bites in a hot pan 2 to 3 min; add remaining butter and garlic for the last minute.","Steam broccoli and serve."],macrosPerServing:{protein_g:54,fiber_g:8,calories:820,estimated:true},ratings:{},notes:""},
+{id:"d204",meal:"dinner",name:"Pork Chops with Honey Mustard and Roasted Carrots",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:35,tags:["pork","sheet-pan"],ingredients:[{qty:2,unit:"whole",item:"boneless pork chops (1 inch)",category:"meat-seafood",prepNote:""},{qty:1,unit:"lb",item:"carrots",category:"produce",prepNote:"peeled, chunked"},{qty:1,unit:"lb",item:"baby potatoes",category:"produce",prepNote:"peeled or halved"},{qty:2,unit:"tbsp",item:"smooth Dijon mustard",category:"condiments-spices",prepNote:"not whole-grain"},{qty:2,unit:"tbsp",item:"honey",category:"condiments-spices",prepNote:""},{qty:2,unit:"tbsp",item:"olive oil",category:"condiments-spices",prepNote:""}],steps:["Roast carrots and potatoes with oil at 425F for 20 min.","Brush chops with honey mustard, add to the pan, roast 12 to 15 min to 145F.","Rest 5 min before slicing."],macrosPerServing:{protein_g:46,fiber_g:7,calories:700,estimated:true},ratings:{},notes:""},
+{id:"d205",meal:"dinner",name:"Shrimp Scampi Linguine",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:20,tags:["shrimp","pasta","quick"],ingredients:[{qty:1,unit:"lb",item:"peeled deveined shrimp",category:"meat-seafood",prepNote:""},{qty:8,unit:"oz",item:"linguine",category:"grains-pasta",prepNote:""},{qty:4,unit:"clove",item:"garlic",category:"produce",prepNote:"minced"},{qty:1,unit:"whole",item:"lemon",category:"produce",prepNote:""},{qty:3,unit:"tbsp",item:"butter",category:"dairy-eggs",prepNote:""},{qty:0.25,unit:"cup",item:"grated parmesan",category:"dairy-eggs",prepNote:""},{qty:2,unit:"cup",item:"baby spinach",category:"produce",prepNote:""}],steps:["Boil linguine; save a cup of pasta water.","Cook garlic in butter 1 min, add shrimp 2 to 3 min until pink.","Toss in pasta, spinach, lemon, parmesan, and a splash of pasta water."],macrosPerServing:{protein_g:52,fiber_g:5,calories:780,estimated:true},ratings:{},notes:"No red pepper flakes."},
+{id:"d206",meal:"dinner",name:"Mild Chicken Quesadillas with Black Beans",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:20,tags:["chicken","mexican-mild","quick"],ingredients:[{qty:1,unit:"lb",item:"chicken breast",category:"meat-seafood",prepNote:"or rotisserie chicken"},{qty:4,unit:"whole",item:"large flour tortillas",category:"bakery",prepNote:"not corn"},{qty:1.5,unit:"cup",item:"shredded Mexican-blend cheese",category:"dairy-eggs",prepNote:""},{qty:1,unit:"can",item:"black beans",category:"canned-dry",prepNote:"rinsed, lightly mashed"},{qty:1,unit:"tbsp",item:"mild taco seasoning",category:"condiments-spices",prepNote:"no cayenne"},{qty:0.5,unit:"cup",item:"sour cream",category:"dairy-eggs",prepNote:""}],steps:["Cook and shred chicken with taco seasoning.","Fill tortillas with chicken, beans, and cheese; cook in a dry pan 3 min a side.","Cut into wedges; serve with sour cream."],macrosPerServing:{protein_g:66,fiber_g:12,calories:1010,estimated:true},ratings:{},notes:""},
+{id:"d207",meal:"dinner",name:"Beef Stroganoff over Egg Noodles",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:30,tags:["beef","comfort"],ingredients:[{qty:1,unit:"lb",item:"sirloin steak",category:"meat-seafood",prepNote:"sliced thin"},{qty:8,unit:"oz",item:"cremini mushrooms",category:"produce",prepNote:"sliced"},{qty:1,unit:"whole",item:"yellow onion",category:"produce",prepNote:"diced"},{qty:6,unit:"oz",item:"egg noodles",category:"grains-pasta",prepNote:""},{qty:1,unit:"cup",item:"low-sodium beef broth",category:"canned-dry",prepNote:""},{qty:0.5,unit:"cup",item:"sour cream",category:"dairy-eggs",prepNote:""},{qty:1,unit:"tbsp",item:"flour",category:"canned-dry",prepNote:""}],steps:["Sear beef in batches; set aside.","Cook onion and mushrooms 6 min, stir in flour, then broth; simmer 5 min.","Off heat stir in sour cream and beef. Serve over noodles."],macrosPerServing:{protein_g:58,fiber_g:4,calories:860,estimated:true},ratings:{},notes:""},
+{id:"d208",meal:"dinner",name:"Smash Burgers with Oven Fries",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:30,tags:["beef","burger"],ingredients:[{qty:1,unit:"lb",item:"80/20 ground beef",category:"meat-seafood",prepNote:"4 balls"},{qty:2,unit:"whole",item:"brioche buns",category:"bakery",prepNote:"plain top, no sesame seeds"},{qty:4,unit:"slice",item:"American cheese",category:"dairy-eggs",prepNote:""},{qty:1.5,unit:"lb",item:"russet potatoes",category:"produce",prepNote:"peeled, cut into fries"},{qty:1,unit:"whole",item:"head butter lettuce",category:"produce",prepNote:""},{qty:2,unit:"tbsp",item:"burger sauce or ketchup + mayo",category:"condiments-spices",prepNote:""}],steps:["Toss fries in oil and salt; bake at 425F for 30 min, flipping once.","Smash beef balls thin on a ripping hot skillet, 2 min, flip, add cheese, 1 min.","Stack two patties per bun with lettuce and sauce."],macrosPerServing:{protein_g:50,fiber_g:5,calories:1100,estimated:true},ratings:{},notes:"Check buns for seeds."},
+{id:"d209",meal:"dinner",name:"Chicken Alfredo with Broccoli",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:25,tags:["chicken","pasta","creamy"],ingredients:[{qty:1,unit:"lb",item:"chicken breast",category:"meat-seafood",prepNote:"sliced"},{qty:8,unit:"oz",item:"fettuccine",category:"grains-pasta",prepNote:""},{qty:12,unit:"oz",item:"broccoli florets",category:"produce",prepNote:""},{qty:0.75,unit:"cup",item:"heavy cream",category:"dairy-eggs",prepNote:""},{qty:0.5,unit:"cup",item:"grated parmesan",category:"dairy-eggs",prepNote:""},{qty:2,unit:"clove",item:"garlic",category:"produce",prepNote:"minced"}],steps:["Boil fettuccine, adding broccoli for the last 3 min.","Cook chicken 6 to 7 min; add garlic, cream, and parmesan and simmer 2 min.","Toss everything together."],macrosPerServing:{protein_g:64,fiber_g:6,calories:1050,estimated:true},ratings:{},notes:""},
+{id:"d210",meal:"dinner",name:"Breakfast for Dinner: Bacon, Eggs, and Hash Browns",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:20,tags:["pork","eggs","quick"],ingredients:[{qty:6,unit:"whole",item:"eggs",category:"dairy-eggs",prepNote:""},{qty:8,unit:"slice",item:"thick-cut bacon",category:"meat-seafood",prepNote:""},{qty:1,unit:"bag",item:"frozen shredded hash browns",category:"frozen",prepNote:""},{qty:2,unit:"slice",item:"sourdough bread",category:"bakery",prepNote:"no seeds"},{qty:1,unit:"cup",item:"fresh fruit (melon, banana)",category:"produce",prepNote:"skip seeded berries"}],steps:["Bake bacon at 400F for 15 to 18 min.","Crisp hash browns in a skillet with oil, 5 min a side.","Scramble or fry eggs; toast sourdough."],macrosPerServing:{protein_g:42,fiber_g:4,calories:850,estimated:true},ratings:{},notes:""},
+{id:"d211",meal:"dinner",name:"Crispy Cod Tacos with Lime Slaw",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:25,tags:["fish","mexican-mild"],ingredients:[{qty:1,unit:"lb",item:"cod fillets",category:"meat-seafood",prepNote:""},{qty:6,unit:"whole",item:"small flour tortillas",category:"bakery",prepNote:"not corn"},{qty:3,unit:"cup",item:"shredded cabbage slaw mix",category:"produce",prepNote:""},{qty:2,unit:"whole",item:"limes",category:"produce",prepNote:""},{qty:0.33,unit:"cup",item:"mayo or Greek yogurt",category:"dairy-eggs",prepNote:"for the slaw sauce"},{qty:0.5,unit:"cup",item:"panko breadcrumbs",category:"canned-dry",prepNote:""}],steps:["Coat cod in panko; bake at 425F for 12 min or air-fry 9 min.","Toss slaw with lime juice and mayo.","Warm tortillas and build tacos."],macrosPerServing:{protein_g:46,fiber_g:5,calories:720,estimated:true},ratings:{},notes:""},
+{id:"d212",meal:"dinner",name:"One-Pan Chicken and Rice with Spinach",status:"suggested",source:"claude-suggested",servingsPerBatch:2,minutes:35,tags:["chicken","one-pan","comfort"],ingredients:[{qty:1.25,unit:"lb",item:"boneless chicken thighs",category:"meat-seafood",prepNote:""},{qty:1,unit:"cup",item:"white rice (dry)",category:"grains-pasta",prepNote:""},{qty:2,unit:"cup",item:"low-sodium chicken broth",category:"canned-dry",prepNote:""},{qty:3,unit:"cup",item:"baby spinach",category:"produce",prepNote:""},{qty:1,unit:"whole",item:"yellow onion",category:"produce",prepNote:"diced"},{qty:1,unit:"tsp",item:"paprika (sweet, not hot)",category:"condiments-spices",prepNote:""}],steps:["Brown seasoned thighs 4 min a side; set aside.","Soften onion, stir in rice, add broth, nestle chicken back in.","Cover and simmer 18 min; stir in spinach until wilted."],macrosPerServing:{protein_g:58,fiber_g:6,calories:900,estimated:true},ratings:{},notes:""}
 ];
 
 /* ================= STATE ================= */
 const LS_KEY = 'mealprep-v1';
 const DEFAULT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwmfGEikgqWQ8u7Bp0a2LIAhkqqsEJFKIox5B0YATqNiOKc3DlQRR9HPfig1HP5-Vxi/exec';
 let state = load();
+// The Dinners screen always opens on tonight; a day picked earlier does not stick around.
+state.dinDate=null;
 function load(){
   try{
     const s = JSON.parse(localStorage.getItem(LS_KEY));
-    if(s && s.recipes){ if(!s.endpoint) s.endpoint = DEFAULT_ENDPOINT; return s; }
+    if(s && s.recipes){ if(!s.endpoint) s.endpoint = DEFAULT_ENDPOINT; if(!s.dinners) s.dinners=[]; return s; }
   }catch(e){}
-  return {endpoint:DEFAULT_ENDPOINT, recipes:structuredClone(SEED_RECIPES), plans:[], prefs:structuredClone(SEED_PREFS), tab:'recipes', week:nextMonday(), search:''};
+  return {endpoint:DEFAULT_ENDPOINT, recipes:structuredClone(SEED_RECIPES), plans:[], dinners:[], prefs:structuredClone(SEED_PREFS), tab:'dinner', week:nextMonday(), search:''};
 }
 function save(){ localStorage.setItem(LS_KEY, JSON.stringify(state)); }
 /* New recipes shipped in app updates get merged in (never overwriting existing ones), then pushed to the backend. */
@@ -187,7 +201,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='3.1';
+const APP_VERSION='4.0';
 let toastTimer=null;
 function toast(msg){
   const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
@@ -200,7 +214,7 @@ async function api(action, payload){
   if(j && j.error) throw new Error(j.error);
   return j;
 }
-function queueKey(a,p){ return a==='saveRecipe'?'r:'+p.id : a==='savePlan'?'p:'+p.weekOf : a==='deletePlan'?'dp:'+p.weekOf : a; }
+function queueKey(a,p){ return a==='saveRecipe'?'r:'+p.id : a==='savePlan'?'p:'+p.weekOf : a==='deletePlan'?'dp:'+p.weekOf : a==='saveDinner'?'d:'+p.date : a==='deleteDinner'?'dd:'+p.date : a; }
 function pushSync(action,payload){
   if(!state.endpoint) return Promise.resolve(null);
   return api(action,payload).then(r=>{
@@ -232,6 +246,15 @@ async function pullAll(silent){
     if(d.recipes && d.recipes.length) state.recipes = d.recipes;
     if(d.plans){ const byW={}; d.plans.forEach(p=>{ if(p&&p.weekOf) byW[p.weekOf]=p; }); state.plans=Object.values(byW); }
     if(d.prefs) state.prefs = d.prefs;
+    state.apiVersion = d.apiVersion||1;
+    if(Array.isArray(d.dinners)){
+      const byD={}; d.dinners.forEach(x=>{ if(x&&x.date) byD[x.date]=x; });
+      // Pending changes were flushed above, so the server is authoritative. The one exception is the first sync
+      // after the backend update: dinners saved on this phone before then get uploaded instead of dropped.
+      const localOnly=state.dinnersMigrated?[]:(state.dinners||[]).filter(x=>x.date&&x.type&&!byD[x.date]);
+      state.dinners=Object.values(byD).concat(localOnly);
+      if(!state.dinnersMigrated){ state.dinnersMigrated=true; localOnly.forEach(x=>pushSync('saveDinner',x)); }
+    }
     state.online = true; state.lastSync=Date.now(); mergeSeeds(true); save(); render();
   }catch(e){ state.online=false; render(); if(!silent) toast('Could not reach backend'); }
 }
@@ -247,7 +270,7 @@ setInterval(()=>{ if((state.pending||[]).length && state.endpoint) flushPending(
 document.addEventListener('visibilitychange', ()=>{ if(!document.hidden && state.endpoint) pullAll(true); });
 
 /* ================= RENDER ================= */
-const TABS=[['recipes','📖','Recipes'],['week','🗓️','This Week'],['grocery','🛒','Grocery'],['settings','⚙️','Settings']];
+const TABS=[['dinner','🍽️','Dinners'],['week','🗓️','Meal Prep'],['grocery','🛒','Grocery'],['recipes','📖','Recipes'],['settings','⚙️','Settings']];
 function updateBadge(){
   const badge=document.getElementById('syncBadge');
   const pend=(state.pending||[]).length;
@@ -264,6 +287,7 @@ function render(){
   if(state.tab==='recipes') v.innerHTML=viewRecipes();
   else if(state.tab==='week') v.innerHTML=viewWeek();
   else if(state.tab==='grocery') v.innerHTML=viewGrocery();
+  else if(state.tab==='dinner') v.innerHTML=viewDinner();
   else v.innerHTML=viewSettings();
 }
 function go(t){ state.tab=t; save(); render(); }
@@ -274,16 +298,18 @@ function typeBucket(r){
   if(/soup|stew|chili/.test(t)) return 'soups';
   if(/pasta/.test(t)) return 'pasta';
   if(/bowl/.test(t)) return 'bowls';
+  if(/burger|taco|quesadilla/.test(t)) return 'plates';
   return 'plates';
 }
 function weeksSinceToday(iso){ if(!iso) return null; return Math.max(0,Math.round((new Date(mondayOf(new Date().toISOString().slice(0,10))+'T12:00:00')-new Date(iso+'T12:00:00'))/(7*864e5))); }
 function viewRecipes(){
   const q=(state.search||'').toLowerCase();
-  const prot=state.recProt||'all', typ=state.recType||'all';
+  const prot=state.recProt||'all', typ=state.recType||'all', meal=state.recMeal||'all';
   let list=state.recipes.filter(r=>r.status!=='retired')
     .filter(r=>!q||r.name.toLowerCase().includes(q)||(r.tags||[]).join(' ').includes(q))
     .filter(r=>prot==='all'||(prot==='seafood'?['shrimp','salmon','fish'].includes(proteinOf(r)):proteinOf(r)===prot))
-    .filter(r=>typ==='all'||(typ==='liked'?Object.values(r.ratings||{}).includes('up'):typeBucket(r)===typ));
+    .filter(r=>typ==='all'||(typ==='liked'?Object.values(r.ratings||{}).includes('up'):typeBucket(r)===typ))
+    .filter(r=>meal==='all'||(meal==='dinner'?isDinner(r):isPrep(r)));
   // Fresh options first; recently cooked sink to the bottom.
   list=list.slice().sort((a,b)=>{
     const wa=a.lastPrepped?weeksSinceToday(a.lastPrepped):9999, wb=b.lastPrepped?weeksSinceToday(b.lastPrepped):9999;
@@ -293,7 +319,11 @@ function viewRecipes(){
   return demo+`
   <div class="toolbar">
     <input placeholder="Search recipes..." value="${esc(state.search||'')}" oninput="state.search=this.value;save();render()">
-    <button class="btn primary" onclick="openEdit()">+ Add</button>
+    <button class="btn primary" onclick="openEdit(null, meal==='dinner'?'dinner':'prep')">+ Add</button>
+  </div>
+  <div class="chips">
+    ${[['all','All meals'],['prep','🍱 Meal prep'],['dinner','🍽️ Dinners']].map(([k,l])=>
+      `<button class="chip ${meal===k?'on':''}" onclick="state.recMeal='${k}';save();render()">${l}</button>`).join('')}
   </div>
   <div class="chips">
     ${[['all','All'],['chicken','Chicken'],['beef','Beef'],['pork','Pork'],['seafood','Seafood']].map(([k,l])=>
@@ -308,7 +338,9 @@ function viewRecipes(){
 }
 function cardRecipe(r){
   const m=r.macrosPerServing||{};
-  const ok=meetsFloor(r);
+  const prep=isPrep(r);
+  const ok=!prep||meetsFloor(r);
+  const lastD=lastDinnerOf(r.id), timesD=timesDinnerOf(r.id);
   const rate=(person)=>{
     const v=(r.ratings||{})[person];
     return `<span class="muted" style="font-size:11px">${esc(person)}</span>
@@ -321,17 +353,19 @@ function cardRecipe(r){
       ${r.status==='suggested'?'<span class="badge b-warn">suggested</span>':''}
     </div>
     <div class="row" style="margin:6px 0">
-      <span class="badge ${ (m.protein_g||0)>=floorP()?'b-ok':'b-bad'}">${m.protein_g??'?'}g protein</span>
-      <span class="badge ${ (m.fiber_g||0)>=floorF()?'b-ok':'b-bad'}">${m.fiber_g??'?'}g fiber</span>
+      ${mealOf(r)==='dinner'?'<span class="badge b-tag">🍽️ dinner</span>':mealOf(r)==='both'?'<span class="badge b-tag">🍱 + 🍽️</span>':''}
+      <span class="badge ${!prep?'b-tag':(m.protein_g||0)>=floorP()?'b-ok':'b-bad'}">${m.protein_g??'?'}g protein</span>
+      <span class="badge ${!prep?'b-tag':(m.fiber_g||0)>=floorF()?'b-ok':'b-bad'}">${m.fiber_g??'?'}g fiber</span>
       <span class="badge b-tag">${m.calories??'?'} cal</span>
-      <span class="badge b-tag">holds ${r.holdsDays||4}d</span>
+      ${prep?`<span class="badge b-tag">holds ${r.holdsDays||4}d</span>`:(r.minutes?`<span class="badge b-tag">${r.minutes} min</span>`:'')}
       ${m.estimated?'<span class="badge b-tag" title="Claude estimate">est.</span>':''}
       ${ok?'':'<span class="badge b-bad">under target</span>'}
     </div>
     <div class="row" style="margin:0 0 2px">
       ${(r.timesPrepped||0)>0
-        ? `<span class="badge ${weeksSinceToday(r.lastPrepped)<=1?'b-warn':'b-tag'}">🍳 made ${r.timesPrepped}x${r.lastPrepped?' · last '+fmtWeek(r.lastPrepped):''}${weeksSinceToday(r.lastPrepped)<=1?' (just had it)':''}</span>`
-        : '<span class="badge b-ok">never made</span>'}
+        ? `<span class="badge ${weeksSinceToday(r.lastPrepped)<=1?'b-warn':'b-tag'}">🍳 prepped ${r.timesPrepped}x${r.lastPrepped?' · last '+fmtWeek(r.lastPrepped):''}${weeksSinceToday(r.lastPrepped)<=1?' (just had it)':''}</span>`
+        : (prep&&!timesD?'<span class="badge b-ok">never made</span>':'')}
+      ${timesD?`<span class="badge ${daysBetween(lastD,localISO())<7?'b-warn':'b-tag'}">🍽️ dinner ${timesD}x · last ${fmtDay(lastD)}</span>`:(!prep?'<span class="badge b-ok">never made</span>':'')}
     </div>
     <div class="row">${(r.tags||[]).map(t=>`<span class="badge b-tag">${esc(t)}</span>`).join('')}</div>
     ${r.notes?`<p class="muted" style="margin:6px 0 0">${esc(r.notes)}</p>`:''}
@@ -342,7 +376,8 @@ function cardRecipe(r){
       <button class="btn sm" onclick="toggleDetail('${r.id}')">Details</button>
     </div>
     <div class="row" style="margin-top:8px">
-      ${(()=>{ const plan=currentPlan(); const inWeek=plan&&plan.recipeIds.includes(r.id);
+      ${!prep?`<button class="btn sm primary" style="width:100%" onclick="state.dinDate=state.dinDate&&state.dinDate>=localISO()?state.dinDate:localISO();pickDinner('${r.id}');go('dinner')">🍽️ Make for ${esc(dayLabel(state.dinDate&&state.dinDate>=localISO()?state.dinDate:localISO()).toLowerCase())}</button>`:''}
+      ${!prep?'':(()=>{ const plan=currentPlan(); const inWeek=plan&&plan.recipeIds.includes(r.id);
         const blocked=!meetsFloor(r) && !(plan&&plan.override);
         if(plan&&plan.prepped) return inWeek?'<span class="badge b-ok">✓ this week (prepped)</span>':'';
         if(inWeek) return `<button class="btn sm" style="width:100%; border-color:var(--accent); color:var(--accent)" onclick="toggleWeek('${r.id}')">✓ In week of ${fmtWeek(state.week)} · tap to remove</button>`;
@@ -350,6 +385,7 @@ function cardRecipe(r){
         return `<button class="btn sm primary" style="width:100%" onclick="toggleWeek('${r.id}')">+ Add to week of ${fmtWeek(state.week)}</button>`; })()}
     </div>
     <div id="det-${r.id}" style="display:none; margin-top:10px">
+      ${prep&&isDinner(r)?`<div class="row" style="margin-bottom:8px"><button class="btn sm" onclick="pickDinner('${r.id}');go('dinner')">🍽️ Make for dinner</button></div>`:''}
       <h4 class="sub">Ingredients (${r.servingsPerBatch||4} servings)</h4>
       ${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${i.qty} ${esc(i.unit)}</span></div>`).join('')}
       <h4 class="sub">Steps</h4>
@@ -373,14 +409,19 @@ function retire(id){
 }
 
 /* ---- Edit dialog ---- */
-function openEdit(id){
-  const r = id? state.recipes.find(x=>x.id===id) : {id:'r'+Date.now(), name:'', status:'active', servingsPerBatch:4, holdsDays:4, tags:[], ingredients:[], steps:[], macrosPerServing:{estimated:false}, ratings:{}, notes:''};
+function openEdit(id, mealDefault){
+  const r = id? state.recipes.find(x=>x.id===id) : {id:'r'+Date.now(), meal:mealDefault||'prep', name:'', status:'active', servingsPerBatch:mealDefault==='dinner'?2:4, holdsDays:4, tags:[], ingredients:[], steps:[], macrosPerServing:{estimated:false}, ratings:{}, notes:''};
   const ingText=(r.ingredients||[]).map(i=>`${i.qty} ${i.unit} ${i.item} | ${i.category}${i.prepNote?' | '+i.prepNote:''}`).join('\n');
   const dlg=document.getElementById('editDlg');
   dlg.innerHTML=`
     <h3 style="margin:0 0 4px">${id?'Edit':'New'} recipe</h3>
-    <p class="muted" style="margin:0">Macro floor: ${floorP()}g protein, ${floorF()}g fiber per serving. Ask Claude to estimate macros for new recipes.</p>
+    <p class="muted" style="margin:0">Meal prep floor: ${floorP()}g protein, ${floorF()}g fiber per serving. Dinners have no floor. Ask Claude to estimate macros for new recipes.</p>
     <label>Name</label><input id="f-name" value="${esc(r.name)}">
+    <div class="grid2">
+      <div><label>Used for</label><select id="f-meal">
+        ${[['prep','Meal prep'],['dinner','Dinner'],['both','Both']].map(([k,l])=>`<option value="${k}" ${mealOf(r)===k?'selected':''}>${l}</option>`).join('')}</select></div>
+      <div><label>Minutes</label><input id="f-min" type="number" value="${r.minutes??''}"></div>
+    </div>
     <div class="grid3">
       <div><label>Servings/batch</label><input id="f-serv" type="number" value="${r.servingsPerBatch||4}"></div>
       <div><label>Holds (days)</label><input id="f-hold" type="number" value="${r.holdsDays||4}"></div>
@@ -412,7 +453,7 @@ function saveEdit(id, existed){
     return { qty: m?parseFloat(m[1]):1, unit: m?m[2]:'x', item: m?m[3]:parts[0], category: parts[1]||'other', prepNote: parts[2]||'' };
   });
   const rec={
-    id, name:g('f-name').trim(), status:g('f-status'),
+    id, meal:g('f-meal'), minutes:+g('f-min')||null, name:g('f-name').trim(), status:g('f-status'),
     servingsPerBatch:+g('f-serv')||4, holdsDays:+g('f-hold')||4,
     tags:g('f-tags').split(',').map(s=>s.trim()).filter(Boolean),
     ingredients:ings, steps:g('f-steps').split('\n').map(s=>s.trim()).filter(Boolean),
@@ -483,7 +524,7 @@ function viewWeek(){
     <div class="row">
       <div class="flex1"><strong>Pick ${shape.recipesPerWeek-chosen} more</strong>
       <div class="muted" style="margin-top:2px">Add meals from the Recipes tab. Fresh options are sorted to the top there.</div></div>
-      <button class="btn primary" onclick="go('recipes')">Browse →</button>
+      <button class="btn primary" onclick="state.recMeal='prep';go('recipes')">Browse →</button>
     </div>
   </div>`}
   <div class="card">
@@ -684,6 +725,12 @@ function viewSettings(){
     <p class="muted" style="margin-top:8px">Push seed loads this app's built-in data into an empty backend. Force reseed overwrites everything in the Sheet. Export downloads a full backup of what this device sees.</p>
   </div>
   <div class="card">
+    <h3>Dinners and the Meals calendar</h3>
+    ${dinnerSync()
+      ? '<p class="muted" style="margin:4px 0 0">Dinners sync to the Sheet, and every dinner and prep day is copied to the "Meals" Google calendar (shows on the Skylight).</p>'
+      : '<p class="muted" style="margin:4px 0 0">The backend is on the older version, so dinners stay on this phone. Paste the new Code.gs into Apps Script, run authorizeCalendar once, then Deploy, Manage deployments, New version. Dinners saved here upload on the next sync.</p>'}
+  </div>
+  <div class="card">
     <h3>House rules</h3>
     <p class="muted">Floor: ${floorP()}g protein / ${floorF()}g fiber per serving. Avoids: ${(state.prefs?.avoid?.hard||[]).join('; ')}. Edit prefs via Claude or the Sheet.</p>
   </div>
@@ -706,14 +753,201 @@ async function pushSeed(force){
   if(!state.endpoint){ alert('Set the endpoint URL first.'); return; }
   if(force && !confirm('Overwrite EVERYTHING in the backend with the current data on this device?')) return;
   try{
-    const out=await api('seedAll',{force, recipes:{recipes:state.recipes}, plans:{weeks:state.plans}, prefs:state.prefs});
+    const out=await api('seedAll',{force, recipes:{recipes:state.recipes}, plans:{weeks:state.plans}, dinners:state.dinners||[], prefs:state.prefs});
     alert('Seeded: '+JSON.stringify(out.seeded||out));
     pullAll(true);
   }catch(e){ alert('Seed failed: '+e.message); }
 }
 function exportJson(){
-  const blob=new Blob([JSON.stringify({prefs:state.prefs, recipes:state.recipes, plans:state.plans},null,2)],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({prefs:state.prefs, recipes:state.recipes, plans:state.plans, dinners:state.dinners||[]},null,2)],{type:'application/json'});
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='meal-planner-backup.json'; a.click();
+}
+
+/* ---- Dinners ---- */
+function localISO(d){ d=d||new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function addDaysISO(iso,n){ const d=new Date(iso+'T12:00:00'); d.setDate(d.getDate()+n); return localISO(d); }
+function daysBetween(a,b){ return Math.round((new Date(b+'T12:00:00')-new Date(a+'T12:00:00'))/864e5); }
+function fmtDay(iso){ const d=new Date(iso+'T12:00:00'); return d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'}); }
+function dayLabel(iso){ const n=daysBetween(localISO(),iso); return n===0?'Tonight':n===1?'Tomorrow':n===-1?'Last night':fmtDay(iso); }
+function mealOf(r){ return (r&&r.meal)||'prep'; }
+function isDinner(r){ const m=mealOf(r); return m==='dinner'||m==='both'; }
+function isPrep(r){ const m=mealOf(r); return m==='prep'||m==='both'; }
+function dinnerOn(iso){ return (state.dinners||[]).find(d=>d.date===iso); }
+function dinnerSync(){ return (state.apiVersion||1)>=2; }
+// Last time a recipe was cooked for dinner, derived from the dinner log (no separate counter to drift).
+function lastDinnerOf(id){ const ds=(state.dinners||[]).filter(d=>d.type==='recipe'&&d.recipeId===id&&d.date<=localISO()).map(d=>d.date).sort(); return ds.length?ds[ds.length-1]:null; }
+function timesDinnerOf(id){ return (state.dinners||[]).filter(d=>d.type==='recipe'&&d.recipeId===id&&d.date<=localISO()).length; }
+function pushDinner(d){ if(dinnerSync()) return pushSync('saveDinner', d); return Promise.resolve(null); }
+
+function setDinner(iso, patch){
+  let d=dinnerOn(iso);
+  if(!d){ d={date:iso, type:'', recipeId:null, note:'', checked:{}, extras:[]}; state.dinners.push(d); }
+  Object.assign(d, patch, {updatedAt:new Date().toISOString()});
+  if(patch.type && patch.type!=='recipe'){ d.recipeId=null; }
+  if('recipeId' in patch){ d.checked={}; }
+  save(); render(); pushDinner(d);
+  if(patch.type){ const nm=d.type==='recipe'?((state.recipes.find(r=>r.id===d.recipeId)||{}).name||''):d.type==='out'?'eating out':'leftovers'; toast(dayLabel(iso)+': '+(nm.length>26?nm.slice(0,24)+'...':nm)); }
+}
+function pickDinner(id){ setDinner(state.dinDate||localISO(), {type:'recipe', recipeId:id}); state.dinSearch=''; window.scrollTo(0,0); }
+function clearDinner(iso){
+  state.dinners=(state.dinners||[]).filter(d=>d.date!==iso);
+  save(); render();
+  if(dinnerSync()) pushSync('deleteDinner',{date:iso});
+}
+function setDinDate(iso){ state.dinDate=iso; state.dinSearch=''; save(); render(); window.scrollTo(0,0); }
+function setDinnerNote(iso,v){ const d=dinnerOn(iso); if(!d) return; d.note=v.trim(); d.updatedAt=new Date().toISOString(); save(); pushDinner(d); }
+function checkDinnerItem(iso,key,val){ const d=dinnerOn(iso); if(!d) return; d.checked=d.checked||{}; d.checked[key]=val; save(); render(); pushDinner(d); }
+function addDinnerExtra(iso){ const el=document.getElementById('dinExtra'); const v=(el&&el.value||'').trim(); if(!v) return; const d=dinnerOn(iso); if(!d) return; d.extras=d.extras||[]; d.extras.push(v); save(); render(); pushDinner(d); }
+function removeDinnerExtra(iso,name){ const d=dinnerOn(iso); if(!d) return; d.extras=(d.extras||[]).filter(x=>x!==name); delete (d.checked||{})['x:'+name.toLowerCase()]; save(); render(); pushDinner(d); }
+
+// Ranks dinner ideas: liked first, then the longest since last made, never-made treated as fresh.
+function dinnerIdeas(){
+  const today=localISO();
+  return state.recipes.filter(r=>r.status!=='retired' && isDinner(r)).map(r=>{
+    const last=lastDinnerOf(r.id); const ago=last?daysBetween(last,today):999;
+    const liked=Object.values(r.ratings||{}).includes('up'); const disliked=Object.values(r.ratings||{}).includes('down');
+    return {r, ago, score:(liked?60:0)-(disliked?80:0)+Math.min(ago,45)+(r.status==='active'?5:0)};
+  }).sort((a,b)=>b.score-a.score);
+}
+function dinnerItems(d){
+  const items={};
+  const r=d&&d.type==='recipe'?state.recipes.find(x=>x.id===d.recipeId):null;
+  if(r) (r.ingredients||[]).forEach(i=>{ const key=(i.item+'|'+i.unit).toLowerCase(); if(items[key]) items[key].qty+=i.qty; else items[key]={...i}; });
+  ((d&&d.extras)||[]).forEach(x=>{ items['x:'+x.toLowerCase()]={qty:'',unit:'',item:x,category:'other',extra:true}; });
+  return items;
+}
+function dinnerListText(d){
+  const r=state.recipes.find(x=>x.id===d.recipeId); const items=dinnerItems(d); const byCat={};
+  Object.values(items).forEach(i=>{ (byCat[i.category]=byCat[i.category]||[]).push(i); });
+  let txt='Dinner '+fmtDay(d.date)+': '+(r?r.name:'')+'\n';
+  sections().filter(c=>byCat[c]).forEach(c=>{ txt+='\n'+c.replace('-',' & ').toUpperCase()+'\n'; byCat[c].forEach(i=>{ txt+='- '+i.item+(i.qty?' ('+fmtQty(i.qty)+' '+i.unit+')':'')+'\n'; }); });
+  return txt;
+}
+function shareDinnerList(iso){
+  const d=dinnerOn(iso); if(!d) return; const txt=dinnerListText(d);
+  if(navigator.share) navigator.share({text:txt}).catch(()=>{});
+  else (navigator.clipboard?.writeText(txt)||Promise.reject()).then(()=>toast('List copied ✓')).catch(()=>toast('Could not copy'));
+}
+
+function viewDinner(){
+  const today=localISO();
+  const iso=state.dinDate||today;
+  const d=dinnerOn(iso);
+  const r=d&&d.type==='recipe'?state.recipes.find(x=>x.id===d.recipeId):null;
+  const past=iso<today;
+  const banner = !state.endpoint ? '' : (dinnerSync()?'':`<div class="banner">Dinners are saved on this phone only until the backend is updated. See Settings.</div>`);
+  const nav=`
+  <div class="card">
+    <div class="row" style="justify-content:space-between; flex-wrap:nowrap">
+      <button class="btn sm" aria-label="Previous day" onclick="setDinDate(addDaysISO('${iso}',-1))">‹</button>
+      <div style="text-align:center"><strong>${esc(dayLabel(iso))}</strong><div class="muted">${esc(fmtDay(iso))}</div></div>
+      <button class="btn sm" aria-label="Next day" onclick="setDinDate(addDaysISO('${iso}',1))">›</button>
+    </div>
+    ${iso===today?'':`<div class="row" style="margin-top:8px; justify-content:center"><button class="btn sm" onclick="setDinDate('${today}')">Back to tonight</button></div>`}
+  </div>`;
+
+  let main='';
+  if(r){
+    const items=dinnerItems(d); const keys=Object.keys(items);
+    const byCat={}; Object.entries(items).forEach(([k,i])=>{ (byCat[i.category]=byCat[i.category]||[]).push([k,i]); });
+    const done=keys.filter(k=>(d.checked||{})[k]).length;
+    const m=r.macrosPerServing||{};
+    main=`
+    <div class="card lockCard">
+      <div class="muted" style="font-weight:700">${past?'We had':'Dinner'}</div>
+      <h3 style="margin-top:2px">${esc(r.name)}</h3>
+      <div class="row" style="margin:6px 0">
+        <span class="badge b-tag">${r.servingsPerBatch||2} servings</span>
+        ${r.minutes?`<span class="badge b-tag">${r.minutes} min</span>`:''}
+        ${m.protein_g?`<span class="badge b-tag">${m.protein_g}g protein</span>`:''}
+        ${m.calories?`<span class="badge b-tag">${m.calories} cal</span>`:''}
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button class="btn sm" onclick="setDinner('${iso}',{type:'',recipeId:null})">Change</button>
+        <button class="btn sm" onclick="toggleDetail('dinsteps')">Steps</button>
+        <span class="right"></span>
+        <button class="btn sm danger" onclick="clearDinner('${iso}')">Clear</button>
+      </div>
+      <div id="det-dinsteps" style="display:none; margin-top:8px"><ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>
+    </div>
+    ${past?'':`
+    <div class="sectionTitle">Shopping for this dinner<span class="secCount">${done}/${keys.length}</span></div>
+    ${sections().filter(c=>byCat[c]).map(c=>`
+      <div class="card">
+        <div class="muted" style="font-weight:800; text-transform:uppercase; font-size:11px; letter-spacing:.06em">${esc(c.replace('-',' & '))}</div>
+        ${byCat[c].map(([k,i])=>{ const ck=(d.checked||{})[k]; return `<div class="gItem ${ck?'done':''}">
+          <input type="checkbox" ${ck?'checked':''} onchange="checkDinnerItem('${iso}','${esc(k)}',this.checked)">
+          <span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span>
+          <span class="q">${i.qty?fmtQty(i.qty)+' '+esc(i.unit):''}</span>
+          ${i.extra?`<button class="btn sm danger" onclick="removeDinnerExtra('${iso}','${esc(i.item)}')">✕</button>`:''}
+        </div>`; }).join('')}
+      </div>`).join('')}
+    <div class="card row">
+      <input id="dinExtra" placeholder="Add an item (wine, dessert...)" class="flex1" onkeydown="if(event.key==='Enter')addDinnerExtra('${iso}')">
+      <button class="btn" onclick="addDinnerExtra('${iso}')">Add</button>
+    </div>
+    <div class="row" style="margin:0 0 10px"><button class="btn flex1" onclick="shareDinnerList('${iso}')">📤 Share list</button></div>`}`;
+  } else if(d && (d.type==='leftovers'||d.type==='out')){
+    main=`
+    <div class="card lockCard">
+      <div class="muted" style="font-weight:700">Dinner</div>
+      <h3 style="margin-top:2px">${d.type==='out'?'🍷 Eating out':'🥡 Leftovers'}</h3>
+      <label>${d.type==='out'?'Where':'Note'}</label>
+      <input value="${esc(d.note||'')}" placeholder="${d.type==='out'?'Restaurant (optional)':'What we are finishing (optional)'}" onchange="setDinnerNote('${iso}',this.value)">
+      <div class="row" style="margin-top:10px">
+        <button class="btn sm" onclick="setDinner('${iso}',{type:'',recipeId:null})">Change</button>
+        <span class="right"></span>
+        <button class="btn sm danger" onclick="clearDinner('${iso}')">Clear</button>
+      </div>
+    </div>`;
+  } else {
+    const q=(state.dinSearch||'').toLowerCase();
+    const ideas=dinnerIdeas();
+    const list=q
+      ? state.recipes.filter(x=>x.status!=='retired' && (x.name.toLowerCase().includes(q)||(x.tags||[]).join(' ').includes(q))).map(x=>({r:x,ago:(()=>{const l=lastDinnerOf(x.id); return l?daysBetween(l,today):999;})()}))
+      : ideas.slice(0,6);
+    main=`
+    <div class="card">
+      <h3>${past?'What did we have?':'What are we doing for dinner?'}</h3>
+      <div class="grid2" style="margin-top:10px">
+        <button class="btn" onclick="setDinner('${iso}',{type:'leftovers'})">🥡 Leftovers</button>
+        <button class="btn" onclick="setDinner('${iso}',{type:'out'})">🍷 Eating out</button>
+      </div>
+    </div>
+    <div class="toolbar">
+      <input placeholder="Search all recipes..." value="${esc(state.dinSearch||'')}" oninput="state.dinSearch=this.value;render();const el=document.querySelector('.toolbar input');el.focus();el.setSelectionRange(el.value.length,el.value.length)">
+      <button class="btn primary" onclick="openEdit(null,'dinner')">+ New</button>
+    </div>
+    <div class="sectionTitle">${q?'Matches':'Ideas'}</div>
+    ${list.length?list.map(({r:x,ago})=>{
+      const liked=Object.values(x.ratings||{}).includes('up');
+      return `<div class="card">
+        <div class="row">
+          <div class="flex1">
+            <strong>${esc(x.name)}</strong>
+            <div class="row" style="margin-top:5px">
+              ${liked?'<span class="badge b-ok">👍 liked</span>':''}
+              ${x.minutes?`<span class="badge b-tag">${x.minutes} min</span>`:''}
+              <span class="badge ${ago<7?'b-warn':'b-tag'}">${ago>=999?'never had it':ago===0?'today':ago===1?'had it yesterday':'had it '+ago+' days ago'}</span>
+              ${isDinner(x)?'':'<span class="badge b-tag">meal prep recipe</span>'}
+            </div>
+          </div>
+          <button class="btn primary sm" onclick="pickDinner('${x.id}')">Pick</button>
+        </div>
+      </div>`;}).join('')
+    :`<div class="card"><p class="muted" style="margin:0">${q?'No recipes match.':'No dinner recipes yet. Add one with + New.'}</p></div>`}`;
+  }
+
+  // Plans already set for the coming week, and what we had recently.
+  const ahead=(state.dinners||[]).filter(x=>x.type&&x.date>today&&x.date<=addDaysISO(today,7)&&x.date!==iso).sort((a,b)=>a.date.localeCompare(b.date));
+  const recent=(state.dinners||[]).filter(x=>x.type&&x.date<today&&x.date>=addDaysISO(today,-7)&&x.date!==iso).sort((a,b)=>b.date.localeCompare(a.date));
+  const rowFor=x=>{ const rr=state.recipes.find(y=>y.id===x.recipeId);
+    const label=x.type==='recipe'?(rr?rr.name:'?'):x.type==='out'?'Eating out'+(x.note?' · '+x.note:''):'Leftovers'+(x.note?' · '+x.note:'');
+    return `<div class="histRow" onclick="setDinDate('${x.date}')" style="cursor:pointer"><strong style="flex:none; width:96px">${esc(dayLabel(x.date))}</strong><span class="muted flex1" style="font-size:13px">${esc(label)}</span><span class="muted">›</span></div>`; };
+  const strip=`
+  ${ahead.length?`<div class="sectionTitle">Coming up</div><div class="card">${ahead.map(rowFor).join('')}</div>`:''}
+  ${recent.length?`<div class="sectionTitle">Last 7 days</div><div class="card">${recent.map(rowFor).join('')}</div>`:''}`;
+  return banner+nav+main+strip;
 }
 
 /* ---- utils ---- */
