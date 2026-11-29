@@ -266,7 +266,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.1';
+const APP_VERSION='4.2';
 let toastTimer=null;
 function toast(msg){
   const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
@@ -570,6 +570,7 @@ function viewWeek(){
     <input type="date" value="${state.week}" style="width:auto" onchange="state.week=mondayOf(this.value);save();render()"></div>`}
     ${plan.prepped?`<div class="bigStatus">✓ Prepped. ${esc(selected.map(r=>r.name.split(' ').slice(0,3).join(' ')).join(' + '))||'Done for the week.'}</div>`
       :(complete?`<div class="bigStatus">🔒 Locked in: ${chosen} recipes, ${servings} servings</div>`:'')}
+    ${chosen?`<p class="muted" style="margin:10px 2px 0; text-align:center">Cooked ${esc(fmtDay(addDaysISO(state.week,1)))}. Lunches ${esc(fmtDay(addDaysISO(state.week,2)))} to ${esc(fmtDay(addDaysISO(state.week,5)))}, alternating.</p>`:''}
   </div>
 
   <div class="sectionTitle">This week's prep ${chosen?`<span class="secCount">${chosen} of ${shape.recipesPerWeek}</span>`:''}</div>
@@ -814,7 +815,7 @@ function viewSettings(){
   <div class="card">
     <h3>Dinners and the Meals calendar</h3>
     ${dinnerSync()
-      ? '<p class="muted" style="margin:4px 0 0">Dinners sync to the Sheet, and every dinner and prep day is copied to the "Meals" Google calendar (shows on the Skylight).</p>'
+      ? '<p class="muted" style="margin:4px 0 0">Dinners sync to the Sheet. Every dinner, plus the lunches from each prep week (cooked Tuesday, eaten Wednesday to Saturday, alternating), goes on the "Meals" Google calendar for the Skylight.</p>'
       : '<p class="muted" style="margin:4px 0 0">The backend is on the older version, so dinners stay on this phone. Paste the new Code.gs into Apps Script, run authorizeCalendar once, then Deploy, Manage deployments, New version. Dinners saved here upload on the next sync.</p>'}
   </div>
   <div class="card">
