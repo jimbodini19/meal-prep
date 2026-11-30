@@ -288,7 +288,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.0';
+const APP_VERSION='5.1';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -1077,19 +1077,19 @@ function clearDinner(iso){
   save(); render();
   if(dinnerSync()) pushSync('deleteDinner',{date:iso});
 }
-function setDinDate(iso){ state.dinDate=iso; state.dinSearch=''; save(); render(); }
+function setDinDate(iso){ state.dinDate=iso; state.dinSearch=''; state.dinShowAll=false; save(); render(); }
 function setDinnerNote(iso,v){ const d=dinnerOn(iso); if(!d) return; d.note=v.trim(); d.updatedAt=new Date().toISOString(); save(); pushDinner(d); }
 function checkDinnerItem(iso,key,val){ const d=dinnerOn(iso); if(!d) return; d.checked=d.checked||{}; d.checked[key]=val; save(); render(); pushDinner(d); }
 function addDinnerExtra(iso){ const el=document.getElementById('dinExtra'); const v=(el&&el.value||'').trim(); if(!v) return; const d=dinnerOn(iso); if(!d) return; d.extras=d.extras||[]; d.extras.push(v); save(); render(); pushDinner(d); }
 function removeDinnerExtra(iso,name){ const d=dinnerOn(iso); if(!d) return; d.extras=(d.extras||[]).filter(x=>x!==name); delete (d.checked||{})['x:'+name.toLowerCase()]; save(); render(); pushDinner(d); }
 
 // Ranks dinner ideas: liked first, then the longest since last made, never-made treated as fresh.
-function dinnerIdeas(){
+function dinnerIdeas(includePrep){
   const today=localISO();
-  return state.recipes.filter(r=>r.status!=='retired' && isDinner(r)).map(r=>{
+  return state.recipes.filter(r=>r.status!=='retired' && (includePrep||isDinner(r))).map(r=>{
     const last=lastDinnerOf(r.id); const ago=last?daysBetween(last,today):999;
     const liked=Object.values(r.ratings||{}).includes('up'); const disliked=Object.values(r.ratings||{}).includes('down');
-    return {r, ago, liked, score:(liked?60:0)-(disliked?80:0)+Math.min(ago,45)+(r.status==='active'?5:0)};
+    return {r, ago, liked, score:(liked?60:0)-(disliked?80:0)+Math.min(ago,45)+(r.status==='active'?5:0)-(isDinner(r)?0:15)};
   }).sort((a,b)=>b.score-a.score);
 }
 function dinnerItems(d){
@@ -1214,10 +1214,12 @@ function viewDinner(){
     if(mode==='cook'){
       const q=(state.dinSearch||'').toLowerCase();
       const prot=state.dinProt||'all';
-      const ideas=dinnerIdeas().filter(x=>proteinMatch(x.r,prot)).filter(x=>applyFilters([x.r],'dinner').length);
-      const list=q
-        ? state.recipes.filter(x=>x.status!=='retired' && (x.name.toLowerCase().includes(q)||(x.tags||[]).join(' ').includes(q))).map(x=>{ const l=lastDinnerOf(x.id); return {r:x, ago:l?daysBetween(l,today):999, liked:Object.values(x.ratings||{}).includes('up')}; })
-        : ideas.slice(0,8);
+      const filtering=activeFilterCount('dinner')>0;
+      const ideas=dinnerIdeas(filtering||!!q).filter(x=>proteinMatch(x.r,prot)).filter(x=>applyFilters([x.r],'dinner').length)
+        .filter(x=>!q || x.r.name.toLowerCase().includes(q) || (x.r.tags||[]).join(' ').toLowerCase().includes(q));
+      const cap=(q||filtering||state.dinShowAll)?ideas.length:8;
+      const list=ideas.slice(0,cap);
+      const more=ideas.length-list.length;
       below=`
       <div class="chips" role="group" aria-label="Protein">
         ${[['all','Any protein'],['chicken','Chicken'],['beef','Beef'],['pork','Pork'],['seafood','Seafood']].map(([k,l])=>
@@ -1235,8 +1237,8 @@ function viewDinner(){
             <div class="meta" style="margin-top:2px">${liked?'<span>👍 Liked</span>':''}${x.minutes?`<span>${x.minutes} min</span>`:''}<span>${agoText(ago)}</span>${isDinner(x)?'':'<span>Meal prep recipe</span>'}</div>
           </div>
           <button class="btn sm primary" onclick="pickDinner('${x.id}','${iso}')">Pick</button>
-        </div>`).join('')}</div>`
-      :`<div class="card"><p class="muted" style="margin:0">${q?'No recipes match that search.':'No '+(prot==='all'?'':esc(prot)+' ')+'dinners yet. Try a new recipe idea above or add your own.'}</p></div>`}
+        </div>`).join('')}</div>${more>0?`<button class="link" onclick="state.dinShowAll=true;render()">Show all ${ideas.length}</button>`:''}`
+      :`<div class="card"><p class="muted" style="margin:0">${q?'No recipes match that search.':filtering?'No recipes match these filters.':'No '+(prot==='all'?'':esc(prot)+' ')+'dinners yet. Try a new recipe idea above or add your own.'}</p></div>`}
       <button class="link" onclick="openEdit(null,'dinner')">Add your own recipe</button>`;
     } else {
       below=`
