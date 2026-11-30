@@ -239,6 +239,8 @@ const DEFAULT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwmfGEikgqWQ8u
 let state = load();
 // The Dinners screen always opens on tonight; a day picked earlier does not stick around.
 state.dinDate=null;
+// Always open on the week you're cooking, and repair any stored week that isn't a Monday.
+state.week=currentPrepWeek();
 function load(){
   try{
     const s = JSON.parse(localStorage.getItem(LS_KEY));
@@ -256,20 +258,21 @@ function mergeSeeds(push){
   if(added.length){ save(); if(push&&state.endpoint) added.forEach(pushRecipe); }
   return added.length;
 }
-function nextMonday(){
-  const d=new Date(); const day=d.getDay(); const add=(8-day)%7||7;
-  const m=new Date(d); m.setDate(d.getDate()+ (day===1?0:add));
-  return m.toISOString().slice(0,10);
-}
-function mondayOf(iso){ const d=new Date(iso+'T12:00:00'); const day=(d.getDay()+6)%7; d.setDate(d.getDate()-day); return d.toISOString().slice(0,10); }
-function shiftWeek(delta){ const d=new Date(state.week+'T12:00:00'); d.setDate(d.getDate()+7*delta); state.week=d.toISOString().slice(0,10); save(); render(); }
+// All week math uses the phone's local date. (toISOString is UTC, which is already "tomorrow"
+// in the evening on the West Coast and was landing the app on a Tuesday-dated week.)
+function ymd(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function mondayOf(iso){ const d=new Date(iso+'T12:00:00'); const day=(d.getDay()+6)%7; d.setDate(d.getDate()-day); return ymd(d); }
+// The prep week you are living in: Monday to Saturday it's this week; on Sunday you're planning the coming week.
+function currentPrepWeek(){ const d=new Date(); if(d.getDay()===0) d.setDate(d.getDate()+1); return mondayOf(ymd(d)); }
+function nextMonday(){ return currentPrepWeek(); }
+function shiftWeek(delta){ const d=new Date(state.week+'T12:00:00'); d.setDate(d.getDate()+7*delta); state.week=mondayOf(ymd(d)); save(); render(); }
 function fmtWeek(iso){ const d=new Date(iso+'T12:00:00'); return d.toLocaleDateString(undefined,{month:'short',day:'numeric'}); }
 function weeksSince(iso){ if(!iso) return null; const n=Math.round((new Date(state.week+'T12:00:00')-new Date(iso+'T12:00:00'))/(7*864e5)); return n; }
 const PROTEINS=['chicken','beef','pork','shrimp','salmon','fish','turkey'];
 function proteinOf(r){ const hay=((r.tags||[]).join(' ')+' '+(r.name||'')).toLowerCase(); return PROTEINS.find(p=>hay.includes(p))||null; }
 function prevWeekProteins(){
   const d=new Date(state.week+'T12:00:00'); d.setDate(d.getDate()-7);
-  const prev=state.plans.find(p=>p.weekOf===d.toISOString().slice(0,10));
+  const prev=state.plans.find(p=>p.weekOf===ymd(d));
   if(!prev) return [];
   return prev.recipeIds.map(id=>proteinOf(state.recipes.find(r=>r.id===id)||{})).filter(Boolean);
 }
@@ -281,7 +284,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.9';
+const APP_VERSION='4.10';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -392,7 +395,7 @@ function typeBucket(r){
   if(/burger|taco|quesadilla/.test(t)) return 'plates';
   return 'plates';
 }
-function weeksSinceToday(iso){ if(!iso) return null; return Math.max(0,Math.round((new Date(mondayOf(new Date().toISOString().slice(0,10))+'T12:00:00')-new Date(iso+'T12:00:00'))/(7*864e5))); }
+function weeksSinceToday(iso){ if(!iso) return null; return Math.max(0,Math.round((new Date(currentPrepWeek()+'T12:00:00')-new Date(iso+'T12:00:00'))/(7*864e5))); }
 function viewRecipes(){
   const q=(state.search||'').toLowerCase();
   const prot=state.recProt||'all', typ=state.recType||'all', meal=state.recMeal||'dinner';
@@ -744,8 +747,8 @@ function viewWeek(){
   const shape=state.prefs?.prepModel?.defaultShape||{recipesPerWeek:2,servingsPerRecipe:4,totalServings:8};
   const chosen=plan.recipeIds.length;
   const servings=plan.recipeIds.reduce((n,id)=>n+((state.recipes.find(r=>r.id===id)||{}).servingsPerBatch||4),0);
-  const isThis=state.week===mondayOf(new Date().toISOString().slice(0,10));
-  const todayMon=mondayOf(new Date().toISOString().slice(0,10));
+  const isThis=state.week===currentPrepWeek();
+  const todayMon=currentPrepWeek();
   const history=state.plans.filter(p=>p.weekOf!==state.week && p.weekOf<todayMon && (p.recipeIds||[]).length)
     .slice().sort((a,b)=>b.weekOf.localeCompare(a.weekOf)).slice(0,6);
   const selected=plan.recipeIds.map(id=>state.recipes.find(r=>r.id===id)).filter(Boolean);
@@ -756,7 +759,7 @@ function viewWeek(){
       <button class="btn sm" onclick="shiftWeek(-1)">‹</button>
       <div style="text-align:center">
         <strong>Week of ${fmtWeek(state.week)}</strong>
-        <div class="muted">${isThis?'this week':(state.week<mondayOf(new Date().toISOString().slice(0,10))?'past week':'future week')}</div>
+        <div class="muted">${isThis?'this week':(state.week<currentPrepWeek()?'past week':'future week')}</div>
       </div>
       <button class="btn sm" onclick="shiftWeek(1)">›</button>
     </div>
