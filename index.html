@@ -115,6 +115,9 @@
   .chips{display:flex; gap:8px; overflow-x:auto; padding:2px 2px 4px; margin:0 0 10px; scrollbar-width:none;}
   .chips::-webkit-scrollbar{display:none;}
   .chips .chip{flex:none;}
+  .stickyActions{position:sticky; bottom:-20px; margin:16px -20px -20px; padding:12px 20px calc(16px + env(safe-area-inset-bottom)); background:var(--surface); border-top:1px solid var(--line);}
+  .chips.wrap{flex-wrap:wrap; overflow:visible;}
+  .chip.filt{border-color:var(--accent); color:var(--accent-text);}
   .seg{display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:4px; background:var(--surface-2); border:1px solid var(--line); border-radius:13px; padding:4px; margin-bottom:12px;}
   .seg button{border:0; background:none; color:var(--muted); font-weight:600; font-size:14px; padding:9px 6px; border-radius:9px; cursor:pointer; font-family:inherit;}
   .seg button.on{background:var(--surface); color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.25);}
@@ -278,7 +281,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.7';
+const APP_VERSION='4.9';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -396,8 +399,8 @@ function viewRecipes(){
   let list=state.recipes.filter(r=>r.status!=='retired')
     .filter(r=>!q||r.name.toLowerCase().includes(q)||(r.tags||[]).join(' ').includes(q))
     .filter(r=>proteinMatch(r,prot))
-    .filter(r=>typ==='all'||(typ==='liked'?Object.values(r.ratings||{}).includes('up'):typeBucket(r)===typ))
     .filter(r=>meal==='dinner'?isDinner(r):isPrep(r));
+  list=applyFilters(list,'recipes');
   // Fresh options first; recently cooked sink to the bottom.
   const lastAny=r=>{ const a=r.lastPrepped||null, b=lastDinnerOf(r.id); return [a,b].filter(Boolean).sort().pop()||null; };
   list=list.slice().sort((a,b)=>{ const la=lastAny(a), lb=lastAny(b); return (la||'0000')<(lb||'0000')?-1:(la||'0000')>(lb||'0000')?1:a.name.localeCompare(b.name); });
@@ -415,13 +418,10 @@ function viewRecipes(){
     ${[['all','Any protein'],['chicken','Chicken'],['beef','Beef'],['pork','Pork'],['seafood','Seafood']].map(([k,l])=>
       `<button class="chip ${prot===k?'on':''}" onclick="state.recProt='${k}';save();render()">${l}</button>`).join('')}
   </div>
-  <div class="chips">
-    ${[['all','All styles'],['liked','👍 Liked'],['bowls','Bowls'],['pasta','Pasta'],['soups','Soups and stews'],['plates','Plates and bakes']].map(([k,l])=>
-      `<button class="chip ${typ===k?'on':''}" onclick="state.recType='${k}';save();render()">${l}</button>`).join('')}
-  </div>
+  ${filterBar('recipes')}
   <button class="spark" onclick="openGenerate('${meal}')"><span class="si">✨</span><span><strong>New recipe idea</strong><small>A fresh ${meal==='prep'?'meal prep':'dinner'} recipe that fits your avoid list</small></span></button>
   <p class="muted" style="margin:0 4px 10px">${list.length} recipe${list.length===1?'':'s'}, least recently made first</p>
-  ${list.map(cardRecipe).join('')||'<div class="card"><p class="muted" style="margin:0">No recipes match these filters.</p></div>'}`;
+  ${list.map(cardRecipe).join('')||`<div class="card"><p class="muted" style="margin:0">No recipes match these filters.</p>${activeFilterCount('recipes')?`<button class="link" onclick="clearFilters('recipes')">Clear filters</button>`:''}</div>`}`;
 }
 function cardRecipe(r){
   const m=r.macrosPerServing||{};
@@ -566,6 +566,94 @@ function saveEdit(id, existed){
 }
 
 /* ---- This Week ---- */
+/* ---- Filters (shared by Recipes, Dinners, Meal Prep) ---- */
+// Within a group any checked option matches (OR); across groups every group must match (AND).
+const FILTER_GROUPS=[
+  {key:'time', label:'Cook time', single:true, opts:[['20','20 min or less'],['30','30 min or less'],['45','45 min or less']]},
+  {key:'cuisine', label:'Cuisine', opts:[['italian','Italian'],['mexican','Mexican (mild)'],['asian','Asian (mild)'],['greek','Greek and Mediterranean'],['indian','Indian (mild)'],['american','American comfort']]},
+  {key:'style', label:'Style', opts:[['bowls','Bowls'],['pasta','Pasta and noodles'],['soups','Soups and stews'],['handheld','Sandwiches, wraps, tacos'],['onepan','Sheet pan and one pan'],['salad','Salads']]},
+  {key:'base', label:'Base', opts:[['rice','Rice'],['pasta','Pasta or noodles'],['potato','Potatoes'],['bread','Tortillas or bread']]},
+  {key:'other', label:'Other', opts:[['liked','👍 Liked'],['new','Never made'],['notrecent','Not in the last 30 days'],['protein50','50g+ protein'],['kid','Kid-friendly'],['detailed','Has detailed steps']]}
+];
+const FILTER_RX={
+  italian:/italian|marinara|alfredo|parm|piccata|marsala|ragu|bolognese|carbonara|gnocchi|risotto|ziti|lasagna|minestrone|tuscan|meatball|wedding soup|caprese|prosciutto|scampi|linguine/,
+  mexican:/mexican|taco|burrito|enchilada|quesadilla|fajita|carnitas|verde|chili|salsa|posole/,
+  asian:/asian|teriyaki|korean|bulgogi|japanese|katsu|ramen|udon|lo mein|fried rice|thai|pad thai|vietnamese|pho|banh mi|mongolian|stir-fry|sweet and sour|hawaiian|poke|curry|soy/,
+  greek:/greek|gyro|souvlaki|shawarma|mediterranean|tzatziki|middle-eastern|orzo|pita/,
+  indian:/indian|tikka|masala|curry/,
+  american:/comfort|bbq|burger|meatloaf|pot pie|mac and|chowder|sloppy|shepherd|southern|cheesesteak|philly|stroganoff|casserole|baked potato|tenders|fried chicken|pot roast|dumplings|cobb|french dip|sliders|hash/,
+  bowls:/bowl/,
+  pasta:/pasta|noodle|spaghetti|linguine|fettuccine|penne|ziti|orzo|udon|lo mein|ramen|gnocchi|pappardelle|rigatoni|macaroni|\bmac\b|spaetzle|angel hair|rotini|ditalini/,
+  soups:/soup|stew|chili|chowder|curry|cassoulet|dumplings/,
+  handheld:/sandwich|wrap|taco|burrito|quesadilla|pita|gyro|\bsubs?\b|slider|po' boy|burger|melt|flatbread|cheesesteak|french dip|sloppy joe/,
+  onepan:/sheet-pan|sheet pan|one-pan|one pan|skillet/,
+  salad:/salad/,
+  kid:/kid-friendly|burger|tenders|mac and|\bmac\b|quesadilla|slider|sloppy|taco|fried rice|spaghetti and meatballs|breakfast for dinner|fish and chips/
+};
+const BASE_RX={rice:/\brice\b(?! vinegar)|risotto|arborio|pilaf/, pasta:FILTER_RX.pasta, potato:/potato|fries|hash brown|pierogi/, bread:/tortilla|\bbuns?\b|\brolls?\b|bread|pita|naan|biscuit/};
+function recipeText(r){ return ((r.name||'')+' '+(r.tags||[]).join(' ')).toLowerCase(); }
+function lastMadeAny(r){ return [r.lastPrepped||null, lastDinnerOf(r.id)].filter(Boolean).sort().pop()||null; }
+function filterMatch(r, key, val){
+  const t=recipeText(r);
+  if(key==='time') return !!r.minutes && r.minutes<=+val;
+  if(key==='cuisine'||key==='style') return FILTER_RX[val].test(t);
+  if(key==='base'){ const ing=(r.ingredients||[]).map(i=>i.item).join(' | ').toLowerCase(); return BASE_RX[val].test(ing)||BASE_RX[val].test(t); }
+  if(val==='liked') return Object.values(r.ratings||{}).includes('up');
+  if(val==='new') return !lastMadeAny(r);
+  if(val==='notrecent'){ const l=lastMadeAny(r); return !l || daysBetween(l, localISO())>30; }
+  if(val==='protein50') return ((r.macrosPerServing||{}).protein_g||0)>=50;
+  if(val==='kid') return FILTER_RX.kid.test(t);
+  if(val==='detailed') return !!r.stepsDetailed;
+  return true;
+}
+function getFilters(ctx){ state.filters=state.filters||{}; return state.filters[ctx]=state.filters[ctx]||{}; }
+function activeFilterCount(ctx){ return Object.values(getFilters(ctx)).reduce((n,a)=>n+(a||[]).length,0); }
+function applyFilters(list, ctx){
+  const f=getFilters(ctx);
+  return list.filter(r=>FILTER_GROUPS.every(g=>{ const sel=f[g.key]||[]; return !sel.length || sel.some(v=>filterMatch(r,g.key,v)); }));
+}
+function toggleFilter(ctx, key, val, rerenderDialog){
+  const f=getFilters(ctx); const g=FILTER_GROUPS.find(x=>x.key===key);
+  let sel=f[key]||[];
+  if(sel.includes(val)) sel=sel.filter(v=>v!==val); else sel=g.single?[val]:sel.concat(val);
+  f[key]=sel; state.prepShowAll=false; save();
+  if(rerenderDialog) renderFilterDlg(ctx); render();
+}
+function clearFilters(ctx){ state.filters[ctx]={}; save(); render(); if(document.getElementById('editDlg').open) renderFilterDlg(ctx); }
+function filterLabel(key,val){ const g=FILTER_GROUPS.find(x=>x.key===key); const o=g&&g.opts.find(x=>x[0]===val); return o?o[1]:val; }
+// The Filters button plus a removable chip for each active filter.
+function filterBar(ctx){
+  const f=getFilters(ctx); const n=activeFilterCount(ctx);
+  const pills=FILTER_GROUPS.flatMap(g=>(f[g.key]||[]).map(v=>
+    `<button class="chip on" aria-label="Remove filter ${esc(filterLabel(g.key,v))}" onclick="toggleFilter('${ctx}','${g.key}','${v}')">${esc(filterLabel(g.key,v))} ✕</button>`));
+  return `<div class="chips">
+    <button class="chip ${n?'filt':''}" onclick="openFilters('${ctx}')">⚙︎ Filters${n?` (${n})`:''}</button>
+    ${pills.join('')}
+    ${n>1?`<button class="chip" onclick="clearFilters('${ctx}')">Clear all</button>`:''}
+  </div>`;
+}
+let filterBase=null;
+function openFilters(ctx){ renderFilterDlg(ctx); document.getElementById('editDlg').showModal(); }
+function filterPool(ctx){
+  const live=state.recipes.filter(r=>r.status!=='retired');
+  if(ctx==='dinner') return live.filter(isDinner).filter(r=>proteinMatch(r,state.dinProt||'all'));
+  if(ctx==='prep'){ const plan=currentPlan(); return live.filter(isPrep).filter(r=>!(plan&&plan.recipeIds.includes(r.id))).filter(r=>proteinMatch(r,state.prepProt||'all')); }
+  const meal=state.recMeal||'dinner';
+  return live.filter(r=>meal==='dinner'?isDinner(r):isPrep(r)).filter(r=>proteinMatch(r,state.recProt||'all'));
+}
+// Meal prep recipes don't list cook minutes, so the time group would always come back empty there.
+function groupsFor(ctx){ const prep=ctx==='prep'||(ctx==='recipes'&&(state.recMeal||'dinner')==='prep'); return FILTER_GROUPS.filter(g=>!(prep&&g.key==='time')); }
+function renderFilterDlg(ctx){
+  const f=getFilters(ctx); const n=applyFilters(filterPool(ctx),ctx).length;
+  document.getElementById('editDlg').innerHTML=`<h3>Filters</h3>
+    ${groupsFor(ctx).map(g=>`<label>${esc(g.label)}</label>
+      <div class="chips wrap">${g.opts.map(([v,l])=>`<button class="chip ${(f[g.key]||[]).includes(v)?'on':''}" onclick="toggleFilter('${ctx}','${g.key}','${v}',true)">${esc(l)}</button>`).join('')}</div>`).join('')}
+    <div class="row stickyActions">
+      <button class="btn ghost" onclick="clearFilters('${ctx}')">Clear all</button>
+      <button class="btn primary right" onclick="editDlg.close()">Show ${n} recipe${n===1?'':'s'}</button>
+    </div>`;
+}
+
 /* ---- Cooking view (Meal Prep tab) ---- */
 function detailBtn(r){
   if(r.stepsDetailed||!canGenerate()) return '';
@@ -623,7 +711,7 @@ function viewPrepPicker(plan, need){
   const prot=state.prepProt||'all', q=(state.prepSearch||'').toLowerCase();
   const prevProts=prevWeekProteins();
   const all=state.recipes.filter(r=>r.status!=='retired' && isPrep(r) && !plan.recipeIds.includes(r.id));
-  const list=all.filter(r=>proteinMatch(r,prot))
+  const list=applyFilters(all.filter(r=>proteinMatch(r,prot)),'prep')
     .filter(r=>!q||r.name.toLowerCase().includes(q)||(r.tags||[]).join(' ').includes(q))
     .sort((a,b)=>(meetsFloor(b)-meetsFloor(a)) || ((a.lastPrepped||'0000')<(b.lastPrepped||'0000')?-1:(a.lastPrepped||'0000')>(b.lastPrepped||'0000')?1:0) || a.name.localeCompare(b.name));
   const shown=state.prepShowAll?list:list.slice(0,8);
@@ -633,6 +721,7 @@ function viewPrepPicker(plan, need){
     ${[['all','Any protein'],['chicken','Chicken'],['beef','Beef'],['pork','Pork'],['seafood','Seafood']].map(([k,l])=>
       `<button class="chip ${prot===k?'on':''}" onclick="state.prepProt='${k}';state.prepShowAll=false;save();render()">${l}</button>`).join('')}
   </div>
+  ${filterBar('prep')}
   <div class="toolbar"><input type="search" id="prepSearch" placeholder="Search meal prep recipes" value="${esc(state.prepSearch||'')}" oninput="state.prepSearch=this.value;render();const el=document.getElementById('prepSearch');el.focus();el.setSelectionRange(el.value.length,el.value.length)"></div>
   <button class="spark" onclick="openGenerate('prep')"><span class="si">✨</span><span><strong>New meal prep idea</strong><small>4 servings, ${floorP()}g protein and ${floorF()}g fiber each</small></span></button>
   ${shown.length?`<div class="list">${shown.map(r=>{
@@ -1102,7 +1191,7 @@ function viewDinner(){
     if(mode==='cook'){
       const q=(state.dinSearch||'').toLowerCase();
       const prot=state.dinProt||'all';
-      const ideas=dinnerIdeas().filter(x=>proteinMatch(x.r,prot));
+      const ideas=dinnerIdeas().filter(x=>proteinMatch(x.r,prot)).filter(x=>applyFilters([x.r],'dinner').length);
       const list=q
         ? state.recipes.filter(x=>x.status!=='retired' && (x.name.toLowerCase().includes(q)||(x.tags||[]).join(' ').includes(q))).map(x=>{ const l=lastDinnerOf(x.id); return {r:x, ago:l?daysBetween(l,today):999, liked:Object.values(x.ratings||{}).includes('up')}; })
         : ideas.slice(0,8);
@@ -1111,6 +1200,7 @@ function viewDinner(){
         ${[['all','Any protein'],['chicken','Chicken'],['beef','Beef'],['pork','Pork'],['seafood','Seafood']].map(([k,l])=>
           `<button class="chip ${prot===k?'on':''}" onclick="state.dinProt='${k}';save();render()">${l}</button>`).join('')}
       </div>
+      ${filterBar('dinner')}
       <button class="spark" onclick="openGenerate('dinner','${iso}')"><span class="si">✨</span><span><strong>New recipe idea</strong><small>${canGenerate()?'Get a fresh ':'Set up AI ideas to get a fresh '}${prot==='all'?'':esc(prot)+' '}dinner that fits your avoid list</small></span></button>
       <div class="toolbar">
         <input type="search" placeholder="Search all recipes" value="${esc(state.dinSearch||'')}" oninput="state.dinSearch=this.value;render();const el=document.querySelector('.toolbar input');el.focus();el.setSelectionRange(el.value.length,el.value.length)">
