@@ -271,7 +271,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.3';
+const APP_VERSION='4.4';
 let toastTimer=null;
 function toast(msg){
   const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
@@ -1049,7 +1049,10 @@ function viewDinner(){
 }
 function scrollDaysToSelected(){
   const el=document.getElementById('day-'+(state.dinDate||localISO())); const strip=document.getElementById('days');
-  if(el&&strip) strip.scrollLeft=el.offsetLeft-strip.clientWidth/2+el.clientWidth/2;
+  if(!el||!strip) return;
+  // Measure against the strip itself (not the page), so the selected day lands centered at any screen width.
+  const r=el.getBoundingClientRect(), sr=strip.getBoundingClientRect();
+  strip.scrollLeft += (r.left - sr.left) - (strip.clientWidth - r.width)/2;
 }
 
 /* ---- New recipe ideas (AI) ---- */
