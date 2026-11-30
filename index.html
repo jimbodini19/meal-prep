@@ -155,6 +155,9 @@
   .spark small{display:block; color:var(--muted); font-size:13px;}
 
   #toast{position:fixed; bottom:calc(84px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); max-width:calc(100vw - 32px); background:var(--ink); color:var(--bg); padding:10px 18px; border-radius:99px; font-size:13.5px; font-weight:600; z-index:99; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  #toast.act{pointer-events:auto; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 8px 8px 16px; white-space:normal; border-radius:16px; width:calc(100vw - 32px); max-width:480px; text-align:left;}
+  .toastAct{flex:none;}
+  .toastAct{border:0; background:var(--accent); color:var(--accent-ink); font-weight:700; border-radius:99px; padding:6px 14px; font-size:13.5px; cursor:pointer; font-family:inherit;}
   #toast.show{opacity:1; transform:translateX(-50%) translateY(-4px);}
   .toolbar{display:flex; gap:8px; margin:2px 0 10px;}
   .toolbar input{flex:1;}
@@ -275,11 +278,16 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.6';
+const APP_VERSION='4.7';
 let toastTimer=null;
-function toast(msg){
-  const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
-  clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.classList.remove('show'),1900);
+function toast(msg, actionLabel, action){
+  const el=document.getElementById('toast'); el.textContent=msg;
+  if(actionLabel){
+    const b=document.createElement('button'); b.textContent=actionLabel; b.className='toastAct';
+    b.onclick=()=>{ el.classList.remove('show'); action(); }; el.appendChild(b);
+  }
+  el.classList.toggle('act', !!actionLabel); el.classList.add('show');
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.classList.remove('show'), actionLabel?6000:1900);
 }
 async function api(action, payload){
   if(!state.endpoint) return null;
@@ -611,6 +619,37 @@ function toggleStep(id,i){
 }
 function resetSteps(id){ (state.cookDone||{})[id]=[]; save(); render(); }
 
+function viewPrepPicker(plan, need){
+  const prot=state.prepProt||'all', q=(state.prepSearch||'').toLowerCase();
+  const prevProts=prevWeekProteins();
+  const all=state.recipes.filter(r=>r.status!=='retired' && isPrep(r) && !plan.recipeIds.includes(r.id));
+  const list=all.filter(r=>proteinMatch(r,prot))
+    .filter(r=>!q||r.name.toLowerCase().includes(q)||(r.tags||[]).join(' ').includes(q))
+    .sort((a,b)=>(meetsFloor(b)-meetsFloor(a)) || ((a.lastPrepped||'0000')<(b.lastPrepped||'0000')?-1:(a.lastPrepped||'0000')>(b.lastPrepped||'0000')?1:0) || a.name.localeCompare(b.name));
+  const shown=state.prepShowAll?list:list.slice(0,8);
+  return `
+  <div class="sectionTitle">Pick ${need} more <span class="secCount">${list.length} meal prep recipe${list.length===1?'':'s'}</span></div>
+  <div class="chips" role="group" aria-label="Protein">
+    ${[['all','Any protein'],['chicken','Chicken'],['beef','Beef'],['pork','Pork'],['seafood','Seafood']].map(([k,l])=>
+      `<button class="chip ${prot===k?'on':''}" onclick="state.prepProt='${k}';state.prepShowAll=false;save();render()">${l}</button>`).join('')}
+  </div>
+  <div class="toolbar"><input type="search" id="prepSearch" placeholder="Search meal prep recipes" value="${esc(state.prepSearch||'')}" oninput="state.prepSearch=this.value;render();const el=document.getElementById('prepSearch');el.focus();el.setSelectionRange(el.value.length,el.value.length)"></div>
+  <button class="spark" onclick="openGenerate('prep')"><span class="si">✨</span><span><strong>New meal prep idea</strong><small>4 servings, ${floorP()}g protein and ${floorF()}g fiber each</small></span></button>
+  ${shown.length?`<div class="list">${shown.map(r=>{
+    const m=r.macrosPerServing||{}; const ok=meetsFloor(r)||plan.override;
+    const same=prevProts.includes(proteinOf(r));
+    return `<div class="lrow">
+      <div class="flex1">
+        <div class="title">${esc(r.name)}</div>
+        <div class="meta" style="margin-top:2px"><span>${m.protein_g??'?'}g protein</span><span>${m.fiber_g??'?'}g fiber</span>
+          <span>${r.lastPrepped?'Last prepped '+esc(fmtWeek(r.lastPrepped)):'Never prepped'}</span>${same?'<span>Same protein as last week</span>':''}</div>
+      </div>
+      ${ok?`<button class="btn sm primary" onclick="toggleWeek('${r.id}')">Add</button>`:`<span class="badge b-bad">Under floor</span>`}
+    </div>`;}).join('')}</div>
+    ${list.length>shown.length?`<button class="btn block" style="margin-bottom:12px" onclick="state.prepShowAll=true;render()">Show all ${list.length}</button>`:''}`
+  :`<div class="card"><p class="muted" style="margin:0">${q?'No meal prep recipes match that search.':'No '+esc(prot)+' meal prep recipes yet. Try a new recipe idea.'}</p></div>`}`;
+}
+
 function viewWeek(){
   const plan=currentPlan()||{weekOf:state.week, recipeIds:[], override:false, prepped:false, groceryChecked:{}, extras:[]};
   const shape=state.prefs?.prepModel?.defaultShape||{recipesPerWeek:2,servingsPerRecipe:4,totalServings:8};
@@ -663,14 +702,7 @@ function viewWeek(){
   </div>
 
   ${plan.prepped?'':`
-  ${complete?'':`<div class="card">
-    <div class="row">
-      <div class="flex1"><strong>Pick ${shape.recipesPerWeek-chosen} more</strong>
-      <div class="muted" style="margin-top:2px">Pick from your meal prep recipes. The ones you haven't had lately are listed first.</div></div>
-      <button class="btn primary" onclick="state.recMeal='prep';go('recipes')">Browse</button>
-    </div>
-  </div>
-  <button class="spark" onclick="openGenerate('prep')"><span class="si">✨</span><span><strong>New meal prep idea</strong><small>4 servings, ${floorP()}g protein and ${floorF()}g fiber each</small></span></button>`}
+  ${complete?'':viewPrepPicker(plan, shape.recipesPerWeek-chosen)}
   <div class="card">
     <div class="row" style="flex-wrap:nowrap">
       <input type="checkbox" id="ovr" ${plan.override?'checked':''} onchange="setOverride(this.checked)" style="width:20px;height:20px">
@@ -720,10 +752,15 @@ function toggleWeek(id){
   let plan=currentPlan();
   if(!plan){ plan={weekOf:state.week, recipeIds:[], override:false, prepped:false, groceryChecked:{}, extras:[]}; state.plans.push(plan); }
   const i=plan.recipeIds.indexOf(id);
-  if(i>=0) plan.recipeIds.splice(i,1); else plan.recipeIds.push(id);
+  const removing=i>=0;
+  if(removing) plan.recipeIds.splice(i,1); else plan.recipeIds.push(id);
   const shape=state.prefs?.prepModel?.defaultShape||{recipesPerWeek:2};
-  toast(`Week of ${fmtWeek(state.week)}: ${plan.recipeIds.length}/${shape.recipesPerWeek} meals`);
   save(); render(); pushPlan(plan);
+  if(removing){
+    // Removing is one tap, so it gets an Undo that puts the recipe back in the same slot.
+    const name=(state.recipes.find(r=>r.id===id)||{}).name||'Recipe';
+    toast(`Removed ${name}`, 'Undo', ()=>{ const p=currentPlan(); if(p&&!p.recipeIds.includes(id)){ p.recipeIds.splice(Math.min(i,p.recipeIds.length),0,id); save(); render(); pushPlan(p); toast('Put back'); } });
+  } else toast(`Week of ${fmtWeek(state.week)}: ${plan.recipeIds.length} of ${shape.recipesPerWeek} picked`);
 }
 function setOverride(v){
   let plan=currentPlan();
