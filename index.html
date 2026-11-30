@@ -126,6 +126,11 @@
   /* week strip on the Dinners tab */
   .days{display:flex; gap:6px; overflow-x:auto; padding:2px 2px 6px; margin:0 -14px 12px; padding-left:14px; padding-right:14px; scroll-snap-type:x proximity; scrollbar-width:none;}
   .days::-webkit-scrollbar{display:none;}
+  .daynav{display:flex; align-items:center; gap:8px; margin:2px 0 10px;}
+  .daynav .btn.sm{min-width:44px; font-size:18px; padding:6px 12px;}
+  .daynav .btn.ghost{font-size:14px; min-width:0;}
+  .datepick{position:relative; flex:1; margin:0; display:flex; align-items:center; justify-content:center; height:40px; border:1px solid var(--line-2); background:var(--surface-2); border-radius:10px; color:var(--ink); font-size:15px; font-weight:600; cursor:pointer;}
+  .datepick input{position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer; padding:0; border:0;}
   .day{flex:none; width:52px; border:1px solid var(--line); background:var(--surface); border-radius:14px; padding:7px 0 6px; text-align:center; cursor:pointer; scroll-snap-align:center; color:var(--ink); font-family:inherit;}
   .day .dw{display:block; font-size:11.5px; color:var(--muted); font-weight:600;}
   .day .dn{display:block; font-family:var(--font-head); font-size:19px; font-weight:700; line-height:1.2;}
@@ -229,7 +234,7 @@ function load(){
     const s = JSON.parse(localStorage.getItem(LS_KEY));
     if(s && s.recipes){ if(!s.endpoint) s.endpoint = DEFAULT_ENDPOINT; if(!s.dinners) s.dinners=[]; return s; }
   }catch(e){}
-  return {endpoint:DEFAULT_ENDPOINT, recipes:structuredClone(SEED_RECIPES), plans:[], dinners:[], prefs:structuredClone(SEED_PREFS), tab:'dinner', week:nextMonday(), search:''};
+  return {endpoint:DEFAULT_ENDPOINT, recipes:structuredClone(SEED_RECIPES), plans:[], dinners:[], prefs:structuredClone(SEED_PREFS), tab:'week', week:nextMonday(), search:''};
 }
 function save(){ localStorage.setItem(LS_KEY, JSON.stringify(state)); }
 /* New recipes shipped in app updates get merged in (never overwriting existing ones), then pushed to the backend. */
@@ -266,7 +271,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.2';
+const APP_VERSION='4.3';
 let toastTimer=null;
 function toast(msg){
   const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
@@ -338,7 +343,7 @@ setInterval(()=>{ if((state.pending||[]).length && state.endpoint) flushPending(
 document.addEventListener('visibilitychange', ()=>{ if(!document.hidden && state.endpoint) pullAll(true); });
 
 /* ================= RENDER ================= */
-const TABS=[['dinner','🍽️','Dinners'],['week','🗓️','Meal Prep'],['grocery','🛒','Grocery'],['recipes','📖','Recipes'],['settings','⚙️','Settings']];
+const TABS=[['week','🗓️','Meal Prep'],['dinner','🍽️','Dinners'],['grocery','🛒','Grocery'],['recipes','📖','Recipes'],['settings','⚙️','Settings']];
 function updateBadge(){
   const badge=document.getElementById('syncBadge');
   const pend=(state.pending||[]).length;
@@ -927,12 +932,20 @@ function dayIcon(d){ if(!d||!d.type) return ''; return d.type==='recipe'?'🍳':
 
 function viewDays(sel){
   const today=localISO(); const out=[];
+  // Arrows step one day; the date button opens the phone's calendar picker for any date.
+  const nav=`<div class="daynav">
+    <button class="btn sm" aria-label="Previous day" onclick="setDinDate(addDaysISO('${sel}',-1))">‹</button>
+    <label class="datepick"><span>📅 ${esc(fmtDay(sel))}</span>
+      <input type="date" aria-label="Pick a date" value="${sel}" onclick="try{this.showPicker()}catch(e){}" onchange="if(this.value)setDinDate(this.value)"></label>
+    <button class="btn sm" aria-label="Next day" onclick="setDinDate(addDaysISO('${sel}',1))">›</button>
+    ${sel!==today?`<button class="btn sm ghost" onclick="setDinDate('${today}')">Today</button>`:''}
+  </div>`;
   for(let n=-6;n<=13;n++){
-    const iso=addDaysISO(today,n); const dt=new Date(iso+'T12:00:00');
+    const iso=addDaysISO(sel,n); const dt=new Date(iso+'T12:00:00');
     out.push(`<button class="day ${iso===sel?'sel':''} ${iso===today?'today':''} ${iso<today?'past':''}" id="day-${iso}" aria-label="${esc(fmtLong(iso))}" onclick="setDinDate('${iso}')">
       <span class="dw">${iso===today?'Today':dt.toLocaleDateString(undefined,{weekday:'short'})}</span><span class="dn">${dt.getDate()}</span><span class="di">${dayIcon(dinnerOn(iso))||'&nbsp;'}</span></button>`);
   }
-  return `<div class="days" id="days">${out.join('')}</div>`;
+  return nav+`<div class="days" id="days">${out.join('')}</div>`;
 }
 
 function viewDinner(){
