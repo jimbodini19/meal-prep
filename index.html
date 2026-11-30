@@ -275,7 +275,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.5';
+const APP_VERSION='4.6';
 let toastTimer=null;
 function toast(msg){
   const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
@@ -464,13 +464,14 @@ function cardRecipe(r){
     </div>`:''}
     ${action}
     <button class="link" style="margin-top:4px" onclick="toggleDetail('${r.id}')">Details</button>
-    <div id="det-${r.id}" style="display:none; margin-top:6px">
+    <div id="det-${r.id}" style="display:${detStyle(r.id)}; margin-top:6px">
       <div class="muted" style="margin-bottom:8px">${history.length?esc(history.join('. '))+'.':'Not made yet.'}</div>
       <div class="row" style="margin-bottom:6px">${rate(people()[0])}</div>
       <div class="row">${rate(people()[1]||'Partner')}</div>
       <h4 class="sub">Ingredients, ${r.servingsPerBatch||4} servings</h4>
       ${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}
       <h4 class="sub">Steps</h4>
+      ${detailBtn(r)}
       <ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
       ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
       <div class="row" style="margin-top:10px">
@@ -480,7 +481,10 @@ function cardRecipe(r){
     </div>
   </div>`;
 }
-function toggleDetail(id){ const el=document.getElementById('det-'+id); el.style.display= el.style.display==='none'?'block':'none'; }
+// Remembers which panels are open so a re-render (sync, rating, new steps) does not snap them shut.
+const openDetails=new Set();
+function toggleDetail(id){ const el=document.getElementById('det-'+id); const show=el.style.display==='none'; el.style.display=show?'block':'none'; if(show) openDetails.add(id); else openDetails.delete(id); }
+function detStyle(id){ return openDetails.has(id)?'block':'none'; }
 function rate(id,person,val){
   const r=state.recipes.find(x=>x.id===id); if(!r) return;
   r.ratings=r.ratings||{};
@@ -555,6 +559,23 @@ function saveEdit(id, existed){
 
 /* ---- This Week ---- */
 /* ---- Cooking view (Meal Prep tab) ---- */
+function detailBtn(r){
+  if(r.stepsDetailed||!canGenerate()) return '';
+  const busy=(window.detailBusy||{})[r.id];
+  return `<button class="btn sm block" style="margin:6px 0" ${busy?'disabled':''} onclick="event.stopPropagation();detailSteps('${r.id}')">${busy?'<span class="spin"></span>Writing detailed steps, about 20 seconds':'✨ Add more detail to these steps'}</button>`;
+}
+async function detailSteps(id){
+  window.detailBusy=window.detailBusy||{}; window.detailBusy[id]=true; render();
+  try{
+    const out=await api('detailSteps',{id});
+    if(!out||!out.recipe) throw new Error((out&&out.error)||'No steps came back.');
+    const i=state.recipes.findIndex(x=>x.id===id); if(i>=0) state.recipes[i]=out.recipe;
+    if(state.cookDone) state.cookDone[id]=[];
+    save(); toast('Detailed steps saved');
+  }catch(e){ toast(String(e.message||e).replace(/^Error: /,'')); }
+  window.detailBusy[id]=false; render();
+}
+
 function viewCook(r){
   const open=!!(state.cookOpen||{})[r.id];
   if(!open) return `<button class="btn sm block" style="margin-top:12px" onclick="toggleCook('${r.id}')">📖 Recipe and steps</button>`;
@@ -563,6 +584,7 @@ function viewCook(r){
     <h4 class="sub">Ingredients for ${r.servingsPerBatch||4} servings</h4>
     <div>${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}</div>
     <h4 class="sub">Steps <span class="muted" style="font-weight:500">(tap a step when it's done)</span></h4>
+    ${detailBtn(r)}
     <ol class="cooksteps">${(r.steps||[]).map((st,i)=>`<li class="${done.includes(i)?'done':''}" onclick="toggleStep('${r.id}',${i})">${esc(st)}</li>`).join('')}</ol>
     ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
     <div class="row" style="margin-top:8px">
@@ -1019,7 +1041,7 @@ function viewDinner(){
         <button class="btn sm" onclick="setDinner('${iso}',{type:'',recipeId:null})">Change</button>
         <button class="btn sm ghost danger right" onclick="clearDinner('${iso}')">Clear</button>
       </div>
-      <div id="det-dinsteps" style="display:none; margin-top:12px"><ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>
+      <div id="det-dinsteps" style="display:${detStyle('dinsteps')}; margin-top:12px">${detailBtn(r)}<ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>
     </div>
     ${past?'':`
     <div class="sectionTitle">Shopping list <span class="secCount">${done} of ${keys.length}</span></div>
