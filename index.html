@@ -144,6 +144,10 @@
   .day.sel{background:var(--accent); border-color:var(--accent); color:var(--accent-ink); opacity:1;}
   .day.sel .dw{color:var(--accent-ink);}
 
+  .plans{margin:10px 0 2px; display:grid; gap:6px;}
+  .plan{display:flex; align-items:center; gap:10px; background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:8px 10px; font-size:14px;}
+  .plan .pt{font-weight:700; white-space:nowrap;}
+  .pdot{color:var(--accent-text); font-size:18px; line-height:12px;}
   .choices{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px;}
   .choice{border:1px solid var(--line-2); background:var(--surface-2); border-radius:14px; padding:12px 6px; text-align:center; font-weight:600; font-size:14px; cursor:pointer; color:var(--ink); font-family:inherit;}
   .choice .ci{display:block; font-size:22px; margin-bottom:3px;}
@@ -284,7 +288,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.10';
+const APP_VERSION='5.0';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -382,7 +386,7 @@ function render(){
   else if(state.tab==='dinner') v.innerHTML=viewDinner();
   else v.innerHTML=viewSettings();
   if(state.authNeeded && state.tab!=='settings') v.insertAdjacentHTML('afterbegin', `<div class="banner">This phone needs the planner passcode to sync. <button class="link" onclick="go('settings')">Enter it in Settings</button></div>`);
-  if(state.tab==='dinner') scrollDaysToSelected();
+  if(state.tab==='dinner'){ scrollDaysToSelected(); loadEvening(false); }
 }
 function go(t){ state.tab=t; save(); render(); window.scrollTo(0,0); }
 
@@ -989,13 +993,11 @@ function viewSettings(){
     </div>
   </div>
   <div class="card">
-    <h3>Seed / backup</h3>
+    <h3>Backup</h3>
     <div class="row" style="margin-top:6px">
-      <button class="btn" onclick="pushSeed(false)">Push seed data</button>
-      <button class="btn danger" onclick="pushSeed(true)">Force reseed</button>
-      <button class="btn" onclick="exportJson()">Export JSON</button>
+      <button class="btn" onclick="exportJson()">Download a backup</button>
     </div>
-    <p class="muted" style="margin-top:8px">Push seed loads this app's built-in data into an empty backend. Force reseed overwrites everything in the Sheet. Export downloads a full backup of what this device sees.</p>
+    <p class="muted" style="margin-top:8px">Saves everything this phone sees (recipes, prep weeks, dinners) as a file. The Sheet is the main copy; this is a spare.</p>
   </div>
   <div class="card">
     <h3>Passcode</h3>
@@ -1033,15 +1035,6 @@ async function testConn(){
   saveEndpoint();
   try{ const d=await api('getAll',{}); alert('Connected. Backend has '+ (d.recipes||[]).length +' recipes.'); state.online=true; render(); }
   catch(e){ alert('Failed: '+e.message); }
-}
-async function pushSeed(force){
-  if(!state.endpoint){ alert('Set the endpoint URL first.'); return; }
-  if(force && !confirm('Overwrite EVERYTHING in the backend with the current data on this device?')) return;
-  try{
-    const out=await api('seedAll',{force, recipes:{recipes:state.recipes}, plans:{weeks:state.plans}, dinners:state.dinners||[], prefs:state.prefs});
-    alert('Seeded: '+JSON.stringify(out.seeded||out));
-    pullAll(true);
-  }catch(e){ alert('Seed failed: '+e.message); }
 }
 function exportJson(){
   const blob=new Blob([JSON.stringify({prefs:state.prefs, recipes:state.recipes, plans:state.plans, dinners:state.dinners||[]},null,2)],{type:'application/json'});
@@ -1121,6 +1114,32 @@ function shareDinnerList(iso){
 function secName(c){ const n={'produce':'Produce','bakery':'Bakery','meat-seafood':'Meat and seafood','dairy-eggs':'Dairy and eggs','grains-pasta':'Grains and pasta','canned-dry':'Canned and dry goods','condiments-spices':'Condiments and spices','frozen':'Frozen','other':'Other'}; return n[c]||c; }
 function dayIcon(d){ if(!d||!d.type) return ''; return d.type==='recipe'?'🍳':d.type==='out'?'🍷':'🥡'; }
 
+/* ---- Evening plans from your calendars (shown on Dinners) ---- */
+// Asks the backend for events between 4 and 10 PM on your calendars, at most every 10 minutes.
+let eveningLoading=false;
+async function loadEvening(force){
+  if(!state.endpoint || (state.apiVersion||1)<4 || eveningLoading) return;
+  const ev=state.evening||{};
+  if(!force && ev.at && Date.now()-ev.at<10*60*1000) return;
+  eveningLoading=true;
+  try{
+    const from=addDaysISO(localISO(),-6), to=addDaysISO(localISO(),20);
+    const out=await api('eveningPlans',{from,to});
+    if(out&&out.events){ state.evening={at:Date.now(), events:out.events}; save(); if(state.tab==='dinner') render(); }
+  }catch(e){}
+  eveningLoading=false;
+}
+function plansOn(iso){ return ((state.evening||{}).events||[]).filter(e=>e.date===iso); }
+function viewPlans(iso, d){
+  const ev=plansOn(iso); if(!ev.length) return '';
+  const isOut=d&&d.type==='out';
+  return `<div class="plans">${ev.map(e=>`<div class="plan">
+      <span class="pt">📅 ${esc(e.time)}</span>
+      <span class="flex1">${esc(e.title)}${e.location?` <span class="muted">· ${esc(e.location)}</span>`:''}</span>
+      ${e.looksLikeDinner&&!isOut?`<button class="btn sm primary" onclick="setDinner('${iso}',{type:'out',note:${esc(JSON.stringify(e.location||e.title))}})">Set as eating out</button>`:''}
+    </div>`).join('')}</div>`;
+}
+
 function viewDays(sel){
   const today=localISO(); const out=[];
   // Arrows step one day; the date button opens the phone's calendar picker for any date.
@@ -1134,7 +1153,7 @@ function viewDays(sel){
   for(let n=-6;n<=13;n++){
     const iso=addDaysISO(sel,n); const dt=new Date(iso+'T12:00:00');
     out.push(`<button class="day ${iso===sel?'sel':''} ${iso===today?'today':''} ${iso<today?'past':''}" id="day-${iso}" aria-label="${esc(fmtLong(iso))}" onclick="setDinDate('${iso}')">
-      <span class="dw">${iso===today?'Today':dt.toLocaleDateString(undefined,{weekday:'short'})}</span><span class="dn">${dt.getDate()}</span><span class="di">${dayIcon(dinnerOn(iso))||'&nbsp;'}</span></button>`);
+      <span class="dw">${iso===today?'Today':dt.toLocaleDateString(undefined,{weekday:'short'})}</span><span class="dn">${dt.getDate()}</span><span class="di">${dayIcon(dinnerOn(iso))||(plansOn(iso).length?'<span class="pdot">•</span>':'&nbsp;')}</span></button>`);
   }
   return nav+`<div class="days" id="days">${out.join('')}</div>`;
 }
@@ -1159,6 +1178,7 @@ function viewDinner(){
     <div class="hero">
       <div class="eyebrow">${esc(title)}${sub?', '+esc(sub.split(', ').slice(1).join(', ')):''}</div>
       <h2>${esc(r.name)}</h2>
+      ${viewPlans(iso,d)}
       <div class="meta">
         <span>Serves ${r.servingsPerBatch||2}</span>
         ${r.minutes?`<span>${r.minutes} min</span>`:''}
@@ -1228,6 +1248,7 @@ function viewDinner(){
     <div class="hero">
       <div class="eyebrow">${esc(sub||'')}</div>
       <h2>${esc(title)}</h2>
+      ${viewPlans(iso,d)}
       <div class="muted">${mode==='out'?'Eating out.':mode==='leftovers'?'Leftovers night.':past?'What did you have?':'What are you doing for dinner?'}</div>
       <div class="choices" role="group" aria-label="Dinner plan">
         <button class="choice ${mode==='cook'?'on':''}" onclick="${mode==='cook'?'':`setDinner('${iso}',{type:''})`}"><span class="ci">🍳</span>Cook</button>

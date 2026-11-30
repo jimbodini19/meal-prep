@@ -4,7 +4,8 @@
  * Storage: this spreadsheet. Tabs: Recipes, WeeklyPlans, Dinners, Prefs.
  * API: POST JSON {action, payload} to the deployed /exec URL.
  * Actions: getAll, saveRecipe, deleteRecipe, savePlan, deletePlan,
- *          saveDinner, deleteDinner, savePrefs, seedAll, generateRecipe
+ *          saveDinner, deleteDinner, savePrefs, seedAll, generateRecipe,
+ *          detailSteps, eveningPlans
  *
  * Script properties (Project Settings > Script properties):
  *   APP_PASSCODE       required on every call once set. Both phones enter it in Settings.
@@ -22,7 +23,7 @@
  * Keep the same deployment so the /exec URL does not change.
  */
 
-var API_VERSION = 3;
+var API_VERSION = 4;
 var MEALS_CAL_NAME = 'Meals';
 
 var RECIPE_HEADERS = ['id', 'json', 'name', 'status', 'protein_g', 'fiber_g', 'updatedAt'];
@@ -121,6 +122,7 @@ function doPost(e) {
     else if (action === 'deletePlan') out = deleteKeyed_('WeeklyPlans', p.weekOf);
     else if (action === 'saveDinner') out = saveDinner_(p);
     else if (action === 'deleteDinner') out = deleteKeyed_('Dinners', p.date);
+    else if (action === 'eveningPlans') out = eveningPlans_(p);
     else if (action === 'savePrefs') out = upsert_('Prefs', 'prefs', ['prefs', JSON.stringify(p), now_()]);
     else if (action === 'seedAll') out = seedAll_(p);
     else out = { error: 'unknown action: ' + action };
@@ -290,6 +292,41 @@ function recipeSummary_(id) {
   if (!r) return '';
   var ings = (r.ingredients || []).map(function (i) { return '- ' + i.item; }).join('\n');
   return r.name + (ings ? '\n\nIngredients:\n' + ings : '');
+}
+
+/* ================= Evening plans from your own calendars ================= */
+// Reads the default calendar plus any calendars named in the DINNER_CALENDARS script property
+// (comma-separated, default "L+J"). Returns only events that overlap 4 PM to 10 PM, so work
+// meetings during the day never reach the app. Never reads the Meals calendar.
+var DINNER_RX_ = /dinner|supper|restaurant|reservation|resy|opentable|tock|date night|steakhouse|sushi|pizza|tacos|bistro|grill|brewery|out to eat|happy hour/i;
+function eveningPlans_(p) {
+  var tz = Session.getScriptTimeZone();
+  var from = dateFromIso_(p.from), to = dateFromIso_(p.to);
+  to.setDate(to.getDate() + 1);
+  if ((to - from) / 864e5 > 31) return { error: 'Range too long' };
+  var names = String(prop_('DINNER_CALENDARS') || 'L+J').split(',').map(function (x) { return x.trim(); }).filter(String);
+  var cals = [CalendarApp.getDefaultCalendar()];
+  names.forEach(function (n) { CalendarApp.getCalendarsByName(n).forEach(function (c) { cals.push(c); }); });
+  var mealsId = prop_('MEALS_CAL_ID');
+  var seen = {}, out = [];
+  cals.forEach(function (cal) {
+    if (!cal || cal.getId() === mealsId) return;
+    cal.getEvents(from, to).forEach(function (ev) {
+      if (ev.isAllDayEvent()) return;
+      var st = ev.getStartTime(), en = ev.getEndTime();
+      var day = Utilities.formatDate(st, tz, 'yyyy-MM-dd');
+      var startH = +Utilities.formatDate(st, tz, 'H') + (+Utilities.formatDate(st, tz, 'm')) / 60;
+      var endH = Utilities.formatDate(en, tz, 'yyyy-MM-dd') > day ? 24 : +Utilities.formatDate(en, tz, 'H') + (+Utilities.formatDate(en, tz, 'm')) / 60;
+      if (endH <= 16 || startH >= 22) return;
+      var title = ev.getTitle() || '(busy)';
+      var k = day + '|' + title + '|' + startH;
+      if (seen[k]) return; seen[k] = 1;
+      out.push({ date: day, time: Utilities.formatDate(st, tz, 'h:mm a'), title: title.slice(0, 80),
+        location: String(ev.getLocation() || '').slice(0, 80), looksLikeDinner: DINNER_RX_.test(title + ' ' + ev.getLocation()) });
+    });
+  });
+  out.sort(function (a, b) { return a.date === b.date ? (a.time < b.time ? -1 : 1) : (a.date < b.date ? -1 : 1); });
+  return { ok: true, events: out };
 }
 
 /* ================= Google Calendar ================= */
@@ -485,6 +522,18 @@ function detailSteps_(p) {
   var r = readJsonCol_('Recipes').filter(function (x) { return x.id === p.id; })[0];
   if (!r) return { error: 'Recipe not found: ' + p.id };
   var prefs = readJsonCol_('Prefs')[0] || {};
+  var out = anthropic_(key, detailRequest_(r, prefs));
+  var block = (out.content || []).filter(function (c) { return c.type === 'tool_use'; })[0];
+  var res = applyDetailedSteps_(r, block && block.input && block.input.steps);
+  if (res.error) return res;
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try { upsert_('Recipes', r.id, recipeRow_(r)); }
+  finally { lock.releaseLock(); }
+  return { ok: true, recipe: r };
+}
+
+function detailRequest_(r, prefs) {
   var avoid = ((prefs.avoid || {}).hard || []).join('; ');
   var prompt = [
     'Rewrite the cooking steps for this recipe so a home cook can follow them without guessing. Keep the same ingredients and quantities; do not add new ingredients.',
@@ -496,9 +545,11 @@ function detailSteps_(p) {
     'Ingredients: ' + (r.ingredients || []).map(function (i) { return i.qty + ' ' + i.unit + ' ' + i.item + (i.prepNote ? ' (' + i.prepNote + ')' : ''); }).join('; '),
     'Current steps: ' + (r.steps || []).join(' / ')
   ].filter(String).join('\n');
-  var out = anthropic_(key, { model: model_(), max_tokens: 3000, tools: [STEPS_TOOL_], tool_choice: { type: 'auto' }, messages: [{ role: 'user', content: prompt }] });
-  var block = (out.content || []).filter(function (c) { return c.type === 'tool_use'; })[0];
-  var steps = block && block.input && block.input.steps;
+  return { model: model_(), max_tokens: 3000, tools: [STEPS_TOOL_], tool_choice: { type: 'auto' }, messages: [{ role: 'user', content: prompt }] };
+}
+
+// Checks the new steps and puts them on the recipe object (caller saves it). Returns {ok} or {error}.
+function applyDetailedSteps_(r, steps) {
   if (typeof steps === 'string') { try { steps = JSON.parse(steps); } catch (e) { steps = steps.split(/\n+/); } }
   if (!Array.isArray(steps) || steps.length < 3) return { error: 'Could not get detailed steps. Try again.' };
   steps = steps.map(function (x) { return String(x).replace(/^\s*\d+[.)]\s*/, '').slice(0, 600); }).filter(String).slice(0, 14);
@@ -508,11 +559,61 @@ function detailSteps_(p) {
   if (!r.stepsShort) r.stepsShort = r.steps;
   r.steps = steps;
   r.stepsDetailed = true;
+  return { ok: true };
+}
+
+/* ---- Detailed steps for every recipe, via the Anthropic Message Batches API ----
+ * Run detailAllStart() once: it sends every recipe that lacks detailed steps as one batch
+ * (half the normal price). Batches usually finish within an hour. Then run detailAllFinish():
+ * it saves the results and reports how many were done. Running Finish early just says "still working". */
+function detailAllStart() {
+  var key = prop_('ANTHROPIC_API_KEY');
+  if (!key) { Logger.log('No ANTHROPIC_API_KEY'); return; }
+  var prefs = readJsonCol_('Prefs')[0] || {};
+  var todo = readJsonCol_('Recipes').filter(function (r) { return r.status !== 'retired' && !r.stepsDetailed && /^[A-Za-z0-9_-]{1,64}$/.test(r.id); });
+  if (!todo.length) { Logger.log('Every recipe already has detailed steps.'); return; }
+  var res = UrlFetchApp.fetch('https://api.anthropic.com/v1/messages/batches', {
+    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+    headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+    payload: JSON.stringify({ requests: todo.map(function (r) { return { custom_id: r.id, params: detailRequest_(r, prefs) }; }) })
+  });
+  var body = JSON.parse(res.getContentText() || '{}');
+  if (res.getResponseCode() !== 200) { Logger.log('Batch not started: ' + res.getResponseCode() + ' ' + ((body.error && body.error.message) || '')); return; }
+  PropertiesService.getScriptProperties().setProperty('DETAIL_BATCH_ID', body.id);
+  Logger.log('Started batch ' + body.id + ' for ' + todo.length + ' recipes. Run detailAllFinish() in a while.');
+}
+
+function detailAllFinish() {
+  var key = prop_('ANTHROPIC_API_KEY');
+  var id = prop_('DETAIL_BATCH_ID');
+  if (!id) { Logger.log('No batch running. Run detailAllStart() first.'); return; }
+  var hdr = { 'x-api-key': key, 'anthropic-version': '2023-06-01' };
+  var info = JSON.parse(UrlFetchApp.fetch('https://api.anthropic.com/v1/messages/batches/' + id, { headers: hdr, muteHttpExceptions: true }).getContentText() || '{}');
+  if (info.processing_status !== 'ended') {
+    var c = info.request_counts || {};
+    Logger.log('Still working: ' + (c.succeeded || 0) + ' done, ' + (c.processing || 0) + ' to go. Try again later.');
+    return;
+  }
+  var lines = UrlFetchApp.fetch(info.results_url, { headers: hdr, muteHttpExceptions: true }).getContentText().split('\n');
+  var byId = {};
+  readJsonCol_('Recipes').forEach(function (r) { byId[r.id] = r; });
+  var saved = 0, failed = [];
   var lock = LockService.getScriptLock();
-  lock.waitLock(20000);
-  try { upsert_('Recipes', r.id, recipeRow_(r)); }
-  finally { lock.releaseLock(); }
-  return { ok: true, recipe: r };
+  lock.waitLock(30000);
+  try {
+    lines.forEach(function (line) {
+      if (!line.trim()) return;
+      var item; try { item = JSON.parse(line); } catch (e) { return; }
+      var r = byId[item.custom_id];
+      if (!r || r.stepsDetailed) return;
+      var msg = item.result && item.result.type === 'succeeded' ? item.result.message : null;
+      var block = msg && (msg.content || []).filter(function (c) { return c.type === 'tool_use'; })[0];
+      var res = applyDetailedSteps_(r, block && block.input && block.input.steps);
+      if (res.ok) { upsert_('Recipes', r.id, recipeRow_(r)); saved++; } else failed.push(r.name);
+    });
+  } finally { lock.releaseLock(); }
+  PropertiesService.getScriptProperties().deleteProperty('DETAIL_BATCH_ID');
+  Logger.log('Saved detailed steps for ' + saved + ' recipes.' + (failed.length ? ' Skipped ' + failed.length + ' (tap the button on those to retry): ' + failed.join('; ') : ''));
 }
 
 // Editor helper: detail several recipes at once, e.g. this week's prep.
@@ -658,8 +759,9 @@ function bannedIn_(r) {
 
 function seedAll_(p) {
   var existing = readJsonCol_('Recipes');
-  if (existing.length > 0 && !p.force) {
-    return { error: 'Recipes tab is not empty. Pass force:true to overwrite everything.' };
+  // Never overwrite a Sheet that already has recipes. New recipes go in with importSeedRecipes (add-only).
+  if (existing.length > 0) {
+    return { error: 'The Sheet already has recipes, so seeding is turned off to protect them.' };
   }
   setup();
   ['Recipes', 'WeeklyPlans', 'Dinners', 'Prefs'].forEach(clearData_);
