@@ -871,7 +871,7 @@ function isPrep(r){ const m=mealOf(r); return m==='prep'||m==='both'; }
 function dinnerOn(iso){ return (state.dinners||[]).find(d=>d.date===iso); }
 function dinnerSync(){ return (state.apiVersion||1)>=2; }
 function canGenerate(){ return (state.apiVersion||1)>=3 && !!(state.features&&state.features.generate); }
-function proteinMatch(r,p){ if(!p||p==='all') return true; const x=proteinOf(r); return p==='seafood'?['shrimp','salmon','fish'].includes(x)||/cod|tuna|halibut|tilapia|scallop/.test((r.tags||[]).join(' ')+' '+r.name.toLowerCase()):x===p; }
+function proteinMatch(r,p){ if(!p||p==='all') return true; const x=proteinOf(r); return p==='seafood'?['shrimp','salmon','fish'].includes(x)||/seafood|cod|tuna|halibut|tilapia|scallop|crab|clam/.test((r.tags||[]).join(' ')+' '+r.name.toLowerCase()):x===p; }
 // Last time a recipe was cooked for dinner, derived from the dinner log (no separate counter to drift).
 function lastDinnerOf(id){ const ds=(state.dinners||[]).filter(d=>d.type==='recipe'&&d.recipeId===id&&d.date<=localISO()).map(d=>d.date).sort(); return ds.length?ds[ds.length-1]:null; }
 function timesDinnerOf(id){ return (state.dinners||[]).filter(d=>d.type==='recipe'&&d.recipeId===id&&d.date<=localISO()).length; }

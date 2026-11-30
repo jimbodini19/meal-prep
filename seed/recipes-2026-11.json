@@ -1,0 +1,11528 @@
+{
+"recipes": [
+{
+"id": "sc001",
+"meal": "dinner",
+"name": "Lemon Herb Roast Chicken Thighs with Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"chicken",
+"sheet-pan"
+],
+"ingredients": [
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "boneless chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Toss potatoes with oil and roast at 425F for 15 min.",
+"Add seasoned thighs, lemon slices, and green beans; roast 25 min more to 175F.",
+"Squeeze roasted lemon over everything."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 6,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc002",
+"meal": "dinner",
+"name": "Chicken Piccata with Angel Hair",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"chicken",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "pounded thin"
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "angel hair pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "flour",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "capers",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Dredge chicken in flour; brown in butter 3 min a side, set aside.",
+"Add broth, lemon juice, and capers; simmer 2 min, return chicken.",
+"Toss pasta and spinach in the pan sauce."
+],
+"macrosPerServing": {
+"protein_g": 52,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc003",
+"meal": "dinner",
+"name": "Honey Garlic Chicken with Rice and Broccoli",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"chicken",
+"asian-mild"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "boneless chicken thighs",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "honey",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": "minced"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Start the rice.",
+"Brown chicken 6 min; add garlic, honey, and soy and simmer until sticky.",
+"Steam broccoli and serve together."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 5,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc004",
+"meal": "dinner",
+"name": "Chicken Caesar Wraps",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"chicken",
+"wraps",
+"quick"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "rotisserie chicken",
+"category": "meat-seafood",
+"prepNote": "shredded"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "large flour tortillas",
+"category": "bakery",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "romaine heart",
+"category": "produce",
+"prepNote": "chopped"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "Caesar dressing",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "shaved parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "croutons",
+"category": "bakery",
+"prepNote": "crushed"
+}
+],
+"steps": [
+"Toss chicken, romaine, dressing, parmesan, and croutons.",
+"Fill tortillas, roll tight, and toast seam-side down 2 min."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc005",
+"meal": "dinner",
+"name": "Chicken Marsala with Mashed Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"chicken",
+"italian",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "pounded thin"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "cremini mushrooms",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "Marsala wine",
+"category": "other",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil and mash potatoes with milk and half the butter.",
+"Brown chicken; set aside. Cook mushrooms in remaining butter 5 min.",
+"Add Marsala and broth, reduce by half, return chicken to warm through."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 5,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc006",
+"meal": "dinner",
+"name": "Sheet-Pan Chicken Sausage, Potatoes, and Zucchini",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"chicken",
+"sheet-pan"
+],
+"ingredients": [
+{
+"qty": 12,
+"unit": "oz",
+"item": "chicken sausage (mild)",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "zucchini",
+"category": "produce",
+"prepNote": "half-moons"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "Italian seasoning",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes with oil at 425F for 15 min.",
+"Add sausage and zucchini with seasoning; roast 15 min more."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 5,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc007",
+"meal": "dinner",
+"name": "Chicken Fried Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"asian-mild",
+"quick"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "cooked white rice",
+"category": "grains-pasta",
+"prepNote": "day-old is best"
+},
+{
+"qty": 3,
+"unit": "whole",
+"item": "eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": "sliced"
+}
+],
+"steps": [
+"Cook chicken in a hot pan 5 min; push aside and scramble eggs.",
+"Add carrots and rice, stir-fry 4 min.",
+"Season with soy and green onions."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 4,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc008",
+"meal": "dinner",
+"name": "Chicken Pot Pie with Puff Pastry Top",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 50,
+"tags": [
+"chicken",
+"comfort",
+"bake"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 1,
+"unit": "sheet",
+"item": "puff pastry",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "diced"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "flour",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook onion and chicken in butter 6 min; stir in flour.",
+"Add broth, milk, and carrots; simmer until thick.",
+"Pour into a baking dish, top with pastry, bake at 400F for 22 min."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 5,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc009",
+"meal": "dinner",
+"name": "Greek Chicken Pitas with Tzatziki",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"greek"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "pita breads",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "tzatziki",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled, diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded romaine",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Marinate chicken in lemon, oregano, and a little oil 10 min.",
+"Sear 6 to 7 min until cooked.",
+"Fill warm pitas with chicken, romaine, cucumber, and tzatziki."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 4,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc010",
+"meal": "dinner",
+"name": "Chicken Taco Rice Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"mexican-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild taco seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "avocado",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice. Season chicken and sear 5 min a side, then slice.",
+"Warm beans.",
+"Build bowls with rice, beans, chicken, cheese, avocado, and sour cream."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 10,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc011",
+"meal": "dinner",
+"name": "Chicken and Green Bean Stir-Fry with Noodles",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"asian-mild",
+"noodles"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "lo mein noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": "trimmed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "julienned"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "oyster sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "fresh ginger",
+"category": "produce",
+"prepNote": "grated"
+}
+],
+"steps": [
+"Boil noodles.",
+"Stir-fry chicken 5 min, add green beans and carrot for 4 min.",
+"Toss in noodles with soy, oyster sauce, and ginger."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 5,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc012",
+"meal": "dinner",
+"name": "Crispy Chicken Cutlets with Lemon Arugula Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"chicken",
+"quick"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "pounded thin"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "arugula",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Dip cutlets in egg, then panko mixed with parmesan.",
+"Pan-fry in oil 3 to 4 min a side.",
+"Top with arugula dressed in lemon and oil."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 4,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc013",
+"meal": "dinner",
+"name": "Chicken Tikka Masala (Mild) with Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"chicken",
+"indian-mild"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "garam masala",
+"category": "condiments-spices",
+"prepNote": "mild"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "grated"
+},
+{
+"qty": 2,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "basmati rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Start the rice. Brown chicken 5 min.",
+"Soften onion and garlic, add garam masala, passata, and cream.",
+"Simmer chicken in the sauce 12 min."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 4,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc014",
+"meal": "dinner",
+"name": "Chicken and Broccoli Baked Ziti",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"chicken",
+"pasta",
+"bake"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "rotisserie chicken",
+"category": "meat-seafood",
+"prepNote": "shredded"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "ziti",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "Alfredo sauce",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded mozzarella",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil ziti, adding broccoli for the last 2 min.",
+"Toss with chicken and Alfredo, top with cheeses.",
+"Bake at 400F for 15 min until bubbly."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 5,
+"calories": 900,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc015",
+"meal": "dinner",
+"name": "BBQ Chicken Baked Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 60,
+"tags": [
+"chicken",
+"potatoes"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "rotisserie chicken",
+"category": "meat-seafood",
+"prepNote": "shredded"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "large russet potatoes",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "mild BBQ sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake potatoes at 425F for 50 min.",
+"Warm chicken in BBQ sauce.",
+"Split potatoes, load with chicken, cheese, sour cream, and green onion."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 7,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc016",
+"meal": "dinner",
+"name": "Chicken Shawarma Rice Plates (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"chicken",
+"middle-eastern"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "ground cumin",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "sweet paprika",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "basmati rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "hummus",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "plain Greek yogurt",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Rub chicken with cumin, paprika, and oil; roast at 425F for 20 min, then slice.",
+"Cook rice.",
+"Plate with rice, cucumber, hummus, and a yogurt drizzle."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 6,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc017",
+"meal": "dinner",
+"name": "Creamy Tuscan-Style Chicken with Spinach",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"chicken",
+"italian",
+"creamy"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "Italian seasoning",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "penne",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Sear chicken 6 min a side; set aside.",
+"Cook garlic, add cream, parmesan, and seasoning; wilt in spinach.",
+"Return chicken; serve over penne."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 3,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc018",
+"meal": "dinner",
+"name": "Chicken Noodle Soup",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"chicken",
+"soup",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "boneless chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "diced"
+},
+{
+"qty": 4,
+"unit": "oz",
+"item": "egg noodles",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer chicken, carrot, celery, and onion in broth 20 min.",
+"Shred chicken, add noodles, simmer 7 min."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 4,
+"calories": 560,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc019",
+"meal": "dinner",
+"name": "Crispy Ranch Chicken Tenders with Oven Fries",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"chicken",
+"kid-friendly"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken tenders",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "russet potatoes",
+"category": "produce",
+"prepNote": "peeled, cut into fries"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "ranch dressing",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake fries at 425F for 30 min.",
+"Coat tenders in egg and panko; bake on a rack for the last 18 min.",
+"Serve with ranch."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 5,
+"calories": 860,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc020",
+"meal": "dinner",
+"name": "Chicken Enchiladas Verde (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"chicken",
+"mexican-mild",
+"bake"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "rotisserie chicken",
+"category": "meat-seafood",
+"prepNote": "shredded"
+},
+{
+"qty": 6,
+"unit": "whole",
+"item": "small flour tortillas",
+"category": "bakery",
+"prepNote": "not corn"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "mild salsa verde",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded Monterey Jack",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "pinto beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+}
+],
+"steps": [
+"Mix chicken, beans, and half the salsa.",
+"Roll in tortillas, top with remaining salsa and cheese.",
+"Bake at 375F for 20 min; serve with sour cream."
+],
+"macrosPerServing": {
+"protein_g": 52,
+"fiber_g": 7,
+"calories": 860,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc021",
+"meal": "dinner",
+"name": "Lemon Orzo Chicken Skillet",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"chicken",
+"one-pan"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "orzo",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2.5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "crumbled feta",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown chicken 5 min.",
+"Add orzo and broth, cover and simmer 12 min.",
+"Stir in lemon, spinach, and feta."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 4,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc022",
+"meal": "dinner",
+"name": "Chicken Katsu with Rice and Cabbage",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"chicken",
+"japanese-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "butterflied"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "shredded cabbage",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "tonkatsu sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice.",
+"Bread chicken in egg and panko; pan-fry 4 min a side.",
+"Slice and serve with rice, cabbage, and tonkatsu sauce."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 4,
+"calories": 860,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc023",
+"meal": "dinner",
+"name": "Chicken Gyro Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"chicken",
+"greek",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "chickpeas",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "tzatziki",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "crumbled feta",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Season chicken with oregano and lemon; sear and slice.",
+"Cook rice; warm chickpeas.",
+"Build bowls and top with tzatziki and feta."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 7,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc024",
+"meal": "dinner",
+"name": "Chicken and Dumplings",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 50,
+"tags": [
+"chicken",
+"comfort",
+"soup"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "boneless chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "biscuit mix",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer chicken and vegetables in broth 20 min; shred chicken.",
+"Mix biscuit mix and milk, drop spoonfuls onto the simmering soup.",
+"Cover and cook 15 min without lifting the lid."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc025",
+"meal": "dinner",
+"name": "Basil Parmesan Chicken Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "penne",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "fresh basil",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta. Blend basil, parmesan, oil, and garlic (no nuts).",
+"Sear chicken 6 min.",
+"Toss pasta, chicken, and basil sauce."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc026",
+"meal": "dinner",
+"name": "Chicken Cordon Bleu Bake",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"chicken",
+"bake"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "pounded thin"
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "deli ham",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "Swiss cheese",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "Dijon mustard (smooth)",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Layer ham and Swiss on chicken, roll and secure.",
+"Brush with Dijon, coat with panko, bake at 400F for 25 min.",
+"Roast green beans alongside."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 2,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc027",
+"meal": "dinner",
+"name": "Chicken Teriyaki Udon",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"japanese-mild",
+"noodles"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 2,
+"unit": "pack",
+"item": "udon noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby bok choy",
+"category": "produce",
+"prepNote": "chopped"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "sliced"
+}
+],
+"steps": [
+"Stir-fry chicken 6 min.",
+"Add vegetables 3 min, then udon and teriyaki; toss 2 min."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc028",
+"meal": "dinner",
+"name": "Rotisserie Chicken Cobb Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 15,
+"tags": [
+"chicken",
+"salad",
+"quick"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "rotisserie chicken",
+"category": "meat-seafood",
+"prepNote": "chopped"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "romaine heart",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "bacon",
+"category": "meat-seafood",
+"prepNote": "cooked"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hard-boiled eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "avocado",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "blue cheese crumbles",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "ranch dressing",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Chop everything and arrange in rows over romaine.",
+"Dress with ranch."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 8,
+"calories": 680,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc029",
+"meal": "dinner",
+"name": "Chicken Paprikash with Egg Noodles",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"chicken",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "sweet paprika",
+"category": "condiments-spices",
+"prepNote": "not hot"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "egg noodles",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown chicken; set aside. Cook onion 6 min with paprika.",
+"Add broth and chicken, simmer 15 min.",
+"Stir in sour cream off heat; serve over noodles."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 3,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc030",
+"meal": "dinner",
+"name": "Chicken Philly Cheesesteaks",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"chicken",
+"sandwich"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "shaved thin"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hoagie rolls",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "provolone",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "cremini mushrooms",
+"category": "produce",
+"prepNote": "sliced"
+}
+],
+"steps": [
+"Cook onions and mushrooms 8 min.",
+"Add chicken, cook 4 min, top with provolone to melt.",
+"Pile into toasted rolls."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sc031",
+"meal": "prep",
+"name": "Chicken and White Bean Cassoulet Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"bowl",
+"stew"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "boneless chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "peeled, sliced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried thyme",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown chicken; set aside. Soften onion and carrots.",
+"Add beans, broth, thyme, and chicken; simmer 25 min.",
+"Cook rice; portion stew over rice into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 12,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc032",
+"meal": "prep",
+"name": "Chicken Lentil Soup with Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"soup"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "brown lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, cubed"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 7,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tsp",
+"item": "ground cumin",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer everything except chicken 15 min.",
+"Add chicken, simmer 15 min, then shred back in.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 14,
+"calories": 620,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc033",
+"meal": "prep",
+"name": "Chicken Black Bean Enchilada Rice Bake",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"mexican-mild",
+"bake"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "cooked, shredded"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "mild red enchilada sauce",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded Mexican-blend cheese",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice; mix with beans, chicken, and most of the sauce.",
+"Top with remaining sauce and cheese, bake at 375F for 20 min.",
+"Cut into 4 portions."
+],
+"macrosPerServing": {
+"protein_g": 60,
+"fiber_g": 11,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc034",
+"meal": "prep",
+"name": "Chicken Chickpea Tikka Bowls (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"indian-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "chickpeas",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "plain Greek yogurt",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "garam masala",
+"category": "condiments-spices",
+"prepNote": "mild"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "basmati rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown chicken; add passata, garam masala, and chickpeas.",
+"Simmer 15 min, stir in yogurt off heat.",
+"Portion over rice into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 60,
+"fiber_g": 11,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc035",
+"meal": "prep",
+"name": "Chicken Sausage and Kale Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"pasta"
+],
+"ingredients": [
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "chicken sausage (mild)",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "bunch",
+"item": "lacinato kale",
+"category": "produce",
+"prepNote": "stems removed"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta. Brown sausage and chicken.",
+"Wilt kale with garlic, toss with pasta and parmesan.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 10,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc036",
+"meal": "prep",
+"name": "Greek Chicken Orzo with Chickpeas",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"greek"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "orzo",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "chickpeas",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled, add day of"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "crumbled feta",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "lemons",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast chicken with lemon and oregano at 425F for 18 min.",
+"Cook orzo; toss with chickpeas and lemon.",
+"Portion with chicken and feta; add cucumber the day you eat it."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 10,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc037",
+"meal": "prep",
+"name": "Chicken Pinto Bean Chili Verde (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"chili",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "pinto beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "mild salsa verde",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, cubed"
+}
+],
+"steps": [
+"Simmer everything 30 min.",
+"Shred chicken back into the pot.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 13,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc038",
+"meal": "prep",
+"name": "Chicken Broccoli Rice Casserole",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"bake",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "cooked, diced"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "brown rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "navy beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice. Steam broccoli soft.",
+"Mix everything with milk and most of the cheese, top with the rest.",
+"Bake at 375F for 20 min; cut into 4."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 8,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc039",
+"meal": "prep",
+"name": "Honey Mustard Chicken with Lentil Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "chicken thighs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "honey",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "red lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "peeled"
+}
+],
+"steps": [
+"Roast chicken and carrots brushed with honey mustard at 425F for 25 min.",
+"Cook rice and lentils together in one pot.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 11,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sc040",
+"meal": "prep",
+"name": "Chicken Minestrone with Ditalini",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"chicken",
+"soup",
+"italian"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "chicken breast",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "ditalini pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "zucchini",
+"category": "produce",
+"prepNote": "peeled, diced"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown chicken. Add broth, passata, beans, and zucchini; simmer 15 min.",
+"Add pasta, cook 9 min.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 12,
+"calories": 600,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb001",
+"meal": "dinner",
+"name": "Classic Beef Tacos with Flour Tortillas",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"beef",
+"mexican-mild",
+"quick"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "whole",
+"item": "small flour tortillas",
+"category": "bakery",
+"prepNote": "not corn"
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild taco seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded lettuce",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "refried beans",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef with taco seasoning and a splash of water.",
+"Warm tortillas and beans.",
+"Build tacos with lettuce, cheese, and sour cream."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 6,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb002",
+"meal": "dinner",
+"name": "Pan-Seared Ribeye with Garlic Mashed Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"beef",
+"steak"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "whole",
+"item": "ribeye steaks (10 oz each)",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "asparagus",
+"category": "produce",
+"prepNote": "trimmed"
+}
+],
+"steps": [
+"Boil and mash potatoes with milk, butter, and garlic.",
+"Sear steaks 4 min a side, rest 5 min.",
+"Roast or saute asparagus."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 5,
+"calories": 980,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb003",
+"meal": "dinner",
+"name": "Beef and Broccoli with Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"asian-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "flank steak",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "oyster sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "cornstarch",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Start rice.",
+"Sear beef in batches; set aside. Cook broccoli 3 min.",
+"Add sauce mixed with cornstarch, return beef, toss until glossy."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 5,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb004",
+"meal": "dinner",
+"name": "Spaghetti and Meatballs",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"beef",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "plain breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "spaghetti",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 24,
+"unit": "oz",
+"item": "marinara sauce (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Mix beef, breadcrumbs, egg, and parmesan; roll 12 meatballs.",
+"Brown, then simmer in marinara 20 min.",
+"Serve over spaghetti."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 6,
+"calories": 920,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb005",
+"meal": "dinner",
+"name": "Steak and Onion Quesadillas",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "sirloin steak",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 4,
+"unit": "whole",
+"item": "large flour tortillas",
+"category": "bakery",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded Monterey Jack",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild fajita seasoning",
+"category": "condiments-spices",
+"prepNote": "no chili heat"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "guacamole",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook onion 6 min; add seasoned steak 3 min.",
+"Fill tortillas with steak and cheese; toast 3 min a side.",
+"Serve with guacamole."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 4,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb006",
+"meal": "dinner",
+"name": "Shepherd's Pie with Ground Beef",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 55,
+"tags": [
+"beef",
+"comfort",
+"bake"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "russet potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "tomato paste",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil and mash potatoes with butter.",
+"Brown beef with onion; add carrots, tomato paste, and broth; simmer 10 min.",
+"Top with potatoes, bake at 400F for 20 min."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 6,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb007",
+"meal": "dinner",
+"name": "Korean-Style Beef Bulgogi Rice Bowls (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"beef",
+"korean-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "ribeye",
+"category": "meat-seafood",
+"prepNote": "shaved thin"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "whole",
+"item": "Asian pear",
+"category": "produce",
+"prepNote": "peeled, grated"
+},
+{
+"qty": 2,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "short-grain rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Marinate beef in soy, sugar, pear, and garlic 15 min.",
+"Sear in a very hot pan 2 to 3 min.",
+"Serve over rice with wilted spinach (no sesame)."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb008",
+"meal": "dinner",
+"name": "Cheeseburger Pasta Skillet",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"beef",
+"pasta",
+"one-pan",
+"kid-friendly"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "elbow macaroni",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "ketchup",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "yellow mustard",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef.",
+"Add pasta, broth, and milk; cover and simmer 12 min.",
+"Stir in cheese, ketchup, and mustard."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 4,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb009",
+"meal": "dinner",
+"name": "Beef Chili Mac (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"beef",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "elbow macaroni",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "kidney beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild chili seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef with seasoning.",
+"Add passata, beans, pasta, and 1.5 cups water; simmer covered 12 min.",
+"Top with cheddar."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 9,
+"calories": 840,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb010",
+"meal": "dinner",
+"name": "Steak Salad with Blue Cheese and Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"beef",
+"salad"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "sirloin steak",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "mixed greens",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "blue cheese crumbles",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "balsamic vinaigrette",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 25 min.",
+"Sear steak 4 min a side, rest and slice.",
+"Toss greens with vinaigrette, top with steak, potatoes, and blue cheese."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 6,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb011",
+"meal": "dinner",
+"name": "Beef Tips with Gravy over Egg Noodles",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"beef",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "sirloin tips",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "cremini mushrooms",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "flour",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "egg noodles",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef tips; set aside. Cook onion and mushrooms.",
+"Stir in flour, add broth, return beef; simmer 20 min.",
+"Serve over noodles."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb012",
+"meal": "dinner",
+"name": "Philly Cheesesteaks",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"sandwich"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "ribeye",
+"category": "meat-seafood",
+"prepNote": "shaved thin"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hoagie rolls",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "provolone",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "white mushrooms",
+"category": "produce",
+"prepNote": "sliced"
+}
+],
+"steps": [
+"Cook onions and mushrooms 8 min.",
+"Add beef, cook 2 min, top with provolone to melt.",
+"Pile into toasted rolls."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 3,
+"calories": 900,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb013",
+"meal": "dinner",
+"name": "Swedish Meatballs with Mashed Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"beef",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "plain breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.25,
+"unit": "tsp",
+"item": "ground allspice",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Make small meatballs with beef, crumbs, egg, and allspice; brown.",
+"Add broth and cream, simmer 12 min until thick.",
+"Serve with mashed potatoes."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 4,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb014",
+"meal": "dinner",
+"name": "Beef Stir-Fry with Udon",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"asian-mild",
+"noodles"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "flank steak",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 2,
+"unit": "pack",
+"item": "udon noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": "trimmed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Sear beef in batches.",
+"Stir-fry vegetables 3 min.",
+"Add udon, beef, and teriyaki; toss 2 min."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 4,
+"calories": 800,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb015",
+"meal": "dinner",
+"name": "Sloppy Joes with Oven Fries",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"beef",
+"sandwich",
+"kid-friendly"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "brioche buns",
+"category": "bakery",
+"prepNote": "no sesame"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "ketchup",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "Worcestershire sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "russet potatoes",
+"category": "produce",
+"prepNote": "peeled, cut into fries"
+}
+],
+"steps": [
+"Bake fries at 425F for 30 min.",
+"Brown beef; add passata, ketchup, sugar, and Worcestershire; simmer 10 min.",
+"Spoon onto toasted buns."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 5,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb016",
+"meal": "dinner",
+"name": "Steak Frites with Herb Butter",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"beef",
+"steak",
+"french"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "whole",
+"item": "NY strip steaks (8 oz each)",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "russet potatoes",
+"category": "produce",
+"prepNote": "peeled, cut into fries"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "fresh parsley",
+"category": "produce",
+"prepNote": "chopped"
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "mixed greens",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake fries at 425F for 30 min.",
+"Sear steaks 4 min a side; rest.",
+"Top with butter mashed with parsley; serve with greens."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 5,
+"calories": 980,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb017",
+"meal": "dinner",
+"name": "Beef Enchiladas (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"beef",
+"mexican-mild",
+"bake"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "whole",
+"item": "small flour tortillas",
+"category": "bakery",
+"prepNote": "not corn"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "mild red enchilada sauce",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "pinto beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef with half the beans.",
+"Roll in tortillas, top with sauce, remaining beans, and cheese.",
+"Bake at 375F for 20 min."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 8,
+"calories": 900,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb018",
+"meal": "dinner",
+"name": "Mongolian Beef (Mild) with Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"beef",
+"asian-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "flank steak",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "cornstarch",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Toss beef in cornstarch, pan-fry until crisp.",
+"Simmer soy, sugar, and garlic 2 min; toss beef in sauce.",
+"Serve over rice with green onions."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb019",
+"meal": "dinner",
+"name": "Beef Ragu over Pappardelle",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 50,
+"tags": [
+"beef",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "pappardelle",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "finely diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "finely diced"
+},
+{
+"qty": 24,
+"unit": "oz",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Soften carrot and onion; brown beef.",
+"Add milk, then passata; simmer 30 min.",
+"Toss with pasta and parmesan."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 5,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb020",
+"meal": "dinner",
+"name": "Hamburger Steaks with Onion Gravy",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"beef",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": "4 patties"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "yellow onions",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "flour",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+}
+],
+"steps": [
+"Sear patties 4 min a side; set aside.",
+"Cook onions 10 min, stir in flour and broth.",
+"Return patties to simmer 8 min; serve with mashed potatoes."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb021",
+"meal": "dinner",
+"name": "Beef and Bean Burritos",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "extra-large flour tortillas",
+"category": "bakery",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "refried beans",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "cooked rice",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild taco seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+}
+],
+"steps": [
+"Brown beef with seasoning.",
+"Layer beans, rice, beef, and cheese on tortillas; roll.",
+"Toast seam-side down 3 min."
+],
+"macrosPerServing": {
+"protein_g": 50,
+"fiber_g": 10,
+"calories": 940,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb022",
+"meal": "dinner",
+"name": "Steak and Potato Sheet Pan",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"beef",
+"sheet-pan"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "sirloin steak",
+"category": "meat-seafood",
+"prepNote": "1-inch cubes"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "garlic powder",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 20 min.",
+"Add broccoli and steak, roast 8 to 10 min more."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 6,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb023",
+"meal": "dinner",
+"name": "Beef Pho-Style Noodle Soup (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"beef",
+"soup",
+"vietnamese-mild"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "sirloin steak",
+"category": "meat-seafood",
+"prepNote": "sliced paper thin"
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "rice noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "inch",
+"item": "fresh ginger",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "star anise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "bean sprouts",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "bunch",
+"item": "fresh basil",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer broth with onion, ginger, and star anise 20 min; strain.",
+"Soak noodles, divide into bowls with raw beef.",
+"Ladle boiling broth over; top with sprouts and basil."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 3,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb024",
+"meal": "dinner",
+"name": "Beef Stroganoff Meatball Skillet",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"beef",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": "small meatballs"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "cremini mushrooms",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "egg noodles",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown meatballs and mushrooms.",
+"Add broth and noodles, simmer covered 10 min.",
+"Stir in sour cream off heat."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 3,
+"calories": 840,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb025",
+"meal": "dinner",
+"name": "Beef Gyros with Tzatziki",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"beef",
+"greek"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "garlic powder",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "pita breads",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "tzatziki",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded romaine",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Press seasoned beef into a thin sheet on a tray; bake at 400F for 15 min, slice into strips.",
+"Warm pitas.",
+"Fill with beef, romaine, cucumber, and tzatziki."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 4,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb026",
+"meal": "dinner",
+"name": "French Dip Sandwiches",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"sandwich"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "deli roast beef",
+"category": "meat-seafood",
+"prepNote": "thin sliced"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hoagie rolls",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "Swiss cheese",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "Worcestershire sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer broth with Worcestershire.",
+"Dip beef briefly, pile on rolls with Swiss, broil 2 min.",
+"Serve with the jus for dipping."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 2,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb027",
+"meal": "dinner",
+"name": "Beef Lo Mein",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"beef",
+"asian-mild",
+"noodles"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "flank steak",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "lo mein noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "shredded cabbage",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "julienned"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "oyster sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil noodles. Sear beef.",
+"Stir-fry cabbage and carrot 3 min.",
+"Toss in noodles, beef, soy, and oyster sauce."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb028",
+"meal": "dinner",
+"name": "Meatloaf with Roasted Carrots",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 70,
+"tags": [
+"beef",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "85/15 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "plain breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "ketchup",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "grated"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "peeled"
+}
+],
+"steps": [
+"Mix beef, crumbs, egg, and onion; shape a loaf, glaze with ketchup.",
+"Bake at 375F for 55 min with carrots alongside.",
+"Rest 10 min before slicing."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 5,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb029",
+"meal": "dinner",
+"name": "Steak Burrito Bowls with Cilantro Lime Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"beef",
+"mexican-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "flank steak",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lime",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "fresh cilantro",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "avocado",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice; stir in lime and cilantro.",
+"Sear steak 5 min a side, rest and slice.",
+"Build bowls with beans, avocado, and cheese."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 10,
+"calories": 800,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb030",
+"meal": "dinner",
+"name": "Beef Barley Soup",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 60,
+"tags": [
+"beef",
+"soup"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "beef chuck",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "pearl barley",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef.",
+"Add vegetables, broth, and barley; simmer 45 min."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 8,
+"calories": 580,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sb031",
+"meal": "prep",
+"name": "Beef and Black Bean Chili with Rice (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"chili",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild chili seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef with onion and seasoning.",
+"Add passata and beans; simmer 25 min.",
+"Portion over rice into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 14,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb032",
+"meal": "prep",
+"name": "Beef Bolognese with Chickpea Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": "finely diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "finely diced"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Soften carrot and onion, brown beef.",
+"Add passata, simmer 25 min.",
+"Toss with pasta and portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 60,
+"fiber_g": 12,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb033",
+"meal": "prep",
+"name": "Beef Teriyaki Bowls with Lentil Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"asian-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "flank steak",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "red lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice and lentils together.",
+"Sear beef, toss in teriyaki.",
+"Portion with steamed broccoli into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 10,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb034",
+"meal": "prep",
+"name": "Beef and Lentil Shepherd's Bake",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"bake",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "brown lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "russet potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "tomato paste",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook lentils 20 min. Boil and mash potatoes.",
+"Brown beef, add lentils, carrots, paste, and broth; simmer 10 min.",
+"Top with potatoes, bake at 400F for 20 min; cut into 4."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 12,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb035",
+"meal": "prep",
+"name": "Beef Barley and White Bean Stew",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"stew"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "beef chuck",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "pearl barley",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown beef; add everything except beans and simmer 60 min.",
+"Add beans for the last 10 min.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 13,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb036",
+"meal": "prep",
+"name": "Steak and Potato Hash with Black Beans",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"skillet"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "sirloin steak",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, cubed"
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "smoked paprika (mild)",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 25 min.",
+"Sear steak and onion with paprika; stir in beans.",
+"Combine and portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 11,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb037",
+"meal": "prep",
+"name": "Beef Burrito Bake with Pinto Beans",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"mexican-mild",
+"bake"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "pinto beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "mild salsa (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice; brown beef.",
+"Layer rice, beans, beef, and salsa in a dish; top with cheese.",
+"Bake at 375F for 20 min; cut into 4."
+],
+"macrosPerServing": {
+"protein_g": 60,
+"fiber_g": 13,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb038",
+"meal": "prep",
+"name": "Beef Stroganoff with Chickpea Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"pasta",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "sirloin steak",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "cremini mushrooms",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium beef broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "plain Greek yogurt",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "flour",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Sear beef; set aside. Cook mushrooms, stir in flour and broth.",
+"Return beef, simmer 5 min, stir in yogurt off heat.",
+"Toss with pasta and portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 10,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb039",
+"meal": "prep",
+"name": "Italian Wedding Soup with Beef Meatballs",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"soup",
+"italian"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": "small meatballs"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "plain breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "acini di pepe pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Roll small meatballs; brown.",
+"Simmer in broth with beans 10 min, add pasta 8 min.",
+"Stir in spinach; portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 9,
+"calories": 600,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sb040",
+"meal": "prep",
+"name": "Korean-Style Beef with Kidney Bean Rice (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"beef",
+"korean-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "kidney beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "shredded"
+}
+],
+"steps": [
+"Brown beef with garlic; add soy and sugar.",
+"Cook rice and fold in beans.",
+"Portion with carrots into 4 containers (no sesame)."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 10,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp001",
+"meal": "dinner",
+"name": "Pork Tenderloin with Apples and Mashed Sweet Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"pork",
+"fall"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "apples",
+"category": "produce",
+"prepNote": "peeled, sliced"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "sweet potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried thyme",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "apple cider",
+"category": "other",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil and mash sweet potatoes with butter.",
+"Sear tenderloin, roast at 425F for 15 min to 145F.",
+"Cook apples in the pan with cider and thyme; spoon over sliced pork."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 7,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp002",
+"meal": "dinner",
+"name": "Pork Carnitas Tacos (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "precooked carnitas or pork shoulder",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "whole",
+"item": "small flour tortillas",
+"category": "bakery",
+"prepNote": "not corn"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "orange",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lime",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "fresh cilantro",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cabbage",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Crisp pork in a hot skillet with orange and lime juice.",
+"Warm tortillas.",
+"Top with cabbage, cilantro, and sour cream."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 6,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp003",
+"meal": "dinner",
+"name": "Breaded Pork Cutlets with Lemon and Green Beans",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"quick"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "boneless pork loin chops",
+"category": "meat-seafood",
+"prepNote": "pounded thin"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Bread pork in egg and panko; pan-fry 3 min a side.",
+"Saute green beans.",
+"Serve with lemon wedges."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp004",
+"meal": "dinner",
+"name": "Sweet and Sour Pork with Rice (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"pork",
+"asian-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "pork loin",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "cornstarch",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "pineapple chunks",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "ketchup",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "rice vinegar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Toss pork in cornstarch, pan-fry until crisp.",
+"Simmer pineapple juice, ketchup, vinegar, and sugar; add pork and pineapple.",
+"Serve over rice."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp005",
+"meal": "dinner",
+"name": "Pork Chops with Mushroom Cream Sauce",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "whole",
+"item": "bone-in pork chops (1 inch)",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "cremini mushrooms",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+}
+],
+"steps": [
+"Boil and mash potatoes.",
+"Sear chops 5 min a side; set aside.",
+"Cook mushrooms, add broth and cream, reduce; return chops."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp006",
+"meal": "dinner",
+"name": "Pulled Pork Sandwiches with Coleslaw",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"pork",
+"sandwich",
+"bbq"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "precooked pulled pork",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "mild BBQ sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "brioche buns",
+"category": "bakery",
+"prepNote": "no sesame"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "coleslaw mix",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "coleslaw dressing",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Warm pork in BBQ sauce.",
+"Toss slaw with dressing.",
+"Pile pork and slaw on toasted buns."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 4,
+"calories": 860,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp007",
+"meal": "dinner",
+"name": "Pork Fried Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"asian-mild",
+"quick"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "pork loin",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "cooked white rice",
+"category": "grains-pasta",
+"prepNote": "day-old"
+},
+{
+"qty": 3,
+"unit": "whole",
+"item": "eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook pork 5 min; scramble eggs alongside.",
+"Add carrots and rice, stir-fry 4 min.",
+"Season with soy and green onion."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp008",
+"meal": "dinner",
+"name": "Italian Sausage and Potato Skillet",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"pork",
+"one-pan"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "mild Italian sausage",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "quartered"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "zucchini",
+"category": "produce",
+"prepNote": "half-moons"
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "Italian seasoning",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown sausage; set aside.",
+"Cook potatoes covered 12 min, add onion and zucchini 6 min.",
+"Return sausage and season."
+],
+"macrosPerServing": {
+"protein_g": 36,
+"fiber_g": 5,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp009",
+"meal": "dinner",
+"name": "Pork Schnitzel with Spaetzle",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"pork",
+"german"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "boneless pork loin chops",
+"category": "meat-seafood",
+"prepNote": "pounded thin"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "plain breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "dried spaetzle",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil spaetzle; toss in butter.",
+"Bread pork and pan-fry 3 min a side.",
+"Serve with lemon."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 3,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp010",
+"meal": "dinner",
+"name": "Pork Ramen Bowls (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"ramen",
+"japanese-mild"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 2,
+"unit": "pack",
+"item": "fresh ramen noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "white miso",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "soft-boiled eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby bok choy",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer broth, whisk in miso.",
+"Sear pork slices 2 min a side.",
+"Cook noodles and bok choy; assemble bowls with egg and green onion."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 3,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp011",
+"meal": "dinner",
+"name": "BBQ Pork Ribs with Mac and Cheese",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 60,
+"tags": [
+"pork",
+"bbq",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "baby back ribs",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "mild BBQ sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "elbow macaroni",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake foil-wrapped ribs at 300F for 2 hours earlier in the day; broil with sauce 5 min.",
+"Make stovetop mac and cheese.",
+"Serve together."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 2,
+"calories": 1100,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp012",
+"meal": "dinner",
+"name": "Ham and Cheese Sliders with Tomato Soup",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"sandwich",
+"kid-friendly"
+],
+"ingredients": [
+{
+"qty": 12,
+"unit": "oz",
+"item": "deli ham",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "whole",
+"item": "Hawaiian rolls",
+"category": "bakery",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "slice",
+"item": "Swiss cheese",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tsp",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "carton",
+"item": "tomato soup (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Layer ham and Swiss in split rolls, brush tops with butter and Dijon.",
+"Bake covered at 350F for 15 min.",
+"Heat soup."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp013",
+"meal": "dinner",
+"name": "Pork Souvlaki Plates",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"pork",
+"greek"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "tzatziki",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "crumbled feta",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Marinate pork in lemon, oregano, and oil 15 min; skewer and grill or broil 10 min.",
+"Cook rice.",
+"Plate with cucumber, feta, and tzatziki."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 6,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp014",
+"meal": "dinner",
+"name": "Pork Lo Mein",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"asian-mild",
+"noodles"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "pork loin",
+"category": "meat-seafood",
+"prepNote": "sliced thin"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "lo mein noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "shredded cabbage",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "hoisin sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil noodles; sear pork.",
+"Stir-fry cabbage and carrot.",
+"Toss everything with soy and hoisin."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp015",
+"meal": "dinner",
+"name": "Pork Chops with Applesauce and Roasted Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"pork",
+"classic"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "whole",
+"item": "boneless pork chops (1 inch)",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "applesauce",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 25 min, broccoli for the last 12.",
+"Sear chops 5 min a side to 145F.",
+"Serve with warm applesauce."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 5,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp016",
+"meal": "dinner",
+"name": "Carbonara with Pancetta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 6,
+"unit": "oz",
+"item": "pancetta",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "spaghetti",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "whole",
+"item": "eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "grated pecorino",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Crisp pancetta.",
+"Boil pasta, toss off heat with pancetta, eggs, and pecorino plus pasta water.",
+"Fold in spinach."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 3,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp017",
+"meal": "dinner",
+"name": "Pork Banh Mi Rice Bowls (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"vietnamese-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "ground pork",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "fish sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "jasmine rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "shredded"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "rice vinegar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "fresh cilantro",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Quick-pickle carrot in vinegar.",
+"Brown pork with fish sauce and sugar.",
+"Serve over rice with cucumber, pickled carrot, and cilantro."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp018",
+"meal": "dinner",
+"name": "Brats with Sauerkraut and Potato Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"german"
+],
+"ingredients": [
+{
+"qty": 4,
+"unit": "whole",
+"item": "bratwurst",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "sauerkraut",
+"category": "other",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "red potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "mayonnaise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": "diced"
+}
+],
+"steps": [
+"Boil potatoes; toss with mayo, mustard, and celery.",
+"Simmer brats, then brown 5 min.",
+"Serve with warm sauerkraut."
+],
+"macrosPerServing": {
+"protein_g": 34,
+"fiber_g": 4,
+"calories": 900,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp019",
+"meal": "dinner",
+"name": "Honey Garlic Pork Chops with Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"quick"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "whole",
+"item": "boneless pork chops (1 inch)",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "honey",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice.",
+"Sear chops 5 min a side; add honey, garlic, and soy to glaze.",
+"Serve with green beans."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 3,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp020",
+"meal": "dinner",
+"name": "Pork Tenderloin Medallions with Dijon Cream",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"french"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "1-inch medallions"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "asparagus",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 25 min.",
+"Sear medallions 3 min a side.",
+"Make a pan sauce with broth, cream, and Dijon; serve with asparagus."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp021",
+"meal": "dinner",
+"name": "Cuban-Style Pork Sandwiches",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"pork",
+"sandwich"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "roast pork",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "deli ham",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "Swiss cheese",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hoagie rolls",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 4,
+"unit": "whole",
+"item": "dill pickles",
+"category": "other",
+"prepNote": "sliced"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "yellow mustard",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Layer pork, ham, Swiss, pickles, and mustard in rolls.",
+"Press in a hot buttered skillet 3 min a side."
+],
+"macrosPerServing": {
+"protein_g": 48,
+"fiber_g": 2,
+"calories": 900,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp022",
+"meal": "dinner",
+"name": "Pork and Potato Pierogi Skillet",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"polish"
+],
+"ingredients": [
+{
+"qty": 12,
+"unit": "oz",
+"item": "kielbasa",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "frozen potato pierogi",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": "sliced"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pierogi 4 min.",
+"Brown kielbasa and onion.",
+"Add pierogi and butter, crisp 5 min; serve with sour cream."
+],
+"macrosPerServing": {
+"protein_g": 36,
+"fiber_g": 4,
+"calories": 860,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp023",
+"meal": "dinner",
+"name": "Pork Gnocchi with Sage Brown Butter",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"italian"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "mild Italian sausage",
+"category": "meat-seafood",
+"prepNote": "crumbled"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "potato gnocchi",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "whole",
+"item": "fresh sage leaves",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown sausage; set aside.",
+"Pan-fry gnocchi in butter with sage until golden.",
+"Toss with sausage, spinach, and parmesan."
+],
+"macrosPerServing": {
+"protein_g": 34,
+"fiber_g": 3,
+"calories": 840,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp024",
+"meal": "dinner",
+"name": "Hawaiian Pork Rice Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"pork",
+"hawaiian",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "pineapple chunks",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "jasmine rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice.",
+"Sear pork, add pineapple and teriyaki.",
+"Serve with steamed broccoli."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp025",
+"meal": "dinner",
+"name": "Pork and White Bean Verde Soup (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"pork",
+"soup",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "pork shoulder",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "great northern beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "mild salsa verde",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 5,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "shredded cabbage",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lime",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown pork.",
+"Add broth, salsa, and beans; simmer 35 min.",
+"Top with cabbage and lime."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 7,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp026",
+"meal": "dinner",
+"name": "Bacon Cheeseburger Baked Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 70,
+"tags": [
+"pork",
+"potatoes"
+],
+"ingredients": [
+{
+"qty": 6,
+"unit": "slice",
+"item": "thick-cut bacon",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "lb",
+"item": "90/10 ground beef",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "large russet potatoes",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake potatoes at 425F for 50 min.",
+"Cook bacon and beef.",
+"Load potatoes with meat, cheese, sour cream, and green onion."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 6,
+"calories": 900,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp027",
+"meal": "dinner",
+"name": "Smoky Braised Pork with Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 50,
+"tags": [
+"pork",
+"mexican-mild"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "pork shoulder",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "sweet paprika",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "ground cumin",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown pork.",
+"Add passata, spices, and broth; simmer 35 min until tender.",
+"Serve over rice."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 5,
+"calories": 800,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp028",
+"meal": "dinner",
+"name": "Prosciutto and Mozzarella Flatbread with Arugula",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"pork",
+"flatbread",
+"quick"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "whole",
+"item": "naan flatbreads",
+"category": "bakery",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "oz",
+"item": "prosciutto",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "fresh mozzarella",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "marinara sauce (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "arugula",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "balsamic glaze",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Spread naan with marinara and mozzarella; bake at 425F for 10 min.",
+"Top with prosciutto, arugula, and balsamic."
+],
+"macrosPerServing": {
+"protein_g": 34,
+"fiber_g": 3,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp029",
+"meal": "dinner",
+"name": "Pork Meatball Banh Mi Subs",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"pork",
+"sandwich"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "ground pork",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "fish sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hoagie rolls",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "shredded"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "mayonnaise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "fresh cilantro",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Mix pork with fish sauce, roll meatballs, bake at 400F for 15 min.",
+"Spread rolls with mayo.",
+"Fill with meatballs, carrot, cucumber, and cilantro."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp030",
+"meal": "dinner",
+"name": "Ham and Potato Chowder",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"pork",
+"soup",
+"comfort"
+],
+"ingredients": [
+{
+"qty": 12,
+"unit": "oz",
+"item": "cooked ham",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "milk",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Soften onion and celery.",
+"Add potatoes and broth; simmer 15 min.",
+"Stir in ham and milk, mash a little to thicken, top with cheddar."
+],
+"macrosPerServing": {
+"protein_g": 36,
+"fiber_g": 4,
+"calories": 680,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "sp031",
+"meal": "prep",
+"name": "Pork Tenderloin with White Bean Mash and Carrots",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 3,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried rosemary",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast pork and carrots with rosemary at 425F for 20 min.",
+"Warm beans with garlic and oil, mash roughly.",
+"Slice pork and portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 11,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp032",
+"meal": "prep",
+"name": "Pork and Black Bean Burrito Bowls (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"mexican-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "mild salsa (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild taco seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Season and roast pork at 425F for 20 min; dice.",
+"Cook rice; warm beans with salsa.",
+"Portion into 4 containers, cheese on top."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 13,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp033",
+"meal": "prep",
+"name": "Pork Lentil Stew with Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"stew"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "cubed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "brown lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, cubed"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "sweet paprika",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown pork.",
+"Add everything else; simmer 30 min.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 13,
+"calories": 660,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp034",
+"meal": "prep",
+"name": "Teriyaki Pork with Navy Bean Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"asian-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "brown rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "navy beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice and fold in beans.",
+"Sear pork, toss in teriyaki.",
+"Portion with broccoli into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 9,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp035",
+"meal": "prep",
+"name": "Pork Ragu with Chickpea Rigatoni",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"pasta",
+"italian"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "ground pork",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea rigatoni",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "carrots",
+"category": "produce",
+"prepNote": "finely diced"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Soften onion and carrot; brown pork.",
+"Add passata, simmer 25 min.",
+"Toss with pasta, portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 12,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp036",
+"meal": "prep",
+"name": "Pork Chop and Split Pea Rice Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "boneless pork chops",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "green split peas (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "honey",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer split peas 35 min until soft; cook rice and combine.",
+"Roast chops brushed with honey Dijon at 425F for 15 min; slice.",
+"Portion with green beans into 4."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 12,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp037",
+"meal": "prep",
+"name": "Pork Carnitas Pinto Bean Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"mexican-mild",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "pork shoulder",
+"category": "meat-seafood",
+"prepNote": "trimmed"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "oranges",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "pinto beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "ground cumin",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Slow cook pork with orange juice and cumin until tender; shred and crisp.",
+"Cook rice; warm beans.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 58,
+"fiber_g": 13,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp038",
+"meal": "prep",
+"name": "Sausage, Kale, and White Bean Soup",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"soup",
+"italian"
+],
+"ingredients": [
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "mild Italian sausage",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "bunch",
+"item": "lacinato kale",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 6,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown sausage and pork.",
+"Add broth, potatoes, and beans; simmer 20 min.",
+"Stir in kale; portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 52,
+"fiber_g": 12,
+"calories": 620,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp039",
+"meal": "prep",
+"name": "Honey Mustard Pork with Lentil Potato Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"bowl"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "pork tenderloin",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "brown lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "red potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "honey",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast pork brushed with honey mustard at 425F for 20 min.",
+"Boil lentils and potatoes; toss warm with remaining honey mustard and oil.",
+"Portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 11,
+"calories": 680,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "sp040",
+"meal": "prep",
+"name": "Pork Fried Rice with Chickpeas",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"pork",
+"asian-mild"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "lb",
+"item": "pork loin",
+"category": "meat-seafood",
+"prepNote": "diced"
+},
+{
+"qty": 5,
+"unit": "cup",
+"item": "cooked brown rice",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "chickpeas",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 4,
+"unit": "whole",
+"item": "eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook pork; scramble eggs.",
+"Stir-fry rice, carrots, and chickpeas; add pork, eggs, and soy.",
+"Portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 10,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 4,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss001",
+"meal": "dinner",
+"name": "Honey Soy Glazed Salmon with Rice and Broccoli",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"salmon",
+"asian-mild",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "skin removed"
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "honey",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice.",
+"Brush salmon with honey soy; bake at 400F for 12 min.",
+"Steam broccoli."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 5,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss002",
+"meal": "dinner",
+"name": "Shrimp Tacos with Mango Slaw",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"shrimp",
+"mexican-mild",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "whole",
+"item": "small flour tortillas",
+"category": "bakery",
+"prepNote": "not corn"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "mango",
+"category": "produce",
+"prepNote": "peeled, diced"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "shredded cabbage",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lime",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "sour cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "ground cumin",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Toss shrimp with cumin and lime; sear 2 min a side.",
+"Mix cabbage, mango, and lime.",
+"Fill tortillas, top with sour cream."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 5,
+"calories": 680,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss003",
+"meal": "dinner",
+"name": "Cod with Lemon Butter, Potatoes, and Spinach",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"fish",
+"cod",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 20 min.",
+"Bake cod with butter and lemon at 400F for 12 min.",
+"Wilt spinach in the pan juices."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 4,
+"calories": 620,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss004",
+"meal": "dinner",
+"name": "Garlic Butter Shrimp with Orzo",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"shrimp",
+"quick",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "orzo",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook orzo.",
+"Saute garlic in butter, cook shrimp 3 min.",
+"Toss with orzo, lemon, parmesan, and spinach."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 3,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss005",
+"meal": "dinner",
+"name": "Fish and Chips (Oven-Baked)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 45,
+"tags": [
+"fish",
+"cod",
+"british",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "russet potatoes",
+"category": "produce",
+"prepNote": "peeled, cut into fries"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "tartar sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake fries at 425F for 30 min.",
+"Coat cod in egg and panko; bake on a rack for the last 14 min.",
+"Serve with tartar and lemon."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 5,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss006",
+"meal": "dinner",
+"name": "Salmon Teriyaki Rice Bowls",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"salmon",
+"japanese-mild",
+"bowl",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "skin removed, cubed"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "short-grain rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "avocado",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": "shredded"
+}
+],
+"steps": [
+"Cook rice.",
+"Sear salmon cubes 4 min, glaze with teriyaki.",
+"Build bowls with avocado, cucumber, and carrot (no sesame)."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 4,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss007",
+"meal": "dinner",
+"name": "Shrimp Alfredo Fettuccine",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"shrimp",
+"pasta",
+"creamy",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "fettuccine",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta, adding broccoli for 3 min.",
+"Cook garlic and shrimp 3 min; add cream and parmesan.",
+"Toss with pasta."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 3,
+"calories": 880,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss008",
+"meal": "dinner",
+"name": "Herb Tilapia with Rice Pilaf",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"fish",
+"quick",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "tilapia fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried thyme",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "garlic powder",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "box",
+"item": "rice pilaf mix",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Make pilaf.",
+"Season tilapia with thyme and garlic; pan-sear 3 min a side in butter.",
+"Serve with green beans."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 620,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss009",
+"meal": "dinner",
+"name": "Shrimp Fried Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"shrimp",
+"asian-mild",
+"quick",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "cooked white rice",
+"category": "grains-pasta",
+"prepNote": "day-old"
+},
+{
+"qty": 3,
+"unit": "whole",
+"item": "eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "frozen diced carrots",
+"category": "frozen",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook shrimp 3 min; set aside. Scramble eggs.",
+"Stir-fry rice and carrots, return shrimp and eggs, season with soy."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 3,
+"calories": 680,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss010",
+"meal": "dinner",
+"name": "Baked Salmon with Dill Yogurt and Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"salmon",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "halved"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "plain Greek yogurt",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "fresh dill",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "asparagus",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast potatoes at 425F for 15 min, add salmon and asparagus for 12 min.",
+"Stir dill and lemon into yogurt; spoon over salmon."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 5,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss011",
+"meal": "dinner",
+"name": "Shrimp with Cheesy Mashed Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"shrimp",
+"southern",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "bacon",
+"category": "meat-seafood",
+"prepNote": "chopped"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil potatoes; mash with warm broth and cheddar.",
+"Crisp bacon, cook shrimp in the fat 3 min.",
+"Spoon shrimp and bacon over the potatoes with green onion."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 2,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss012",
+"meal": "dinner",
+"name": "Crab Cakes with Lemon Aioli and Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"crab",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "lump crab meat",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "mayonnaise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "Old Bay seasoning",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "mixed greens",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Gently mix crab, panko, egg, half the mayo, and Old Bay; form 6 cakes.",
+"Pan-fry 3 to 4 min a side.",
+"Serve with lemon mayo and greens."
+],
+"macrosPerServing": {
+"protein_g": 36,
+"fiber_g": 3,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss013",
+"meal": "dinner",
+"name": "Mediterranean Baked Cod with Chickpeas",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"fish",
+"cod",
+"mediterranean",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "chickpeas",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "Castelvetrano olives",
+"category": "other",
+"prepNote": "pitted"
+},
+{
+"qty": 2,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "dried oregano",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer passata, chickpeas, garlic, and olives 5 min in an oven-safe pan.",
+"Nestle cod in, bake at 400F for 12 min."
+],
+"macrosPerServing": {
+"protein_g": 46,
+"fiber_g": 9,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss014",
+"meal": "dinner",
+"name": "Mild Shrimp Pad Thai",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"shrimp",
+"thai-mild",
+"noodles",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "rice noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "eggs",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "fish sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "brown sugar",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lime",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "bean sprouts",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "green onions",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Soak noodles.",
+"Cook shrimp, scramble eggs, add noodles with fish sauce, sugar, and lime.",
+"Toss with sprouts and green onions."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss015",
+"meal": "dinner",
+"name": "Salmon Cakes with Mashed Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"salmon",
+"comfort",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "can",
+"item": "wild salmon",
+"category": "canned-dry",
+"prepNote": "drained, skin and bones removed"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "mayonnaise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Mix salmon, panko, egg, and mayo; form 6 cakes and pan-fry 3 min a side.",
+"Mash potatoes.",
+"Serve with green beans."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 4,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss016",
+"meal": "dinner",
+"name": "Linguine with Clams",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"clams",
+"pasta",
+"italian",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "can",
+"item": "chopped clams",
+"category": "canned-dry",
+"prepNote": "with juice"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "linguine",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "dry white wine",
+"category": "other",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "fresh parsley",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta.",
+"Cook garlic in butter, add wine and clam juice; reduce 3 min, add clams.",
+"Toss with pasta and parsley."
+],
+"macrosPerServing": {
+"protein_g": 34,
+"fiber_g": 3,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss017",
+"meal": "dinner",
+"name": "Coconut Shrimp Curry (Mild) with Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"shrimp",
+"thai-mild",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "coconut milk",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild yellow curry powder",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "jasmine rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice.",
+"Soften onion, add curry powder and coconut milk; simmer 5 min.",
+"Add shrimp 3 min and wilt spinach."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 820,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss018",
+"meal": "dinner",
+"name": "Tuna Melts with Tomato Soup",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"tuna",
+"sandwich",
+"quick",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "can",
+"item": "solid white tuna",
+"category": "canned-dry",
+"prepNote": "drained"
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "mayonnaise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "sourdough bread",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": "finely diced"
+},
+{
+"qty": 1,
+"unit": "carton",
+"item": "tomato soup (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+}
+],
+"steps": [
+"Mix tuna, mayo, and celery.",
+"Build sandwiches with cheddar; griddle 3 min a side.",
+"Heat soup."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 3,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss019",
+"meal": "dinner",
+"name": "Maple Dijon Salmon with Sweet Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 35,
+"tags": [
+"salmon",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "maple syrup",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "smooth Dijon mustard",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "sweet potatoes",
+"category": "produce",
+"prepNote": "peeled, cubed"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Roast sweet potatoes at 425F for 20 min.",
+"Add salmon brushed with maple Dijon and green beans; roast 12 min."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 6,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss020",
+"meal": "dinner",
+"name": "Shrimp Scampi Zucchini and Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"shrimp",
+"pasta",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 6,
+"unit": "oz",
+"item": "spaghetti",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "zucchini",
+"category": "produce",
+"prepNote": "spiralized"
+},
+{
+"qty": 4,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta.",
+"Cook garlic and shrimp in butter 3 min; add zucchini 2 min.",
+"Toss with pasta and lemon."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss021",
+"meal": "dinner",
+"name": "Halibut with Lemon Caper Sauce and Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"fish",
+"halibut",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "halibut fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "capers",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "asparagus",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice.",
+"Sear halibut 4 min a side.",
+"Make a quick butter, lemon, and caper sauce; serve with asparagus."
+],
+"macrosPerServing": {
+"protein_g": 44,
+"fiber_g": 2,
+"calories": 640,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss022",
+"meal": "dinner",
+"name": "Shrimp Po' Boys (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"shrimp",
+"sandwich",
+"southern",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "cornstarch",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "flour",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "hoagie rolls",
+"category": "bakery",
+"prepNote": "no seeds"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded lettuce",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "remoulade or tartar sauce",
+"category": "condiments-spices",
+"prepNote": "mild"
+}
+],
+"steps": [
+"Dredge shrimp in flour and cornstarch, pan-fry 2 min a side.",
+"Toast rolls, spread sauce.",
+"Fill with lettuce and shrimp."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 3,
+"calories": 860,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss023",
+"meal": "dinner",
+"name": "Poke-Style Salmon Bowls (Cooked, Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"salmon",
+"hawaiian",
+"bowl",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "seared and flaked"
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "short-grain rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "low-sodium soy sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "avocado",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "mango",
+"category": "produce",
+"prepNote": "diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+}
+],
+"steps": [
+"Cook rice.",
+"Sear salmon and flake, toss with soy.",
+"Build bowls with avocado, mango, and cucumber (no sesame)."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 6,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss024",
+"meal": "dinner",
+"name": "Seafood Chowder",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"fish",
+"shrimp",
+"soup",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": "chunked"
+},
+{
+"qty": 0.5,
+"unit": "lb",
+"item": "peeled shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1.25,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, diced"
+},
+{
+"qty": 4,
+"unit": "slice",
+"item": "bacon",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Crisp bacon, soften onion in the fat.",
+"Add potatoes and broth, simmer 12 min.",
+"Add cream, cod, and shrimp; simmer 5 min."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 3,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss025",
+"meal": "dinner",
+"name": "Shrimp and Sausage Skillet",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"shrimp",
+"one-pan",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 0.75,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "chicken sausage (mild)",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "baby potatoes",
+"category": "produce",
+"prepNote": "quartered"
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "zucchini",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "smoked paprika (mild)",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook potatoes covered 12 min.",
+"Add sausage and zucchini 6 min.",
+"Add shrimp and paprika, cook 3 min."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 4,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss026",
+"meal": "dinner",
+"name": "Lemon Dill Salmon Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"salmon",
+"pasta",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "skin removed"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "penne",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "heavy cream",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "fresh dill",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta.",
+"Sear salmon and flake.",
+"Simmer cream with lemon and dill, toss with pasta, salmon, and spinach."
+],
+"macrosPerServing": {
+"protein_g": 42,
+"fiber_g": 3,
+"calories": 800,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss027",
+"meal": "dinner",
+"name": "Teriyaki Shrimp Stir-Fry with Noodles",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 25,
+"tags": [
+"shrimp",
+"asian-mild",
+"noodles",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "lo mein noodles",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "green beans",
+"category": "produce",
+"prepNote": "trimmed"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "carrot",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil noodles.",
+"Stir-fry shrimp 3 min, then vegetables 3 min.",
+"Toss in noodles and teriyaki."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 4,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss028",
+"meal": "dinner",
+"name": "Fish Sandwiches with Tartar Slaw",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 30,
+"tags": [
+"fish",
+"sandwich",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 0.75,
+"unit": "cup",
+"item": "panko breadcrumbs",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "egg",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "brioche buns",
+"category": "bakery",
+"prepNote": "no sesame"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "coleslaw mix",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "tartar sauce",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Bread and bake cod at 425F for 14 min.",
+"Toss slaw with tartar sauce.",
+"Build sandwiches."
+],
+"macrosPerServing": {
+"protein_g": 38,
+"fiber_g": 3,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss029",
+"meal": "dinner",
+"name": "Scallops with Lemon Risotto",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 40,
+"tags": [
+"scallops",
+"italian",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1,
+"unit": "lb",
+"item": "sea scallops",
+"category": "meat-seafood",
+"prepNote": "patted dry"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "arborio rice",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "butter",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Make risotto, adding warm broth a ladle at a time for 20 min; finish with parmesan and lemon.",
+"Sear scallops in butter 2 min a side."
+],
+"macrosPerServing": {
+"protein_g": 34,
+"fiber_g": 2,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss030",
+"meal": "dinner",
+"name": "Tuna Pasta Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 2,
+"minutes": 20,
+"tags": [
+"tuna",
+"pasta",
+"quick",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2,
+"unit": "can",
+"item": "solid white tuna",
+"category": "canned-dry",
+"prepNote": "drained"
+},
+{
+"qty": 8,
+"unit": "oz",
+"item": "rotini",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "mayonnaise",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": "diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "English cucumber",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.25,
+"unit": "cup",
+"item": "fresh dill",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil and cool pasta.",
+"Toss with tuna, mayo, celery, cucumber, and dill."
+],
+"macrosPerServing": {
+"protein_g": 40,
+"fiber_g": 4,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": ""
+},
+{
+"id": "ss031",
+"meal": "prep",
+"name": "Salmon, Lentil, and Rice Bowls with Lemon Dill",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"salmon",
+"bowl",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "skin removed"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "brown lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "lb",
+"item": "carrots",
+"category": "produce",
+"prepNote": "peeled"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "plain Greek yogurt",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "fresh dill",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake salmon and carrots at 400F for 14 min.",
+"Cook lentils and rice.",
+"Portion with lemon dill yogurt into 4 containers. Eat the salmon by day 3."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 11,
+"calories": 740,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss032",
+"meal": "prep",
+"name": "Shrimp and White Bean Pasta",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"shrimp",
+"pasta",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 4,
+"unit": "clove",
+"item": "garlic",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "grated parmesan",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil pasta.",
+"Cook garlic and shrimp 3 min, add beans and spinach.",
+"Toss with pasta, lemon, and parmesan; portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 12,
+"calories": 680,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss033",
+"meal": "prep",
+"name": "Cod and Chickpea Stew with Potatoes",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"fish",
+"cod",
+"stew",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": "chunked"
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "chickpeas",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, cubed"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "low-sodium chicken broth",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "sweet paprika",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer potatoes, chickpeas, passata, broth, and paprika 15 min.",
+"Add cod, simmer 6 min.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 11,
+"calories": 560,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss034",
+"meal": "prep",
+"name": "Shrimp Black Bean Burrito Bowls (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"shrimp",
+"mexican-mild",
+"bowl",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "can",
+"item": "black beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lime",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild taco seasoning",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "shredded cheddar",
+"category": "dairy-eggs",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice with lime.",
+"Sear seasoned shrimp 3 min.",
+"Portion with beans and cheese into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 12,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss035",
+"meal": "prep",
+"name": "Salmon Teriyaki with Navy Bean Rice",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"salmon",
+"asian-mild",
+"bowl",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "skin removed"
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "teriyaki sauce",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "brown rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "navy beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "broccoli florets",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook rice and fold in beans.",
+"Bake salmon glazed with teriyaki at 400F for 14 min.",
+"Portion with broccoli into 4."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 10,
+"calories": 760,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss036",
+"meal": "prep",
+"name": "Tuna White Bean Pasta Salad",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"tuna",
+"pasta",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 4,
+"unit": "can",
+"item": "solid white tuna",
+"category": "canned-dry",
+"prepNote": "drained"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "cannellini beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": "diced"
+},
+{
+"qty": 0.33,
+"unit": "cup",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "whole",
+"item": "lemons",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Boil and cool pasta.",
+"Toss with tuna, beans, celery, oil, and lemon.",
+"Portion into 4 containers."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 12,
+"calories": 700,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss037",
+"meal": "prep",
+"name": "Shrimp and Lentil Coconut Curry (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"shrimp",
+"indian-mild",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "red lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "light coconut milk",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tbsp",
+"item": "mild curry powder",
+"category": "condiments-spices",
+"prepNote": "no cayenne"
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "basmati rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 3,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Simmer lentils in coconut milk and 2 cups water with curry powder 18 min.",
+"Add shrimp 3 min and spinach.",
+"Portion over rice into 4."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 12,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss038",
+"meal": "prep",
+"name": "Baked Cod with Lentil Potato Hash",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"fish",
+"cod",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.5,
+"unit": "lb",
+"item": "cod fillets",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "cup",
+"item": "brown lentils (dry)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 1.5,
+"unit": "lb",
+"item": "Yukon gold potatoes",
+"category": "produce",
+"prepNote": "peeled, diced"
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "yellow onion",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "tbsp",
+"item": "olive oil",
+"category": "condiments-spices",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Cook lentils. Roast potatoes and onion at 425F for 25 min, fold in lentils.",
+"Bake cod with lemon at 400F for 12 min.",
+"Portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 12,
+"calories": 600,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss039",
+"meal": "prep",
+"name": "Salmon Chickpea Pasta with Spinach",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"salmon",
+"pasta",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 2.25,
+"unit": "lb",
+"item": "salmon fillets",
+"category": "meat-seafood",
+"prepNote": "skin removed"
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chickpea pasta",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 0.5,
+"unit": "cup",
+"item": "light cream cheese",
+"category": "dairy-eggs",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "whole",
+"item": "lemon",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 4,
+"unit": "cup",
+"item": "baby spinach",
+"category": "produce",
+"prepNote": ""
+}
+],
+"steps": [
+"Bake salmon at 400F for 14 min; flake.",
+"Boil pasta, toss with cream cheese, lemon, and spinach.",
+"Fold in salmon, portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 56,
+"fiber_g": 11,
+"calories": 780,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+},
+{
+"id": "ss040",
+"meal": "prep",
+"name": "Shrimp Jambalaya-Style Rice with Kidney Beans (Mild)",
+"status": "active",
+"source": "claude-seeded-2026-11",
+"servingsPerBatch": 4,
+"minutes": null,
+"tags": [
+"shrimp",
+"cajun-mild",
+"seafood"
+],
+"ingredients": [
+{
+"qty": 1.75,
+"unit": "lb",
+"item": "peeled deveined shrimp",
+"category": "meat-seafood",
+"prepNote": ""
+},
+{
+"qty": 12,
+"unit": "oz",
+"item": "chicken sausage (mild)",
+"category": "meat-seafood",
+"prepNote": "sliced"
+},
+{
+"qty": 1.25,
+"unit": "cup",
+"item": "white rice (dry)",
+"category": "grains-pasta",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "can",
+"item": "kidney beans",
+"category": "canned-dry",
+"prepNote": "rinsed"
+},
+{
+"qty": 2,
+"unit": "cup",
+"item": "tomato passata (smooth)",
+"category": "canned-dry",
+"prepNote": ""
+},
+{
+"qty": 2,
+"unit": "stalk",
+"item": "celery",
+"category": "produce",
+"prepNote": ""
+},
+{
+"qty": 1,
+"unit": "tsp",
+"item": "sweet paprika",
+"category": "condiments-spices",
+"prepNote": ""
+}
+],
+"steps": [
+"Brown sausage and celery.",
+"Add rice, passata, paprika, and 1.5 cups water; simmer covered 18 min.",
+"Stir in beans and shrimp, cook 4 min; portion into 4."
+],
+"macrosPerServing": {
+"protein_g": 54,
+"fiber_g": 11,
+"calories": 720,
+"estimated": true
+},
+"ratings": {},
+"notes": "",
+"holdsDays": 3,
+"timesPrepped": 0,
+"lastPrepped": null
+}
+]
+}
