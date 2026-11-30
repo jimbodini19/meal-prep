@@ -146,6 +146,10 @@
   .choice .ci{display:block; font-size:22px; margin-bottom:3px;}
   .choice.on{border-color:var(--accent); background:var(--accent-soft); color:var(--accent-text);}
 
+  .cook{margin-top:10px; border-top:1px solid var(--line); padding-top:4px;}
+  .cooksteps{padding-left:22px; margin:6px 0; font-size:16px; line-height:1.5;}
+  .cooksteps li{padding:8px 4px; margin-bottom:2px; border-radius:8px; cursor:pointer;}
+  .cooksteps li.done{color:var(--faint); text-decoration:line-through;}
   .spark{display:flex; align-items:center; gap:12px; width:100%; text-align:left; border:1px dashed var(--line-2); background:none; border-radius:var(--r-list); padding:13px 14px; color:var(--ink); cursor:pointer; margin-bottom:12px; font-family:inherit; font-size:15px;}
   .spark .si{font-size:20px;}
   .spark small{display:block; color:var(--muted); font-size:13px;}
@@ -271,7 +275,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='4.4';
+const APP_VERSION='4.5';
 let toastTimer=null;
 function toast(msg){
   const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show');
@@ -550,6 +554,41 @@ function saveEdit(id, existed){
 }
 
 /* ---- This Week ---- */
+/* ---- Cooking view (Meal Prep tab) ---- */
+function viewCook(r){
+  const open=!!(state.cookOpen||{})[r.id];
+  if(!open) return `<button class="btn sm block" style="margin-top:12px" onclick="toggleCook('${r.id}')">📖 Recipe and steps</button>`;
+  const done=(state.cookDone||{})[r.id]||[];
+  return `<div class="cook">
+    <h4 class="sub">Ingredients for ${r.servingsPerBatch||4} servings</h4>
+    <div>${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}</div>
+    <h4 class="sub">Steps <span class="muted" style="font-weight:500">(tap a step when it's done)</span></h4>
+    <ol class="cooksteps">${(r.steps||[]).map((st,i)=>`<li class="${done.includes(i)?'done':''}" onclick="toggleStep('${r.id}',${i})">${esc(st)}</li>`).join('')}</ol>
+    ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
+    <div class="row" style="margin-top:8px">
+      ${done.length?`<button class="btn sm ghost" onclick="resetSteps('${r.id}')">Reset steps</button>`:''}
+      <button class="btn sm right" onclick="toggleCook('${r.id}')">Hide recipe</button>
+    </div>
+  </div>`;
+}
+let wakeLock=null;
+async function keepAwake(on){
+  // Keeps the phone screen on while a recipe is open (supported on recent iOS and Android browsers).
+  try{
+    if(on && !wakeLock && navigator.wakeLock){ wakeLock=await navigator.wakeLock.request('screen'); wakeLock.addEventListener('release',()=>{wakeLock=null;}); }
+    if(!on && wakeLock){ await wakeLock.release(); wakeLock=null; }
+  }catch(e){}
+}
+function toggleCook(id){
+  state.cookOpen=state.cookOpen||{}; state.cookOpen[id]=!state.cookOpen[id]; save(); render();
+  keepAwake(Object.values(state.cookOpen).some(Boolean));
+}
+function toggleStep(id,i){
+  state.cookDone=state.cookDone||{}; const d=state.cookDone[id]=state.cookDone[id]||[];
+  const k=d.indexOf(i); if(k>=0) d.splice(k,1); else d.push(i); save(); render();
+}
+function resetSteps(id){ (state.cookDone||{})[id]=[]; save(); render(); }
+
 function viewWeek(){
   const plan=currentPlan()||{weekOf:state.week, recipeIds:[], override:false, prepped:false, groceryChecked:{}, extras:[]};
   const shape=state.prefs?.prepModel?.defaultShape||{recipesPerWeek:2,servingsPerRecipe:4,totalServings:8};
@@ -591,8 +630,9 @@ function viewWeek(){
             <span class="badge b-tag">holds ${r.holdsDays||4}d</span>
           </div>
         </div>
-        ${plan.prepped?'':`<button class="btn sm danger" onclick="toggleWeek('${r.id}')">✕</button>`}
+        ${plan.prepped?'':`<button class="btn sm danger" aria-label="Remove from this week" onclick="toggleWeek('${r.id}')">✕</button>`}
       </div>
+      ${viewCook(r)}
     </div>`;
   }).join(''):`<div class="card"><p class="muted" style="margin:0">Nothing picked yet. Add ${shape.recipesPerWeek} recipes below and the grocery list builds itself.</p></div>`}
   <div class="row" style="margin:10px 0 4px">
