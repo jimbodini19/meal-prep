@@ -87,7 +87,8 @@
   .grid3{display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px;}
   @media (max-width:380px){ .grid3{grid-template-columns:1fr 1fr;} }
 
-  .gHead{font-size:15px;margin:18px 2px 8px;font-weight:700}
+  .forTag{display:block;font-size:11px;color:var(--muted,#888);margin-top:2px}
+.gHead{font-size:15px;margin:18px 2px 8px;font-weight:700}
 .sectionTitle{font-family:var(--font-head); font-size:16px; font-weight:700; color:var(--ink); margin:22px 4px 8px; display:flex; align-items:baseline; gap:8px;}
   .secCount{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-weight:500; color:var(--muted); font-size:13px;}
   h4.sub{margin:16px 0 6px; font-size:14px; color:var(--muted); font-weight:600;}
@@ -289,7 +290,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.3';
+const APP_VERSION='5.4';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -866,47 +867,47 @@ function setOverride(v){
 }
 
 /* ---- Grocery ---- */
+// Ingredient matching: "yellow onion", "Yellow Onions" and "yellow onion (diced)" are one item.
+const PREP_WORDS=/\b(diced|minced|chopped|sliced|peeled|grated|shredded|cubed|julienned|halved|quartered|crushed|smooth|dry|fresh|finely|roughly|thinly|large|small|medium|optional|to taste|divided|rinsed|drained|trimmed|cut)\b/;
+const UNIT_ALIAS={'':'whole',each:'whole',ea:'whole',count:'whole',ct:'whole',whole:'whole',lbs:'lb',pound:'lb',pounds:'lb',cloves:'clove',cans:'can',cups:'cup',ounces:'oz',ounce:'oz',tablespoon:'tbsp',tablespoons:'tbsp',teaspoon:'tsp',teaspoons:'tsp',bunches:'bunch',heads:'head',stalks:'stalk',jars:'jar',packages:'package',pkg:'package'};
+const PRODUCE_RX=/\b(onions?|garlic|carrots?|potato(es)?|zucchini|lemons?|limes?|cilantro|parsley|ginger|celery|broccoli|spinach|cabbage|green beans?|bell peppers?|apples?|bananas?|dill|basil|scallions?|green onions?|shallots?|mushrooms?|squash|kale|lettuce|cucumbers?|avocados?|thyme|rosemary|herbs?)\b/;
+const NOT_PRODUCE_RX=/powder|dried|ground|paste|sauce|broth|stock|soup|juice|frozen|salt|seasoning|canned|flakes/;
+function ingBase(item){
+  let name=String(item||'').trim(), notes=[];
+  name=name.replace(/\s*\(([^)]*)\)/g,(m,inner)=>{ if(PREP_WORDS.test(inner.toLowerCase())&&!/\d/.test(inner)){ notes.push(inner.trim()); return ''; } return m; });
+  const comma=name.indexOf(',');
+  if(comma>0 && PREP_WORDS.test(name.slice(comma).toLowerCase())){ notes.push(name.slice(comma+1).trim()); name=name.slice(0,comma); }
+  return {name:name.trim(), notes};
+}
+function ingKey(i){
+  const base=ingBase(i.item).name.toLowerCase().split(/\s+/).map(w=>w.length>3&&/[^s]s$/.test(w)?w.replace(/(oe|ie)?s$/,(m,a)=>a==='oe'?'o':a==='ie'?'y':''):w).join(' ');
+  const u=String(i.unit||'').toLowerCase().trim(); return base+'|'+(UNIT_ALIAS[u]||u);
+}
+function ingCategory(name, cat, unit){
+  const n=name.toLowerCase();
+  if(PRODUCE_RX.test(n)&&!NOT_PRODUCE_RX.test(n)&&!/^(can|jar|carton)s?$/.test(unit||'')) return 'produce';
+  return cat||'other';
+}
+function addIng(items, i){
+  if(!i||!i.item) return;
+  const key=ingKey(i), b=ingBase(i.item);
+  const note=[i.prepNote, ...b.notes].filter(Boolean).join(', ');
+  const qty=typeof i.qty==='number'?i.qty:parseFloat(i.qty)||0;
+  const u=String(i.unit||'').toLowerCase().trim(); const unit=UNIT_ALIAS[u]===undefined?i.unit:(UNIT_ALIAS[u]==='whole'?'whole':UNIT_ALIAS[u]);
+  const cur=items[key];
+  if(cur){
+    cur.qty=(cur.qty||0)+qty;
+    if(note && !(cur.prepNote||'').toLowerCase().includes(note.toLowerCase())) cur.prepNote=[cur.prepNote,note].filter(Boolean).join('; ');
+    if(cur.category==='other' && i.category && i.category!=='other') cur.category=ingCategory(cur.item,i.category,unit);
+  } else items[key]={...i, item:b.name||i.item, qty, unit, prepNote:note, category:ingCategory(b.name||i.item, i.category, unit)};
+}
 // Grocery tab: this week's meal prep (until it is marked prepped) plus planned dinners
 // from today through the next 6 days, each as its own checklist.
-function groceryRows(items, checked, onCheck, onRemove){
-  const byCat={};
-  Object.entries(items).forEach(([key,i])=>{ (byCat[i.category]=byCat[i.category]||[]).push([key,i]); });
-  return sections().filter(c=>byCat[c]).map(c=>{
-    const rows=byCat[c].filter(([key])=>!state.hideChecked||!checked[key]);
-    if(!rows.length) return '';
-    const secDone=byCat[c].filter(([key])=>checked[key]).length;
-    return `
-    <div class="sectionTitle">${esc(secName(c))}<span class="secCount">${secDone} of ${byCat[c].length}</span></div>
-    <div class="card">
-      ${rows.map(([key,i])=>{
-        const done=checked[key];
-        return `<div class="gItem ${done?'done':''}">
-          <input type="checkbox" aria-label="${esc(i.item)}" ${done?'checked':''} onchange="${onCheck(esc(key))}">
-          <span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span>
-          <span class="q">${i.qty?fmtQty(i.qty)+' '+esc(i.unit):''}</span>
-          ${i.extra?`<button class="btn sm danger" aria-label="Remove ${esc(i.item)}" onclick="${onRemove(esc(i.item))}">✕</button>`:''}
-        </div>`;
-      }).join('')}
-    </div>`;}).join('');
-}
-function groceryHead(title, keys, checked, buttons){
-  const done=keys.filter(k=>checked[k]).length;
-  const pct=keys.length?Math.round(done/keys.length*100):0;
-  return `<div class="card">
-    <div class="row"><strong class="flex1">${title}</strong>
-    <span class="badge ${done===keys.length&&keys.length?'b-ok':'b-tag'}">${done}/${keys.length}</span></div>
-    <div class="row" style="margin-top:10px"><div class="progress"><div style="width:${pct}%"></div></div></div>
-    <div class="row" style="margin-top:12px">${buttons}</div>
-  </div>`;
-}
 function prepItems(plan){
   const items={};
   plan.recipeIds.forEach(id=>{
     const r=state.recipes.find(x=>x.id===id); if(!r) return;
-    (r.ingredients||[]).forEach(i=>{
-      const key=(i.item+'|'+i.unit).toLowerCase();
-      if(items[key]) items[key].qty+=i.qty; else items[key]={...i};
-    });
+    (r.ingredients||[]).forEach(i=>addIng(items,i));
   });
   (plan.extras||[]).forEach(x=>{ items['x:'+x.toLowerCase()]={qty:'',unit:'',item:x,category:'other',extra:true}; });
   return items;
@@ -915,40 +916,92 @@ function groceryDinners(){
   const today=localISO(), end=addDaysISO(today,6);
   return (state.dinners||[]).filter(d=>d.type==='recipe' && d.date>=today && d.date<=end).sort((a,b)=>a.date<b.date?-1:1);
 }
-function viewGrocery(){
-  const plan=currentPlan();
-  const today=localISO();
-  const hideBtn=`<button class="btn sm" onclick="state.hideChecked=!state.hideChecked;save();render()">${state.hideChecked?'Show':'Hide'} checked</button>`;
-  const dinnerBlock=d=>{
-    const r=state.recipes.find(x=>x.id===d.recipeId); const items=dinnerItems(d); const ck=d.checked||{};
-    const when=d.date===today?'Tonight':d.date===addDaysISO(today,1)?'Tomorrow':fmtDay(d.date);
-    return `<h2 class="gHead">🍽️ Dinner · ${esc(when)}</h2>`+
-      groceryHead(esc(r?r.name:'Dinner'), Object.keys(items), ck,
-        `<button class="btn sm" onclick="shareDinnerList('${d.date}')">📤 Share</button>${hideBtn}`)+
-      groceryRows(items, ck, k=>`checkDinnerItem('${d.date}','${k}',this.checked)`, n=>`removeDinnerExtra('${d.date}','${n}')`);
+// One combined list: this week's meal prep (until marked prepped) + recipe dinners today
+// through the next 6 days. Matching items merge into one row; checking it checks every source.
+function groceryCombined(){
+  const plan=currentPlan(); const today=localISO();
+  const out={}; const parts=[];
+  const merge=(items, checked, src)=>{
+    Object.entries(items).forEach(([k,i])=>{
+      const cur=out[k];
+      if(cur){ cur.qty=(cur.qty||0)+(i.qty||0); if(i.prepNote&&!(cur.prepNote||'').includes(i.prepNote)) cur.prepNote=[cur.prepNote,i.prepNote].filter(Boolean).join('; ');
+        if(!cur.for.includes(src.label)) cur.for.push(src.label); cur.sources.push({...src,key:k,done:!!checked[k]}); }
+      else out[k]={...i, for:[src.label], sources:[{...src,key:k,done:!!checked[k]}]};
+    });
   };
-  const dinners=groceryDinners();
-  const tonight=dinners.filter(d=>d.date===today), later=dinners.filter(d=>d.date!==today);
-  let prep='';
   if(plan&&plan.recipeIds.length&&!plan.prepped){
-    const items=prepItems(plan); const ck=plan.groceryChecked||{};
-    prep=`<h2 class="gHead">🗓️ Meal prep · week of ${fmtWeek(plan.weekOf)}</h2>`+
-      groceryHead(esc(state.prefs?.grocery?.store||'Store'), Object.keys(items), ck,
-        `<button class="btn sm" onclick="shareGrocery()">📤 Share</button>
-         <button class="btn sm" onclick="copyGroceryText()">📋 Copy</button>${hideBtn}
-         <button class="btn sm danger" onclick="resetGrocery()">Reset</button>`)+
-      groceryRows(items, ck, k=>`checkItem('${k}',this.checked)`, n=>`removeExtra('${n}')`)+
-      `<div class="card row">
-        <input id="extraItem" placeholder="Add extra item (coffee, bananas...)" class="flex1" onkeydown="if(event.key==='Enter')addExtra()">
-        <button class="btn" onclick="addExtra()">Add</button>
-      </div>`;
+    merge(prepItems(plan), plan.groceryChecked||{}, {kind:'plan', label:'Meal prep'});
+    parts.push('Meal prep, week of '+fmtWeek(plan.weekOf));
   }
+  groceryDinners().forEach(d=>{
+    const r=state.recipes.find(x=>x.id===d.recipeId);
+    const when=d.date===today?'Tonight':d.date===addDaysISO(today,1)?'Tomorrow':fmtDay(d.date).split(',')[0];
+    merge(dinnerItems(d), d.checked||{}, {kind:'dinner', date:d.date, label:when});
+    parts.push(when+': '+(r?r.name:'Dinner'));
+  });
+  Object.values(out).forEach(i=>{ i.done=i.sources.every(s=>s.done); });
+  return {plan, items:out, parts};
+}
+function checkCombined(key, val){
+  const g=groceryCombined(); const it=g.items[key]; if(!it) return;
+  let planTouched=false; const dinTouched=new Set();
+  it.sources.forEach(s=>{
+    if(s.kind==='plan'){ g.plan.groceryChecked=g.plan.groceryChecked||{}; g.plan.groceryChecked[s.key]=val; planTouched=true; }
+    else { const d=dinnerOn(s.date); if(d){ d.checked=d.checked||{}; d.checked[s.key]=val; dinTouched.add(d); } }
+  });
+  save(); render();
+  if(planTouched) pushPlan(g.plan);
+  dinTouched.forEach(d=>pushDinner(d));
+}
+function removeCombinedExtra(key){
+  const g=groceryCombined(); const it=g.items[key]; if(!it) return;
+  it.sources.forEach(s=>{ if(s.kind==='plan') removeExtra(it.item); else removeDinnerExtra(s.date,it.item); });
+}
+function groceryText(){
+  const g=groceryCombined(); const checked={}; Object.entries(g.items).forEach(([k,i])=>{ if(i.done) checked[k]=true; });
+  return notesList('Groceries '+fmtDay(localISO()), g.items, checked);
+}
+function viewGrocery(){
+  const g=groceryCombined(); const plan=g.plan;
+  const keys=Object.keys(g.items);
   const prepNote=plan&&plan.prepped
-    ? `<div class="card"><p class="muted" style="margin:0">✓ Meal prep for the week of ${fmtWeek(plan.weekOf)} is done, so its ingredients are off the list.</p></div>`
-    : (!plan||!plan.recipeIds.length) ? `<div class="card"><p class="muted" style="margin:0">No meal prep picked for the week of ${fmtWeek(state.week)} yet.</p></div>` : '';
-  const body=tonight.map(dinnerBlock).join('')+prep+later.map(dinnerBlock).join('');
-  if(!body) return prepNote+`<div class="card"><p class="muted" style="margin:0">No dinners to shop for this week. Pick one on the Dinners tab and its ingredients show up here.</p></div>`;
-  return body+prepNote;
+    ? `<p class="muted" style="margin:8px 0 0">✓ Meal prep for the week of ${fmtWeek(plan.weekOf)} is done, so its ingredients are off the list.</p>` : '';
+  if(!keys.length) return `<div class="card"><p class="muted" style="margin:0">Nothing to shop for. Pick meal prep for the week or a dinner, and the ingredients show up here.</p>${prepNote}</div>`;
+  const done=keys.filter(k=>g.items[k].done).length, pct=Math.round(done/keys.length*100);
+  const multi=g.parts.length>1;
+  const byCat={};
+  Object.entries(g.items).forEach(([k,i])=>{ (byCat[i.category]=byCat[i.category]||[]).push([k,i]); });
+  return `
+  <div class="card">
+    <div class="row"><strong class="flex1">${esc(state.prefs?.grocery?.store||'Groceries')}</strong>
+    <span class="badge ${done===keys.length?'b-ok':'b-tag'}">${done}/${keys.length}</span></div>
+    <p class="muted" style="margin:6px 0 0">${g.parts.map(esc).join(' · ')}</p>
+    <div class="row" style="margin-top:10px"><div class="progress"><div style="width:${pct}%"></div></div></div>
+    <div class="row" style="margin-top:12px">
+      <button class="btn sm" onclick="shareGrocery()">📤 Share</button>
+      <button class="btn sm" onclick="copyGroceryText()">📋 Copy</button>
+      <button class="btn sm" onclick="state.hideChecked=!state.hideChecked;save();render()">${state.hideChecked?'Show':'Hide'} checked</button>
+      ${plan&&!plan.prepped&&plan.recipeIds.length?'<button class="btn sm danger" onclick="resetGrocery()">Reset</button>':''}
+    </div>${prepNote}
+  </div>
+  ${sections().filter(c=>byCat[c]).map(c=>{
+    const rows=byCat[c].filter(([,i])=>!state.hideChecked||!i.done);
+    if(!rows.length) return '';
+    const secDone=byCat[c].filter(([,i])=>i.done).length;
+    return `
+    <div class="sectionTitle">${esc(secName(c))}<span class="secCount">${secDone} of ${byCat[c].length}</span></div>
+    <div class="card">
+      ${rows.map(([k,i])=>`<div class="gItem ${i.done?'done':''}">
+          <input type="checkbox" aria-label="${esc(i.item)}" ${i.done?'checked':''} onchange="checkCombined('${esc(k)}',this.checked)">
+          <span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}${multi?`<span class="forTag">${esc(i.for.join(', '))}</span>`:''}</span>
+          <span class="q">${i.qty?fmtQty(i.qty)+' '+esc(i.unit):''}</span>
+          ${i.extra?`<button class="btn sm danger" aria-label="Remove ${esc(i.item)}" onclick="removeCombinedExtra('${esc(k)}')">✕</button>`:''}
+        </div>`).join('')}
+    </div>`;}).join('')}
+  ${plan&&!plan.prepped&&plan.recipeIds.length?`<div class="card row">
+    <input id="extraItem" placeholder="Add extra item (coffee, bananas...)" class="flex1" onkeydown="if(event.key==='Enter')addExtra()">
+    <button class="btn" onclick="addExtra()">Add</button>
+  </div>`:''}`;
 }
 function resetGrocery(){
   const plan=currentPlan(); if(!plan) return;
@@ -971,28 +1024,15 @@ function notesList(title, items, checked){
   const unit=u=>u&&!/^(each|whole|ea|count|ct)$/i.test(u)?' '+u:'';
   return title+'\n'+left.map(i=>(i.qty?fmtQty(i.qty)+unit(i.unit)+' ':'')+i.item).join('\n');
 }
-function buildGroceryText(){
-  const plan=currentPlan(); if(!plan) return '';
-  const items={};
-  plan.recipeIds.forEach(id=>{
-    const r=state.recipes.find(x=>x.id===id); if(!r) return;
-    (r.ingredients||[]).forEach(i=>{
-      const key=(i.item+'|'+i.unit).toLowerCase();
-      if(items[key]) items[key].qty+=i.qty; else items[key]={...i};
-    });
-  });
-  (plan.extras||[]).forEach(x=>{ items['x:'+x.toLowerCase()]={qty:'',unit:'',item:x,category:'other'}; });
-  return notesList('Groceries '+fmtWeek(plan.weekOf), items, plan.groceryChecked);
-}
 function copyGroceryText(){
-  const txt=buildGroceryText(); if(!txt) return;
+  const txt=groceryText(); if(!txt) return;
   (navigator.clipboard?.writeText(txt)||Promise.reject()).then(()=>toast('List copied ✓')).catch(()=>{
     const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select();
     document.execCommand('copy'); ta.remove(); toast('List copied ✓');
   });
 }
 function shareGrocery(){
-  const txt=buildGroceryText(); if(!txt) return;
+  const txt=groceryText(); if(!txt) return;
   if(navigator.share) navigator.share({text:txt}).catch(()=>{});
   else copyGroceryText();
 }
@@ -1131,7 +1171,7 @@ function dinnerIdeas(includePrep){
 function dinnerItems(d){
   const items={};
   const r=d&&d.type==='recipe'?state.recipes.find(x=>x.id===d.recipeId):null;
-  if(r) (r.ingredients||[]).forEach(i=>{ const key=(i.item+'|'+i.unit).toLowerCase(); if(items[key]) items[key].qty+=i.qty; else items[key]={...i}; });
+  if(r) (r.ingredients||[]).forEach(i=>addIng(items,i));
   ((d&&d.extras)||[]).forEach(x=>{ items['x:'+x.toLowerCase()]={qty:'',unit:'',item:x,category:'other',extra:true}; });
   return items;
 }
