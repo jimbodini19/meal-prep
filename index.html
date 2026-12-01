@@ -288,7 +288,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.1';
+const APP_VERSION='5.2';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -928,6 +928,16 @@ function removeExtra(name){
   delete (plan.groceryChecked||{})['x:'+name.toLowerCase()];
   save(); render(); pushPlan(plan);
 }
+// Apple Notes friendly: first line becomes the note title, then one item per line
+// (no dashes, headings or blank lines) so Select All > Checklist works. Skips items already checked off.
+function notesList(title, items, checked){
+  checked=checked||{};
+  const left=Object.entries(items).filter(([k])=>!checked[k]).map(([,i])=>i);
+  const order=sections();
+  left.sort((a,b)=>{ const x=order.indexOf(a.category), y=order.indexOf(b.category); return (x<0?99:x)-(y<0?99:y); });
+  const unit=u=>u&&!/^(each|whole|ea|count|ct)$/i.test(u)?' '+u:'';
+  return title+'\n'+left.map(i=>(i.qty?fmtQty(i.qty)+unit(i.unit)+' ':'')+i.item).join('\n');
+}
 function buildGroceryText(){
   const plan=currentPlan(); if(!plan) return '';
   const items={};
@@ -939,14 +949,7 @@ function buildGroceryText(){
     });
   });
   (plan.extras||[]).forEach(x=>{ items['x:'+x.toLowerCase()]={qty:'',unit:'',item:x,category:'other'}; });
-  const byCat={};
-  Object.values(items).forEach(i=>{ (byCat[i.category]=byCat[i.category]||[]).push(i); });
-  let txt='Groceries week of '+fmtWeek(plan.weekOf)+' ('+(state.prefs?.grocery?.store||'store')+')\n';
-  sections().filter(c=>byCat[c]).forEach(c=>{
-    txt+='\n'+secName(c)+'\n';
-    byCat[c].forEach(i=>{ txt+='- '+i.item+(i.qty?' ('+fmtQty(i.qty)+' '+i.unit+')':'')+'\n'; });
-  });
-  return txt;
+  return notesList('Groceries '+fmtWeek(plan.weekOf), items, plan.groceryChecked);
 }
 function copyGroceryText(){
   const txt=buildGroceryText(); if(!txt) return;
@@ -1100,11 +1103,8 @@ function dinnerItems(d){
   return items;
 }
 function dinnerListText(d){
-  const r=state.recipes.find(x=>x.id===d.recipeId); const items=dinnerItems(d); const byCat={};
-  Object.values(items).forEach(i=>{ (byCat[i.category]=byCat[i.category]||[]).push(i); });
-  let txt='Dinner '+fmtDay(d.date)+': '+(r?r.name:'')+'\n';
-  sections().filter(c=>byCat[c]).forEach(c=>{ txt+='\n'+secName(c)+'\n'; byCat[c].forEach(i=>{ txt+='- '+i.item+(i.qty?' ('+fmtQty(i.qty)+' '+i.unit+')':'')+'\n'; }); });
-  return txt;
+  const r=state.recipes.find(x=>x.id===d.recipeId);
+  return notesList((r?r.name:'Dinner')+' '+fmtDay(d.date), dinnerItems(d), d.checked);
 }
 function shareDinnerList(iso){
   const d=dinnerOn(iso); if(!d) return; const txt=dinnerListText(d);
