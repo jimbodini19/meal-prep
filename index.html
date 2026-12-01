@@ -87,7 +87,8 @@
   .grid3{display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px;}
   @media (max-width:380px){ .grid3{grid-template-columns:1fr 1fr;} }
 
-  .sectionTitle{font-family:var(--font-head); font-size:16px; font-weight:700; color:var(--ink); margin:22px 4px 8px; display:flex; align-items:baseline; gap:8px;}
+  .gHead{font-size:15px;margin:18px 2px 8px;font-weight:700}
+.sectionTitle{font-family:var(--font-head); font-size:16px; font-weight:700; color:var(--ink); margin:22px 4px 8px; display:flex; align-items:baseline; gap:8px;}
   .secCount{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-weight:500; color:var(--muted); font-size:13px;}
   h4.sub{margin:16px 0 6px; font-size:14px; color:var(--muted); font-weight:600;}
 
@@ -288,7 +289,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.2';
+const APP_VERSION='5.3';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -865,57 +866,89 @@ function setOverride(v){
 }
 
 /* ---- Grocery ---- */
-function viewGrocery(){
-  const plan=currentPlan();
-  if(!plan||!plan.recipeIds.length) return `<div class="card"><p class="muted">No recipes selected for the week of ${state.week}. Pick them in This Week.</p></div>`;
+// Grocery tab: this week's meal prep (until it is marked prepped) plus planned dinners
+// from today through the next 6 days, each as its own checklist.
+function groceryRows(items, checked, onCheck, onRemove){
+  const byCat={};
+  Object.entries(items).forEach(([key,i])=>{ (byCat[i.category]=byCat[i.category]||[]).push([key,i]); });
+  return sections().filter(c=>byCat[c]).map(c=>{
+    const rows=byCat[c].filter(([key])=>!state.hideChecked||!checked[key]);
+    if(!rows.length) return '';
+    const secDone=byCat[c].filter(([key])=>checked[key]).length;
+    return `
+    <div class="sectionTitle">${esc(secName(c))}<span class="secCount">${secDone} of ${byCat[c].length}</span></div>
+    <div class="card">
+      ${rows.map(([key,i])=>{
+        const done=checked[key];
+        return `<div class="gItem ${done?'done':''}">
+          <input type="checkbox" aria-label="${esc(i.item)}" ${done?'checked':''} onchange="${onCheck(esc(key))}">
+          <span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span>
+          <span class="q">${i.qty?fmtQty(i.qty)+' '+esc(i.unit):''}</span>
+          ${i.extra?`<button class="btn sm danger" aria-label="Remove ${esc(i.item)}" onclick="${onRemove(esc(i.item))}">✕</button>`:''}
+        </div>`;
+      }).join('')}
+    </div>`;}).join('');
+}
+function groceryHead(title, keys, checked, buttons){
+  const done=keys.filter(k=>checked[k]).length;
+  const pct=keys.length?Math.round(done/keys.length*100):0;
+  return `<div class="card">
+    <div class="row"><strong class="flex1">${title}</strong>
+    <span class="badge ${done===keys.length&&keys.length?'b-ok':'b-tag'}">${done}/${keys.length}</span></div>
+    <div class="row" style="margin-top:10px"><div class="progress"><div style="width:${pct}%"></div></div></div>
+    <div class="row" style="margin-top:12px">${buttons}</div>
+  </div>`;
+}
+function prepItems(plan){
   const items={};
   plan.recipeIds.forEach(id=>{
     const r=state.recipes.find(x=>x.id===id); if(!r) return;
     (r.ingredients||[]).forEach(i=>{
       const key=(i.item+'|'+i.unit).toLowerCase();
-      if(items[key]) items[key].qty+=i.qty;
-      else items[key]={...i};
+      if(items[key]) items[key].qty+=i.qty; else items[key]={...i};
     });
   });
   (plan.extras||[]).forEach(x=>{ items['x:'+x.toLowerCase()]={qty:'',unit:'',item:x,category:'other',extra:true}; });
-  const byCat={};
-  Object.entries(items).forEach(([key,i])=>{ (byCat[i.category]=byCat[i.category]||[]).push([key,i]); });
-  const keys=Object.keys(items);
-  const doneCount=keys.filter(k=>(plan.groceryChecked||{})[k]).length;
-  const pct=keys.length?Math.round(doneCount/keys.length*100):0;
-  return `
-  <div class="card">
-    <div class="row"><strong class="flex1">Week of ${fmtWeek(plan.weekOf)} · ${state.prefs?.grocery?.store||'store'}</strong>
-    <span class="badge ${doneCount===keys.length&&keys.length?'b-ok':'b-tag'}">${doneCount}/${keys.length}</span></div>
-    <div class="row" style="margin-top:10px"><div class="progress"><div style="width:${pct}%"></div></div></div>
-    <div class="row" style="margin-top:12px">
-      <button class="btn sm" onclick="shareGrocery()">📤 Share</button>
-      <button class="btn sm" onclick="copyGroceryText()">📋 Copy</button>
-      <button class="btn sm" onclick="state.hideChecked=!state.hideChecked;save();render()">${state.hideChecked?'Show':'Hide'} checked</button>
-      <button class="btn sm danger" onclick="resetGrocery()">Reset</button>
-    </div>
-  </div>
-  ${sections().filter(c=>byCat[c]).map(c=>{
-    const rows=byCat[c].filter(([key])=>!state.hideChecked||!(plan.groceryChecked||{})[key]);
-    if(!rows.length) return '';
-    const secDone=byCat[c].filter(([key])=>(plan.groceryChecked||{})[key]).length;
-    return `
-    <div class="sectionTitle">${esc(secName(c))}<span class="secCount">${secDone} of ${byCat[c].length}</span></div>
-    <div class="card">
-      ${rows.map(([key,i])=>{
-        const done=(plan.groceryChecked||{})[key];
-        return `<div class="gItem ${done?'done':''}">
-          <input type="checkbox" ${done?'checked':''} onchange="checkItem('${esc(key)}',this.checked)">
-          <span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span>
-          <span class="q">${i.qty?fmtQty(i.qty)+' '+esc(i.unit):''}</span>
-          ${i.extra?`<button class="btn sm danger" onclick="removeExtra('${esc(i.item)}')">✕</button>`:''}
-        </div>`;
-      }).join('')}
-    </div>`;}).join('')}
-  <div class="card row">
-    <input id="extraItem" placeholder="Add extra item (coffee, bananas...)" class="flex1" onkeydown="if(event.key==='Enter')addExtra()">
-    <button class="btn" onclick="addExtra()">Add</button>
-  </div>`;
+  return items;
+}
+function groceryDinners(){
+  const today=localISO(), end=addDaysISO(today,6);
+  return (state.dinners||[]).filter(d=>d.type==='recipe' && d.date>=today && d.date<=end).sort((a,b)=>a.date<b.date?-1:1);
+}
+function viewGrocery(){
+  const plan=currentPlan();
+  const today=localISO();
+  const hideBtn=`<button class="btn sm" onclick="state.hideChecked=!state.hideChecked;save();render()">${state.hideChecked?'Show':'Hide'} checked</button>`;
+  const dinnerBlock=d=>{
+    const r=state.recipes.find(x=>x.id===d.recipeId); const items=dinnerItems(d); const ck=d.checked||{};
+    const when=d.date===today?'Tonight':d.date===addDaysISO(today,1)?'Tomorrow':fmtDay(d.date);
+    return `<h2 class="gHead">🍽️ Dinner · ${esc(when)}</h2>`+
+      groceryHead(esc(r?r.name:'Dinner'), Object.keys(items), ck,
+        `<button class="btn sm" onclick="shareDinnerList('${d.date}')">📤 Share</button>${hideBtn}`)+
+      groceryRows(items, ck, k=>`checkDinnerItem('${d.date}','${k}',this.checked)`, n=>`removeDinnerExtra('${d.date}','${n}')`);
+  };
+  const dinners=groceryDinners();
+  const tonight=dinners.filter(d=>d.date===today), later=dinners.filter(d=>d.date!==today);
+  let prep='';
+  if(plan&&plan.recipeIds.length&&!plan.prepped){
+    const items=prepItems(plan); const ck=plan.groceryChecked||{};
+    prep=`<h2 class="gHead">🗓️ Meal prep · week of ${fmtWeek(plan.weekOf)}</h2>`+
+      groceryHead(esc(state.prefs?.grocery?.store||'Store'), Object.keys(items), ck,
+        `<button class="btn sm" onclick="shareGrocery()">📤 Share</button>
+         <button class="btn sm" onclick="copyGroceryText()">📋 Copy</button>${hideBtn}
+         <button class="btn sm danger" onclick="resetGrocery()">Reset</button>`)+
+      groceryRows(items, ck, k=>`checkItem('${k}',this.checked)`, n=>`removeExtra('${n}')`)+
+      `<div class="card row">
+        <input id="extraItem" placeholder="Add extra item (coffee, bananas...)" class="flex1" onkeydown="if(event.key==='Enter')addExtra()">
+        <button class="btn" onclick="addExtra()">Add</button>
+      </div>`;
+  }
+  const prepNote=plan&&plan.prepped
+    ? `<div class="card"><p class="muted" style="margin:0">✓ Meal prep for the week of ${fmtWeek(plan.weekOf)} is done, so its ingredients are off the list.</p></div>`
+    : (!plan||!plan.recipeIds.length) ? `<div class="card"><p class="muted" style="margin:0">No meal prep picked for the week of ${fmtWeek(state.week)} yet.</p></div>` : '';
+  const body=tonight.map(dinnerBlock).join('')+prep+later.map(dinnerBlock).join('');
+  if(!body) return prepNote+`<div class="card"><p class="muted" style="margin:0">No dinners to shop for this week. Pick one on the Dinners tab and its ingredients show up here.</p></div>`;
+  return body+prepNote;
 }
 function resetGrocery(){
   const plan=currentPlan(); if(!plan) return;
