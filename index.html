@@ -88,6 +88,10 @@
   @media (max-width:380px){ .grid3{grid-template-columns:1fr 1fr;} }
 
   .forTag{display:block;font-size:11px;color:var(--muted,#888);margin-top:2px}
+.rateRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
+.rateLabel{font-size:13px;font-weight:600;width:100%}
+.rateGrp{display:inline-flex;align-items:center;gap:6px;margin-right:14px;white-space:nowrap}
+.rateWho{font-size:13px;opacity:.75}
 .gHead{font-size:15px;margin:18px 2px 8px;font-weight:700}
 .sectionTitle{font-family:var(--font-head); font-size:16px; font-weight:700; color:var(--ink); margin:22px 4px 8px; display:flex; align-items:baseline; gap:8px;}
   .secCount{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-weight:500; color:var(--muted); font-size:13px;}
@@ -290,7 +294,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.4';
+const APP_VERSION='5.5';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -502,6 +506,15 @@ function cardRecipe(r){
 const openDetails=new Set();
 function toggleDetail(id){ const el=document.getElementById('det-'+id); const show=el.style.display==='none'; el.style.display=show?'block':'none'; if(show) openDetails.add(id); else openDetails.delete(id); }
 function detStyle(id){ return openDetails.has(id)?'block':'none'; }
+// 👍/👎 per person, usable anywhere a recipe shows (Recipes, a picked dinner, a prep card).
+function rateRow(r, label){
+  const btn=(person)=>{ const v=(r.ratings||{})[person];
+    return `<span class="rateGrp"><span class="rateWho">${esc(person)}</span>
+      <button class="btn sm rate ${v==='up'?'sel-up':''}" aria-label="${esc(person)} likes it" aria-pressed="${v==='up'}" onclick="rate('${r.id}','${esc(person)}','up')">👍</button>
+      <button class="btn sm rate ${v==='down'?'sel-down':''}" aria-label="${esc(person)} doesn't like it" aria-pressed="${v==='down'}" onclick="rate('${r.id}','${esc(person)}','down')">👎</button></span>`; };
+  const ps=people(); 
+  return `<div class="rateRow"><span class="rateLabel">${esc(label||'How was it?')}</span>${btn(ps[0])}${btn(ps[1]||'Partner')}</div>`;
+}
 function rate(id,person,val){
   const r=state.recipes.find(x=>x.id===id); if(!r) return;
   r.ratings=r.ratings||{};
@@ -791,6 +804,7 @@ function viewWeek(){
         </div>
         ${plan.prepped?'':`<button class="btn sm danger" aria-label="Remove from this week" onclick="toggleWeek('${r.id}')">✕</button>`}
       </div>
+      ${rateRow(r, plan.prepped?'How was it?':'Rate it')}
       ${viewCook(r)}
     </div>`;
   }).join(''):`<div class="card"><p class="muted" style="margin:0">Nothing picked yet. Add ${shape.recipesPerWeek} recipes below and the grocery list builds itself.</p></div>`}
@@ -1263,6 +1277,7 @@ function viewDinner(){
         <button class="btn sm" onclick="setDinner('${iso}',{type:'',recipeId:null})">Change</button>
         <button class="btn sm ghost danger right" onclick="clearDinner('${iso}')">Clear</button>
       </div>
+      ${rateRow(r)}
       <div id="det-dinsteps" style="display:${detStyle('dinsteps')}; margin-top:12px">${detailBtn(r)}<ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>
     </div>
     ${past?'':`
