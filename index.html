@@ -203,7 +203,7 @@
 
 <script>
 /* ================= SEED (embedded fallback; source of truth is the backend) ================= */
-const SEED_PREFS = {household:{people:["Jimmy","Partner"],adults:2},prepModel:{type:"weekly-meal-prep",cookDaysPerWeek:1,mealsCovered:["lunch"],defaultShape:{recipesPerWeek:2,servingsPerRecipe:4,totalServings:8}},macroTargets:{perServing:{protein_g_min:50,fiber_g_min:8},enforcement:"hard-floor",overrideAllowed:true,macroSource:"claude-estimated"},avoid:{hard:["turkey","spicy (chili heat of any kind)","nuts","seeds","corn and popcorn","tough skins and hulls"]},grocery:{store:"Haggen",sectionOrder:["produce","bakery","meat-seafood","dairy-eggs","grains-pasta","canned-dry","condiments-spices","frozen","other"]},carbBases:["rice","pasta","potatoes"],prepQuality:{mustHoldDaysRefrigerated:4},schemaVersion:1};
+const SEED_PREFS = {household:{people:["Jimmy","Lindsay"],adults:2},prepModel:{type:"weekly-meal-prep",cookDaysPerWeek:1,mealsCovered:["lunch"],defaultShape:{recipesPerWeek:2,servingsPerRecipe:4,totalServings:8}},macroTargets:{perServing:{protein_g_min:50,fiber_g_min:8},enforcement:"hard-floor",overrideAllowed:true,macroSource:"claude-estimated"},avoid:{hard:["turkey","spicy (chili heat of any kind)","nuts","seeds","corn and popcorn","tough skins and hulls"]},grocery:{store:"Haggen",sectionOrder:["produce","bakery","meat-seafood","dairy-eggs","grains-pasta","canned-dry","condiments-spices","frozen","other"]},carbBases:["rice","pasta","potatoes"],prepQuality:{mustHoldDaysRefrigerated:4},schemaVersion:1};
 
 const SEED_RECIPES = [
 {id:"r101",name:"Smoky BBQ Pulled Pork Bowls",status:"active",source:"rotation",servingsPerBatch:4,holdsDays:4,tags:["pork","bowl"],ingredients:[{qty:2.5,unit:"lb",item:"pork tenderloin",category:"meat-seafood",prepNote:"shredded after cooking"},{qty:1,unit:"cup",item:"mild smoky BBQ sauce",category:"condiments-spices",prepNote:"no-heat variety"},{qty:2,unit:"lb",item:"Yukon gold potatoes",category:"produce",prepNote:"peeled, cubed"},{qty:2,unit:"can",item:"baked beans (original, mild)",category:"canned-dry",prepNote:"15 oz cans"},{qty:1,unit:"lb",item:"green beans",category:"produce",prepNote:"cooked soft"},{qty:1,unit:"tsp",item:"smoked paprika (mild)",category:"condiments-spices",prepNote:""},{qty:1,unit:"tsp",item:"garlic powder",category:"condiments-spices",prepNote:""}],steps:["Season pork, slow cook or pressure cook until shreddable; shred and toss with BBQ sauce.","Roast peeled potato cubes. Warm baked beans. Steam green beans until soft.","Portion into 4 containers: potatoes, pork, beans, green beans."],macrosPerServing:{protein_g:66,fiber_g:11,calories:740,estimated:true},ratings:{},timesPrepped:0,lastPrepped:null,notes:""},
@@ -288,13 +288,13 @@ function prevWeekProteins(){
 }
 const floorP = ()=> state.prefs?.macroTargets?.perServing?.protein_g_min ?? 50;
 const floorF = ()=> state.prefs?.macroTargets?.perServing?.fiber_g_min ?? 8;
-const people = ()=> state.prefs?.household?.people ?? ['Jimmy','Partner'];
+const people = ()=> state.prefs?.household?.people ?? ['Jimmy','Lindsay'];
 const sections = ()=> state.prefs?.grocery?.sectionOrder ?? ['produce','bakery','meat-seafood','dairy-eggs','grains-pasta','canned-dry','condiments-spices','frozen','other'];
 function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>=floorP() && (m.fiber_g||0)>=floorF(); }
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.5';
+const APP_VERSION='5.6';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -338,6 +338,15 @@ async function flushPending(){
   }
   if(!(state.pending||[]).length) toast('Back online. All changes synced ✓');
 }
+// One-time rename: "Partner" becomes "Lindsay", ratings move with the name. Syncs to the backend.
+function renamePerson(from, to){
+  const ps=state.prefs?.household?.people; if(!ps||!ps.includes(from)) return false;
+  state.prefs.household.people=ps.map(x=>x===from?to:x);
+  state.recipes.forEach(r=>{ const rt=r.ratings; if(!rt||!(from in rt)) return;
+    if(rt[from]&&!rt[to]) rt[to]=rt[from]; delete rt[from]; if(state.endpoint) pushRecipe(r); });
+  if(state.endpoint) pushSync('savePrefs', state.prefs);
+  save(); return true;
+}
 async function pullAll(silent){
   if(!state.endpoint) return;
   try{
@@ -356,7 +365,7 @@ async function pullAll(silent){
       state.dinners=Object.values(byD).concat(localOnly);
       if(!state.dinnersMigrated){ state.dinnersMigrated=true; localOnly.forEach(x=>pushSync('saveDinner',x)); }
     }
-    state.online = true; state.lastSync=Date.now(); mergeSeeds(true); save(); render();
+    state.online = true; state.lastSync=Date.now(); mergeSeeds(true); renamePerson('Partner','Lindsay'); save(); render();
   }catch(e){ state.online=false; render(); if(!silent) toast('Could not reach backend'); }
 }
 async function manualSync(){
@@ -488,7 +497,7 @@ function cardRecipe(r){
     <div id="det-${r.id}" style="display:${detStyle(r.id)}; margin-top:6px">
       <div class="muted" style="margin-bottom:8px">${history.length?esc(history.join('. '))+'.':'Not made yet.'}</div>
       <div class="row" style="margin-bottom:6px">${rate(people()[0])}</div>
-      <div class="row">${rate(people()[1]||'Partner')}</div>
+      <div class="row">${rate(people()[1]||'Lindsay')}</div>
       <h4 class="sub">Ingredients, ${r.servingsPerBatch||4} servings</h4>
       ${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}
       <h4 class="sub">Steps</h4>
@@ -513,7 +522,7 @@ function rateRow(r, label){
       <button class="btn sm rate ${v==='up'?'sel-up':''}" aria-label="${esc(person)} likes it" aria-pressed="${v==='up'}" onclick="rate('${r.id}','${esc(person)}','up')">👍</button>
       <button class="btn sm rate ${v==='down'?'sel-down':''}" aria-label="${esc(person)} doesn't like it" aria-pressed="${v==='down'}" onclick="rate('${r.id}','${esc(person)}','down')">👎</button></span>`; };
   const ps=people(); 
-  return `<div class="rateRow"><span class="rateLabel">${esc(label||'How was it?')}</span>${btn(ps[0])}${btn(ps[1]||'Partner')}</div>`;
+  return `<div class="rateRow"><span class="rateLabel">${esc(label||'How was it?')}</span>${btn(ps[0])}${btn(ps[1]||'Lindsay')}</div>`;
 }
 function rate(id,person,val){
   const r=state.recipes.find(x=>x.id===id); if(!r) return;
@@ -1442,6 +1451,7 @@ function esc(s){ return String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'
 
 mergeSeeds(false);
 render();
+renamePerson('Partner','Lindsay');
 if(state.endpoint) pullAll(true);
 </script>
 </body>
