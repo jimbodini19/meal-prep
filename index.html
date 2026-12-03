@@ -79,6 +79,7 @@
   button.btn.block{width:100%;}
   button.btn.rate{font-size:16px; padding:6px 11px;}
   button.btn.rate.sel-up{background:var(--ok-soft); border-color:var(--ok);}
+  button.btn.rate.sel-meh{background:var(--warn-soft,#fff4d6); border-color:var(--warn,#d9a400);}
   button.btn.rate.sel-down{background:var(--bad-soft); border-color:var(--bad);}
   button.link{border:0; background:none; color:var(--accent-text); font-weight:600; font-size:14px; padding:6px 0; cursor:pointer; font-family:inherit;}
 
@@ -306,7 +307,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.6';
+const APP_VERSION='5.7';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -468,6 +469,7 @@ function cardRecipe(r){
     const v=(r.ratings||{})[person];
     return `<span class="muted" style="min-width:52px">${esc(person)}</span>
       <button class="btn rate ${v==='up'?'sel-up':''}" aria-label="${esc(person)} likes it" onclick="rate('${r.id}','${esc(person)}','up')">👍</button>
+      <button class="btn rate ${v==='meh'?'sel-meh':''}" aria-label="${esc(person)} thinks it's okay" onclick="rate('${r.id}','${esc(person)}','meh')">😐</button>
       <button class="btn rate ${v==='down'?'sel-down':''}" aria-label="${esc(person)} doesn't like it" onclick="rate('${r.id}','${esc(person)}','down')">👎</button>`;
   };
   const history=[];
@@ -531,9 +533,15 @@ function rateRow(r, label){
   const btn=(person)=>{ const v=(r.ratings||{})[person];
     return `<span class="rateGrp"><span class="rateWho">${esc(person)}</span>
       <button class="btn sm rate ${v==='up'?'sel-up':''}" aria-label="${esc(person)} likes it" aria-pressed="${v==='up'}" onclick="rate('${r.id}','${esc(person)}','up')">👍</button>
+      <button class="btn sm rate ${v==='meh'?'sel-meh':''}" aria-label="${esc(person)} thinks it's okay" aria-pressed="${v==='meh'}" onclick="rate('${r.id}','${esc(person)}','meh')">😐</button>
       <button class="btn sm rate ${v==='down'?'sel-down':''}" aria-label="${esc(person)} doesn't like it" aria-pressed="${v==='down'}" onclick="rate('${r.id}','${esc(person)}','down')">👎</button></span>`; };
   const ps=people(); 
   return `<div class="rateRow"><span class="rateLabel">${esc(label||'How was it?')}</span>${btn(ps[0])}${btn(ps[1]||'Lindsay')}</div>`;
+}
+function dinnerOnly(id){
+  const r=state.recipes.find(x=>x.id===id); if(!r) return;
+  const before=mealOf(r); r.meal='dinner'; save(); render(); pushRecipe(r);
+  toast('Moved to dinners only. It stays on this week.','Undo',()=>{ r.meal=before; save(); render(); pushRecipe(r); });
 }
 function rate(id,person,val){
   const r=state.recipes.find(x=>x.id===id); if(!r) return;
@@ -830,6 +838,7 @@ function viewWeek(){
         ${plan.prepped?'':`<button class="btn sm danger" aria-label="Remove from this week" onclick="toggleWeek('${r.id}')">✕</button>`}
       </div>
       ${rateRow(r, plan.prepped?'How was it?':'Rate it')}
+      ${isPrep(r)?`<div class="row" style="margin-top:8px"><button class="btn sm" onclick="dinnerOnly('${r.id}')">🍽️ Better as dinner, not meal prep</button></div>`:''}
       ${viewCook(r)}
     </div>`;
   }).join(''):`<div class="card"><p class="muted" style="margin:0">Nothing picked yet. Add ${shape.recipesPerWeek} recipes below and the grocery list builds itself.</p></div>`}
@@ -1203,8 +1212,8 @@ function dinnerIdeas(includePrep){
   const today=localISO();
   return state.recipes.filter(r=>r.status!=='retired' && (includePrep||isDinner(r))).map(r=>{
     const last=lastDinnerOf(r.id); const ago=last?daysBetween(last,today):999;
-    const liked=Object.values(r.ratings||{}).includes('up'); const disliked=Object.values(r.ratings||{}).includes('down');
-    return {r, ago, liked, score:(liked?60:0)-(disliked?80:0)+Math.min(ago,45)+(r.status==='active'?5:0)-(isDinner(r)?0:15)};
+    const liked=Object.values(r.ratings||{}).includes('up'); const disliked=Object.values(r.ratings||{}).includes('down'); const meh=!liked&&Object.values(r.ratings||{}).includes('meh');
+    return {r, ago, liked, score:(liked?60:0)-(disliked?80:0)-(meh?15:0)+Math.min(ago,45)+(r.status==='active'?5:0)-(isDinner(r)?0:15)};
   }).sort((a,b)=>b.score-a.score);
 }
 function dinnerItems(d){
