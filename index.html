@@ -55,6 +55,9 @@
   .hero{background:var(--surface); border:1px solid var(--line-2); border-radius:var(--r-hero); padding:18px; margin-bottom:14px;}
   .hero h2{margin:2px 0 6px; font-size:25px; line-height:1.15; font-weight:700;}
   .eyebrow{font-size:13px; color:var(--muted); font-weight:600;}
+  .macros{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; font-size:13px; color:var(--muted); margin:2px 0 8px;}
+  .macros b{color:var(--ink); font-weight:600;}
+  .macros .mlabel{font-size:11px; text-transform:uppercase; letter-spacing:.04em; font-weight:600;}
   .meta{display:flex; flex-wrap:wrap; gap:4px 14px; color:var(--muted); font-size:13px;}
   .row{display:flex; gap:8px; align-items:center; flex-wrap:wrap;}
   .flex1{flex:1;} .right{margin-left:auto;}
@@ -290,6 +293,15 @@ const floorP = ()=> state.prefs?.macroTargets?.perServing?.protein_g_min ?? 50;
 const floorF = ()=> state.prefs?.macroTargets?.perServing?.fiber_g_min ?? 8;
 const people = ()=> state.prefs?.household?.people ?? ['Jimmy','Lindsay'];
 const sections = ()=> state.prefs?.grocery?.sectionOrder ?? ['produce','bakery','meat-seafood','dairy-eggs','grains-pasta','canned-dry','condiments-spices','frozen','other'];
+function macroRow(m){
+  m=m||{}; const parts=[];
+  if(m.protein_g!=null) parts.push(`<span><b>${m.protein_g}g</b> protein</span>`);
+  if(m.carbs_g!=null) parts.push(`<span><b>${m.carbs_g}g</b> carbs</span>`);
+  if(m.fat_g!=null) parts.push(`<span><b>${m.fat_g}g</b> fat</span>`);
+  if(m.fiber_g!=null) parts.push(`<span><b>${m.fiber_g}g</b> fiber</span>`);
+  if(m.calories!=null) parts.push(`<span><b>${m.calories}</b> cal</span>`);
+  return parts.length?`<div class="macros"><span class="mlabel">Per portion</span>${parts.join('')}</div>`:'';
+}
 function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>=floorP() && (m.fiber_g||0)>=floorF(); }
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
@@ -479,14 +491,13 @@ function cardRecipe(r){
       <h3 class="flex1">${esc(r.name)}</h3>
       ${r.status==='suggested'?'<span class="badge b-tag">New</span>':''}
     </div>
-    <div class="meta" style="margin:4px 0 8px">
+    <div class="meta" style="margin:4px 0 4px">
+      <span>Serves ${r.servingsPerBatch||(prep?4:2)}</span>
       ${r.minutes?`<span>${r.minutes} min</span>`:''}
-      <span>${m.protein_g??'?'}g protein</span>
-      <span>${m.fiber_g??'?'}g fiber</span>
-      <span>${m.calories??'?'} cal</span>
       ${prep&&viewPrep?`<span>Keeps ${r.holdsDays||4} days</span>`:''}
       ${prep&&dinner?'<span>Dinner or prep</span>':''}
     </div>
+    ${macroRow(m)}
     ${(liked||justHad||(prep&&viewPrep&&!ok))?`<div class="row" style="margin-bottom:8px">
       ${liked?'<span class="badge b-ok">👍 Liked</span>':''}
       ${justHad?'<span class="badge b-warn">Had it recently</span>':''}
@@ -560,6 +571,11 @@ function openEdit(id, mealDefault){
       <div><label>Fiber g</label><input id="f-f" type="number" value="${r.macrosPerServing?.fiber_g??''}"></div>
       <div><label>Calories</label><input id="f-c" type="number" value="${r.macrosPerServing?.calories??''}"></div>
     </div>
+    <div class="grid3">
+      <div><label>Carbs g</label><input id="f-cb" type="number" value="${r.macrosPerServing?.carbs_g??''}"></div>
+      <div><label>Fat g</label><input id="f-ft" type="number" value="${r.macrosPerServing?.fat_g??''}"></div>
+    </div>
+    <p class="muted" style="margin:2px 0 8px">Macros are per portion.</p>
     <label>Tags (comma separated)</label><input id="f-tags" value="${esc((r.tags||[]).join(', '))}">
     <label>Ingredients, one per line: qty unit item | section | note</label>
     <textarea id="f-ing" placeholder="2.5 lb chicken breast | meat-seafood | cubed">${esc(ingText)}</textarea>
@@ -584,7 +600,7 @@ function saveEdit(id, existed){
     servingsPerBatch:+g('f-serv')||4, holdsDays:+g('f-hold')||4,
     tags:g('f-tags').split(',').map(s=>s.trim()).filter(Boolean),
     ingredients:ings, steps:g('f-steps').split('\n').map(s=>s.trim()).filter(Boolean),
-    macrosPerServing:{protein_g:+g('f-p')||null, fiber_g:+g('f-f')||null, calories:+g('f-c')||null, estimated:false},
+    macrosPerServing:{protein_g:+g('f-p')||null, carbs_g:+g('f-cb')||null, fat_g:+g('f-ft')||null, fiber_g:+g('f-f')||null, calories:+g('f-c')||null, estimated:false},
     notes:g('f-notes'), source: existed? (state.recipes.find(x=>x.id===id)?.source||'app') : 'app',
     ratings: existed? (state.recipes.find(x=>x.id===id)?.ratings||{}) : {},
     timesPrepped: existed? (state.recipes.find(x=>x.id===id)?.timesPrepped||0) : 0,
@@ -761,7 +777,7 @@ function viewPrepPicker(plan, need){
     return `<div class="lrow">
       <div class="flex1">
         <div class="title">${esc(r.name)}</div>
-        <div class="meta" style="margin-top:2px"><span>${m.protein_g??'?'}g protein</span><span>${m.fiber_g??'?'}g fiber</span>
+        ${macroRow(m)}<div class="meta" style="margin-top:-4px">
           <span>${r.lastPrepped?'Last prepped '+esc(fmtWeek(r.lastPrepped)):'Never prepped'}</span>${same?'<span>Same protein as last week</span>':''}</div>
       </div>
       ${ok?`<button class="btn sm primary" onclick="toggleWeek('${r.id}')">Add</button>`:`<span class="badge b-bad">Under floor</span>`}
@@ -1278,9 +1294,8 @@ function viewDinner(){
       <div class="meta">
         <span>Serves ${r.servingsPerBatch||2}</span>
         ${r.minutes?`<span>${r.minutes} min</span>`:''}
-        ${m.protein_g?`<span>${m.protein_g}g protein</span>`:''}
-        ${m.calories?`<span>${m.calories} cal</span>`:''}
       </div>
+      ${macroRow(m)}
       <div class="row" style="margin-top:14px">
         <button class="btn sm" onclick="toggleDetail('dinsteps')">How to make it</button>
         <button class="btn sm" onclick="setDinner('${iso}',{type:'',recipeId:null})">Change</button>
@@ -1386,7 +1401,7 @@ function renderGenerate(){
     const forDay=g.iso||localISO();
     dlg.innerHTML=`<div class="eyebrow">New ${g.meal==='prep'?'meal prep':'dinner'} idea</div>
       <h3 style="margin-top:4px">${esc(r.name)}</h3>
-      <div class="meta"><span>Serves ${r.servingsPerBatch}</span>${r.minutes?`<span>${r.minutes} min</span>`:''}${m.protein_g?`<span>${m.protein_g}g protein</span>`:''}${m.fiber_g?`<span>${m.fiber_g}g fiber</span>`:''}${m.calories?`<span>${m.calories} cal</span>`:''}</div>
+      <div class="meta"><span>Serves ${r.servingsPerBatch}</span>${r.minutes?`<span>${r.minutes} min</span>`:''}</div>${macroRow(m)}
       ${r.notes?`<p class="muted" style="margin:8px 0 0">${esc(r.notes)}</p>`:''}
       <h4 class="sub">Ingredients</h4>
       <div>${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}</div>
