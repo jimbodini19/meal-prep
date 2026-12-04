@@ -264,12 +264,27 @@ function load(){
 }
 function save(){ localStorage.setItem(LS_KEY, JSON.stringify(state)); }
 /* New recipes shipped in app updates get merged in (never overwriting existing ones), then pushed to the backend. */
+// Household favorites (Dec 2026) ship as a separate file so the app page stays small.
+let HOUSE_SEEDS=null;
+function loadHouseSeeds(){
+  if(HOUSE_SEEDS) return Promise.resolve(HOUSE_SEEDS);
+  return fetch('seed/household-2026-12.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{recipes:[]})
+    .then(j=>(HOUSE_SEEDS=j.recipes||[])).catch(()=>[]);
+}
 function mergeSeeds(push){
   const added=[];
-  SEED_RECIPES.forEach(sr=>{
+  [...SEED_RECIPES, ...(HOUSE_SEEDS||[])].forEach(sr=>{
     if(!state.recipes.find(r=>r.id===sr.id)){ const c=structuredClone(sr); state.recipes.push(c); added.push(c); }
   });
-  if(added.length){ save(); if(push&&state.endpoint) added.forEach(pushRecipe); }
+  if(added.length){
+    save();
+    if(push&&state.endpoint){
+      // Queue them and send one at a time, so a big batch doesn't swamp the backend.
+      state.pending=(state.pending||[]).filter(q=>!added.some(a=>queueKey(q.action,q.payload)==='r:'+a.id));
+      added.forEach(a=>state.pending.push({action:'saveRecipe',payload:a,ts:Date.now()}));
+      save(); updateBadge(); flushPending().then(updateBadge);
+    }
+  }
   return added.length;
 }
 // All week math uses the phone's local date. (toISOString is UTC, which is already "tomorrow"
@@ -342,14 +357,21 @@ function pushSync(action,payload){
     save();
   });
 }
-async function flushPending(){
-  if(!state.endpoint || !(state.pending||[]).length) return;
-  const q=[...state.pending];
-  for(const item of q){
-    try{ await api(item.action, item.payload); state.pending=state.pending.filter(x=>x!==item); save(); }
-    catch(e){ return; }
-  }
-  if(!(state.pending||[]).length) toast('Back online. All changes synced ✓');
+let flushing=null;
+function flushPending(){
+  if(!state.endpoint || !(state.pending||[]).length) return Promise.resolve();
+  if(flushing) return flushing;
+  flushing=(async()=>{
+    try{
+      const q=[...state.pending];
+      for(const item of q){
+        try{ await api(item.action, item.payload); state.pending=state.pending.filter(x=>x!==item); save(); if(q.length>5) updateBadge(); }
+        catch(e){ return; }
+      }
+      if(!(state.pending||[]).length) toast(q.length>5?'All '+q.length+' changes synced ✓':'Back online. All changes synced ✓');
+    } finally { flushing=null; }
+  })();
+  return flushing;
 }
 // One-time rename: "Partner" becomes "Lindsay", ratings move with the name. Syncs to the backend.
 function renamePerson(from, to){
@@ -364,6 +386,7 @@ async function pullAll(silent){
   if(!state.endpoint) return;
   try{
     await flushPending();
+    await loadHouseSeeds();
     const d = await api('getAll',{});
     if(d.recipes && d.recipes.length) state.recipes = d.recipes;
     if(d.plans){ const byW={}; d.plans.forEach(p=>{ if(p&&p.weekOf) byW[p.weekOf]=p; }); state.plans=Object.values(byW); }
