@@ -189,6 +189,8 @@
   .banner button.link{color:inherit; text-decoration:underline; padding:0;}
   .spin{display:inline-block; width:16px; height:16px; border:2px solid currentColor; border-right-color:transparent; border-radius:50%; animation:spin .8s linear infinite; vertical-align:-3px; margin-right:8px;}
   @keyframes spin{to{transform:rotate(360deg)}}
+.bulk{display:flex;flex-direction:column;gap:4px;margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent);font-size:14px;line-height:1.4}
+.bulk strong{font-size:13px}
 </style>
 </head>
 <body>
@@ -271,6 +273,73 @@ function loadHouseSeeds(){
   return fetch('seed/household-2026-12.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{recipes:[]})
     .then(j=>(HOUSE_SEEDS=j.recipes||[])).catch(()=>[]);
 }
+// Dec 2026: every lunch/dinner adjusted to 50g protein, 8g fiber, 500-700 cal per portion.
+let MACRO_FIX=null;
+function loadMacroFix(){
+  if(MACRO_FIX) return Promise.resolve(MACRO_FIX);
+  return fetch('seed/macro-fix-2026-12.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>(MACRO_FIX=j)).catch(()=>null);
+}
+function qtyVariants(q){
+  const out=new Set(); const w=Math.floor(q), f=Math.round((q-w)*1000)/1000;
+  out.add(String(+q.toFixed(3)));
+  const F=[[0.25,'1/4','¼'],[0.5,'1/2','½'],[0.75,'3/4','¾'],[0.333,'1/3','⅓'],[0.667,'2/3','⅔'],[0.125,'1/8','⅛']];
+  F.forEach(([v,a,u])=>{ if(Math.abs(f-v)<0.01){ out.add(w?w+' '+a:a); out.add(w?w+u:u); out.add(w?w+' '+u:u); } });
+  return [...out].sort((a,b)=>b.length-a.length);
+}
+function fmtStepQty(q){
+  const w=Math.floor(q), f=Math.round((q-w)*100)/100;
+  const F={0.25:'1/4',0.5:'1/2',0.75:'3/4',0.33:'1/3',0.67:'2/3',0.13:'1/8'};
+  if(f===0) return String(w);
+  return F[f]?(w?w+' '+F[f]:F[f]):String(+q.toFixed(2));
+}
+const UNIT_RX={lb:'(?:lb|lbs|pounds?)',cup:'(?:cups?)',oz:'(?:oz|ounces?)',tbsp:'(?:tbsp|tablespoons?)',tsp:'(?:tsp|teaspoons?)',can:'(?:cans?)',whole:'',clove:'(?:cloves?)',jar:'(?:jars?)',bunch:'(?:bunch(?:es)?)'};
+function applyQtySteps(steps, qcs){
+  const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  return (steps||[]).map(s=>{
+    (qcs||[]).forEach(q=>{
+      const un=UNIT_RX[q.unit]; if(un===undefined) return;
+      for(const v of qtyVariants(q.old)){
+        const rx=new RegExp('(^|[^\\d/.])'+esc(v)+(un?'(\\s*'+un+')':'(\\s+)')+'(?=[^.;]{0,40}\\b(?:'+q.words.map(esc).join('|')+'))','g');
+        const s2=s.replace(rx,(m,pre,u)=>pre+fmtStepQty(q.new)+u);
+        if(s2!==s){ s=s2; break; }
+      }
+    });
+    return s;
+  });
+}
+function applyMacroFix(push){
+  const changed=[];
+  // Household favorites: take the adjusted copy from the seed file, keeping ratings and history.
+  (HOUSE_SEEDS||[]).forEach(sr=>{
+    const r=state.recipes.find(x=>x.id===sr.id);
+    if(r && sr.macroRev && r.macroRev!==sr.macroRev){
+      const keep={ratings:r.ratings, timesPrepped:r.timesPrepped, lastPrepped:r.lastPrepped, status:r.status==='retired'?'retired':sr.status};
+      Object.keys(r).forEach(k=>delete r[k]); Object.assign(r, structuredClone(sr), keep); changed.push(r);
+    }
+  });
+  const P=MACRO_FIX&&MACRO_FIX.patches;
+  if(P) state.recipes.forEach(r=>{
+    const p=P[r.id]; if(!p || r.macroRev===MACRO_FIX.rev) return;
+    r.ingredients=structuredClone(p.ingredients); r.macrosPerServing=p.macrosPerServing;
+    if(p.name) r.name=p.name;
+    if(p.stepsAll) r.steps=[...p.stepsAll];
+    else r.steps=[...applyQtySteps(r.steps,p.qtyChanges), ...(p.stepAppend||[]).filter(s=>!(r.steps||[]).includes(s))];
+    if(r.stepsShort) r.stepsShort=applyQtySteps(r.stepsShort,p.qtyChanges);
+    r.notes=((r.notes||'')+' '+(p.noteAppend||'')).trim();
+    if(p.bulkUp) r.bulkUp=p.bulkUp;
+    r.macroRev=MACRO_FIX.rev; changed.push(r);
+  });
+  if(changed.length){
+    save();
+    if(push&&state.endpoint){
+      state.pending=(state.pending||[]).filter(q=>!changed.some(a=>queueKey(q.action,q.payload)==='r:'+a.id));
+      changed.forEach(a=>state.pending.push({action:'saveRecipe',payload:a,ts:Date.now()}));
+      save(); updateBadge(); flushPending().then(updateBadge);
+    }
+  }
+  return changed.length;
+}
+function bulkUpHtml(r){ return r.bulkUp?`<div class="bulk"><strong>💪 Bigger portion for Jimmy</strong><span>${esc(r.bulkUp.replace(/^Bigger portion for Jimmy:\s*/,''))}</span></div>`:''; }
 function mergeSeeds(push){
   const added=[];
   [...SEED_RECIPES, ...(HOUSE_SEEDS||[])].forEach(sr=>{
@@ -322,7 +391,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.8';
+const APP_VERSION='5.9';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -386,7 +455,7 @@ async function pullAll(silent){
   if(!state.endpoint) return;
   try{
     await flushPending();
-    await loadHouseSeeds();
+    await loadHouseSeeds(); await loadMacroFix();
     const d = await api('getAll',{});
     if(d.recipes && d.recipes.length) state.recipes = d.recipes;
     if(d.plans){ const byW={}; d.plans.forEach(p=>{ if(p&&p.weekOf) byW[p.weekOf]=p; }); state.plans=Object.values(byW); }
@@ -401,7 +470,7 @@ async function pullAll(silent){
       state.dinners=Object.values(byD).concat(localOnly);
       if(!state.dinnersMigrated){ state.dinnersMigrated=true; localOnly.forEach(x=>pushSync('saveDinner',x)); }
     }
-    state.online = true; state.lastSync=Date.now(); mergeSeeds(true); renamePerson('Partner','Lindsay'); save(); render();
+    state.online = true; state.lastSync=Date.now(); mergeSeeds(true); applyMacroFix(true); renamePerson('Partner','Lindsay'); save(); render();
   }catch(e){ state.online=false; render(); if(!silent) toast('Could not reach backend'); }
 }
 async function manualSync(){
@@ -546,6 +615,7 @@ function cardRecipe(r){
       <h4 class="sub">Steps</h4>
       ${detailBtn(r)}
       <ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+      ${bulkUpHtml(r)}
       ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
       <div class="row" style="margin-top:10px">
         <button class="btn sm" onclick="openEdit('${r.id}')">Edit</button>
@@ -768,6 +838,7 @@ function viewCook(r, ctx){
     <h4 class="sub">Steps <span class="muted" style="font-weight:500">(tap a step when it's done)</span></h4>
     ${detailBtn(r)}
     <ol class="cooksteps">${(r.steps||[]).map((st,i)=>`<li class="${done.includes(i)?'done':''}" onclick="toggleStep('${r.id}',${i})">${esc(st)}</li>`).join('')}</ol>
+    ${bulkUpHtml(r)}
     ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
     <div class="row" style="margin-top:8px">
       ${done.length?`<button class="btn sm ghost" onclick="resetSteps('${r.id}')">Reset steps</button>`:''}
@@ -1383,7 +1454,7 @@ function viewDinner(){
         <button class="btn sm ghost danger right" onclick="clearDinner('${iso}')">Clear</button>
       </div>
       ${rateRow(r)}
-      <div id="det-dinsteps" style="display:${detStyle('dinsteps')}; margin-top:12px">${detailBtn(r)}<ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>
+      <div id="det-dinsteps" style="display:${detStyle('dinsteps')}; margin-top:12px">${detailBtn(r)}<ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${bulkUpHtml(r)}</div>
     </div>
     ${past?'':`
     <div class="sectionTitle">Shopping list <span class="secCount">${done} of ${keys.length}</span></div>
