@@ -167,6 +167,21 @@
   .cooksteps{padding-left:22px; margin:6px 0; font-size:16px; line-height:1.5;}
   .cooksteps li{padding:8px 4px; margin-bottom:2px; border-radius:8px; cursor:pointer;}
   .cooksteps li.done{color:var(--faint); text-decoration:line-through;}
+  .cooksteps li.done .tmr{opacity:.5}
+  .igroup{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--faint); margin:12px 0 2px;}
+  .opt{font-size:11px; color:var(--faint); border:1px solid var(--line,#ddd); border-radius:6px; padding:0 5px; margin-left:4px;}
+  .rmeta{font-size:13px; color:var(--faint); margin:4px 0;}
+  .tmr{font:inherit; font-size:.92em; border:1px solid var(--line,#ddd); background:transparent; color:inherit; border-radius:999px; padding:0 7px; margin:0; cursor:pointer;}
+  .seg{display:inline-flex; border:1px solid var(--line,#ddd); border-radius:999px; overflow:hidden; margin:6px 0;}
+  .seg button{font:inherit; font-size:13px; border:0; background:transparent; color:inherit; padding:5px 12px; cursor:pointer;}
+  .seg button.on{background:var(--ink); color:var(--bg,#fff);}
+  .tips{display:flex; flex-direction:column; gap:2px; font-size:14px; margin:10px 0; padding:8px 10px; border-radius:10px; background:rgba(127,127,127,.08);}
+  .tips span{color:var(--ink);}
+  #timerBar{position:fixed; left:8px; right:8px; bottom:calc(128px + env(safe-area-inset-bottom)); display:none; flex-wrap:wrap; gap:6px; z-index:60; justify-content:center;}
+  .tchip{display:flex; align-items:center; gap:8px; background:var(--ink); color:var(--bg,#fff); border-radius:999px; padding:6px 8px 6px 14px; font-size:15px; box-shadow:0 4px 14px rgba(0,0,0,.2);}
+  .tchip small{opacity:.75; font-size:12px;}
+  .tchip.up{background:#c0392b;}
+  .tchip button{border:0; background:transparent; color:inherit; font-size:14px; cursor:pointer;}
   .spark{display:flex; align-items:center; gap:12px; width:100%; text-align:left; border:1px dashed var(--line-2); background:none; border-radius:var(--r-list); padding:13px 14px; color:var(--ink); cursor:pointer; margin-bottom:12px; font-family:inherit; font-size:15px;}
   .spark .si{font-size:20px;}
   .spark small{display:block; color:var(--muted); font-size:13px;}
@@ -339,6 +354,80 @@ function applyMacroFix(push){
   }
   return changed.length;
 }
+// Dec 2026 step reformat: short titled steps by default, the longer version kept as stepsDetail.
+let FORMAT_FIX=null;
+function loadFormatFix(){
+  if(FORMAT_FIX) return Promise.resolve(FORMAT_FIX);
+  return fetch('seed/format-2026-12.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>(FORMAT_FIX=j)).catch(()=>null);
+}
+const FMT_FIELDS=['ingredients','steps','stepsDetail','tips','storage','equipment','minutes','prepMinutes','tags','notes','macrosPerServing'];
+function applyFormatFix(push){
+  const P=FORMAT_FIX&&FORMAT_FIX.patches; if(!P) return 0;
+  const changed=[];
+  state.recipes.forEach(r=>{
+    const p=P[r.id]; if(!p || r.fmtRev===FORMAT_FIX.rev) return;
+    FMT_FIELDS.forEach(k=>{ if(p[k]!==undefined) r[k]=structuredClone(p[k]); });
+    if(!p.stepsDetail) delete r.stepsDetail;
+    delete r.stepsShort; delete r.stepsDetailed;
+    r.fmtRev=FORMAT_FIX.rev; changed.push(r);
+    if(state.cookDone) state.cookDone[r.id]=[];
+  });
+  if(changed.length){
+    save();
+    if(push&&state.endpoint){
+      state.pending=(state.pending||[]).filter(q=>!changed.some(a=>queueKey(q.action,q.payload)==='r:'+a.id));
+      changed.forEach(a=>state.pending.push({action:'saveRecipe',payload:a,ts:Date.now()}));
+      save(); updateBadge(); flushPending().then(updateBadge);
+    }
+  }
+  return changed.length;
+}
+/* ---- Recipe rendering: grouped ingredients, titled steps, timers, tips ---- */
+function ingRow(i){ return `<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}${i.optional?' <span class="opt">optional</span>':''}</span><span class="q">${i.qty?fmtQty(i.qty)+' '+esc(i.unit):''}</span></div>`; }
+function ingsHtml(list){
+  const groups=[]; list.forEach(i=>{ const g=i.group||''; let G=groups.find(x=>x.g===g); if(!G){ G={g,items:[]}; groups.push(G); } G.items.push(i); });
+  return groups.map(G=>(G.g?`<div class="igroup">${esc(G.g)}</div>`:'')+G.items.map(ingRow).join('')).join('');
+}
+function stepText(st,rid){
+  const m=String(st).match(/^([^:]{2,28}):\s+([\s\S]*)$/);
+  let body=esc(m?m[2]:st);
+  body=body.replace(/\b(\d+)(?: to (\d+))? (min|minutes)\b/g,(all,a,b)=>`<button class="tmr" onclick="event.stopPropagation();startTimer(${+(b||a)},'${rid}')">⏱ ${all}</button>`);
+  return (m?`<strong>${esc(m[1])}</strong> `:'')+body;
+}
+function stepMode(r){ return r.stepsDetail&&((state.stepMode||{})[r.id]==='detail')?'detail':'short'; }
+function stepsFor(r){ return stepMode(r)==='detail'?r.stepsDetail:(r.steps||[]); }
+function setStepMode(id,m){ state.stepMode=state.stepMode||{}; state.stepMode[id]=m; if(state.cookDone) state.cookDone[id]=[]; save(); render(); }
+function stepToggle(r){
+  if(!r.stepsDetail) return detailBtn(r);
+  const m=stepMode(r);
+  return `<div class="seg" onclick="event.stopPropagation()"><button class="${m==='short'?'on':''}" onclick="setStepMode('${r.id}','short')">Short steps</button><button class="${m==='detail'?'on':''}" onclick="setStepMode('${r.id}','detail')">More detail</button></div>`;
+}
+function recipeMeta(r){
+  const bits=[];
+  if(r.prepMinutes) bits.push(`Prep ${r.prepMinutes} min`);
+  if(r.minutes) bits.push(`Total ${r.minutes} min`);
+  return (bits.length?`<div class="rmeta">${bits.join(' · ')}</div>`:'')+(r.equipment?`<div class="rmeta">🍳 ${esc(r.equipment)}</div>`:'');
+}
+function extrasHtml(r){
+  return (r.tips&&r.tips.length?`<div class="tips"><strong>Tips</strong>${r.tips.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:'')
+    +(r.storage?`<div class="tips"><strong>Storing and reheating</strong><span>${esc(r.storage)}</span></div>`:'');
+}
+let TIMERS=[];
+function startTimer(min,rid){
+  const r=state.recipes.find(x=>x.id===rid);
+  TIMERS.push({end:Date.now()+min*60000, label:(r?r.name.split(' ').slice(0,3).join(' ')+', ':'')+min+' min', id:Date.now()});
+  drawTimers(); toast(`Timer set for ${min} min`);
+}
+function drawTimers(){
+  let el=document.getElementById('timerBar');
+  if(!el){ el=document.createElement('div'); el.id='timerBar'; document.body.appendChild(el); }
+  const now=Date.now();
+  TIMERS.forEach(t=>{ if(!t.rang&&t.end<=now){ t.rang=true; try{navigator.vibrate&&navigator.vibrate([300,150,300,150,300]);}catch(e){} toast('⏰ Time is up: '+t.label); } });
+  el.innerHTML=TIMERS.map(t=>{ const left=Math.max(0,Math.round((t.end-now)/1000));
+    return `<div class="tchip ${t.rang?'up':''}"><span>${t.rang?'Done':Math.floor(left/60)+':'+String(left%60).padStart(2,'0')}</span><small>${esc(t.label)}</small><button onclick="TIMERS=TIMERS.filter(x=>x.id!==${t.id});drawTimers()">✕</button></div>`; }).join('');
+  el.style.display=TIMERS.length?'flex':'none';
+}
+setInterval(()=>{ if(TIMERS.length) drawTimers(); },1000);
 function bulkUpHtml(r){ return r.bulkUp?`<div class="bulk"><strong>💪 Bigger portion for Jimmy</strong><span>${esc(r.bulkUp.replace(/^Bigger portion for Jimmy:\s*/,''))}</span></div>`:''; }
 function mergeSeeds(push){
   const added=[];
@@ -391,7 +480,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='5.9';
+const APP_VERSION='6.0';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
@@ -455,7 +544,7 @@ async function pullAll(silent){
   if(!state.endpoint) return;
   try{
     await flushPending();
-    await loadHouseSeeds(); await loadMacroFix();
+    await loadHouseSeeds(); await loadMacroFix(); await loadFormatFix();
     const d = await api('getAll',{});
     if(d.recipes && d.recipes.length) state.recipes = d.recipes;
     if(d.plans){ const byW={}; d.plans.forEach(p=>{ if(p&&p.weekOf) byW[p.weekOf]=p; }); state.plans=Object.values(byW); }
@@ -470,7 +559,7 @@ async function pullAll(silent){
       state.dinners=Object.values(byD).concat(localOnly);
       if(!state.dinnersMigrated){ state.dinnersMigrated=true; localOnly.forEach(x=>pushSync('saveDinner',x)); }
     }
-    state.online = true; state.lastSync=Date.now(); mergeSeeds(true); applyMacroFix(true); renamePerson('Partner','Lindsay'); save(); render();
+    state.online = true; state.lastSync=Date.now(); mergeSeeds(true); applyMacroFix(true); applyFormatFix(true); renamePerson('Partner','Lindsay'); save(); render();
   }catch(e){ state.online=false; render(); if(!silent) toast('Could not reach backend'); }
 }
 async function manualSync(){
@@ -610,11 +699,13 @@ function cardRecipe(r){
       <div class="muted" style="margin-bottom:8px">${history.length?esc(history.join('. '))+'.':'Not made yet.'}</div>
       <div class="row" style="margin-bottom:6px">${rate(people()[0])}</div>
       <div class="row">${rate(people()[1]||'Lindsay')}</div>
+      ${recipeMeta(r)}
       <h4 class="sub">Ingredients, ${servFor(r,ctx)} servings</h4>
-      ${ingsFor(r,ctx).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}
+      ${ingsHtml(ingsFor(r,ctx))}
       <h4 class="sub">Steps</h4>
-      ${detailBtn(r)}
-      <ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+      ${stepToggle(r)}
+      <ol class="steps">${stepsFor(r).map(s=>`<li>${stepText(s,r.id)}</li>`).join('')}</ol>
+      ${extrasHtml(r)}
       ${bulkUpHtml(r)}
       ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
       <div class="row" style="margin-top:10px">
@@ -758,7 +849,7 @@ function filterMatch(r, key, val){
   if(val==='notrecent'){ const l=lastMadeAny(r); return !l || daysBetween(l, localISO())>30; }
   if(val==='protein50') return ((r.macrosPerServing||{}).protein_g||0)>=50;
   if(val==='kid') return FILTER_RX.kid.test(t);
-  if(val==='detailed') return !!r.stepsDetailed;
+  if(val==='detailed') return !!(r.stepsDetail||r.stepsDetailed);
   return true;
 }
 function getFilters(ctx){ state.filters=state.filters||{}; return state.filters[ctx]=state.filters[ctx]||{}; }
@@ -811,16 +902,20 @@ function renderFilterDlg(ctx){
 
 /* ---- Cooking view (Meal Prep tab) ---- */
 function detailBtn(r){
-  if(r.stepsDetailed||!canGenerate()) return '';
+  if(r.stepsDetail||r.stepsDetailed||!canGenerate()) return '';
   const busy=(window.detailBusy||{})[r.id];
-  return `<button class="btn sm block" style="margin:6px 0" ${busy?'disabled':''} onclick="event.stopPropagation();detailSteps('${r.id}')">${busy?'<span class="spin"></span>Writing detailed steps, about 20 seconds':'✨ Add more detail to these steps'}</button>`;
+  return `<button class="btn sm block" style="margin:6px 0" ${busy?'disabled':''} onclick="event.stopPropagation();detailSteps('${r.id}')">${busy?'<span class="spin"></span>Writing detailed steps, about 20 seconds':'✨ Write a more detailed version'}</button>`;
 }
 async function detailSteps(id){
   window.detailBusy=window.detailBusy||{}; window.detailBusy[id]=true; render();
   try{
     const out=await api('detailSteps',{id});
     if(!out||!out.recipe) throw new Error((out&&out.error)||'No steps came back.');
-    const i=state.recipes.findIndex(x=>x.id===id); if(i>=0) state.recipes[i]=out.recipe;
+    // The backend puts the long version in steps; keep the short steps as the default and store the long ones as stepsDetail.
+    const i=state.recipes.findIndex(x=>x.id===id);
+    if(i>=0){ const cur=state.recipes[i]; const nr=out.recipe;
+      nr.stepsDetail=nr.steps; nr.steps=cur.steps; delete nr.stepsShort; delete nr.stepsDetailed;
+      state.recipes[i]=nr; state.stepMode=state.stepMode||{}; state.stepMode[id]='detail'; pushRecipe(nr); }
     if(state.cookDone) state.cookDone[id]=[];
     save(); toast('Detailed steps saved');
   }catch(e){ toast(String(e.message||e).replace(/^Error: /,'')); }
@@ -833,11 +928,13 @@ function viewCook(r, ctx){
   if(!open) return `<button class="btn sm block" style="margin-top:12px" onclick="toggleCook('${r.id}')">📖 Recipe and steps</button>`;
   const done=(state.cookDone||{})[r.id]||[];
   return `<div class="cook">
+    ${recipeMeta(r)}
     <h4 class="sub">Ingredients for ${servFor(r,ctx)} servings</h4>
-    <div>${ingsFor(r,ctx).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}</div>
+    <div>${ingsHtml(ingsFor(r,ctx))}</div>
     <h4 class="sub">Steps <span class="muted" style="font-weight:500">(tap a step when it's done)</span></h4>
-    ${detailBtn(r)}
-    <ol class="cooksteps">${(r.steps||[]).map((st,i)=>`<li class="${done.includes(i)?'done':''}" onclick="toggleStep('${r.id}',${i})">${esc(st)}</li>`).join('')}</ol>
+    ${stepToggle(r)}
+    <ol class="cooksteps">${stepsFor(r).map((st,i)=>`<li class="${done.includes(i)?'done':''}" onclick="toggleStep('${r.id}',${i})">${stepText(st,r.id)}</li>`).join('')}</ol>
+    ${extrasHtml(r)}
     ${bulkUpHtml(r)}
     ${r.notes?`<p class="muted">${esc(r.notes)}</p>`:''}
     <div class="row" style="margin-top:8px">
@@ -1454,7 +1551,7 @@ function viewDinner(){
         <button class="btn sm ghost danger right" onclick="clearDinner('${iso}')">Clear</button>
       </div>
       ${rateRow(r)}
-      <div id="det-dinsteps" style="display:${detStyle('dinsteps')}; margin-top:12px">${detailBtn(r)}<ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${bulkUpHtml(r)}</div>
+      <div id="det-dinsteps" style="display:${detStyle('dinsteps')}; margin-top:12px">${recipeMeta(r)}<h4 class="sub">Ingredients for 2</h4>${ingsHtml(ingsFor(r,'dinner'))}<h4 class="sub">Steps</h4>${stepToggle(r)}<ol class="steps">${stepsFor(r).map(s=>`<li>${stepText(s,r.id)}</li>`).join('')}</ol>${extrasHtml(r)}${bulkUpHtml(r)}</div>
     </div>
     ${past?'':`
     <div class="sectionTitle">Shopping list <span class="secCount">${done} of ${keys.length}</span></div>
@@ -1558,7 +1655,7 @@ function renderGenerate(){
       <h4 class="sub">Ingredients</h4>
       <div>${(r.ingredients||[]).map(i=>`<div class="gItem"><span class="t">${esc(i.item)}${i.prepNote?` <span class="muted">(${esc(i.prepNote)})</span>`:''}</span><span class="q">${fmtQty(i.qty)} ${esc(i.unit)}</span></div>`).join('')}</div>
       <h4 class="sub">Steps</h4>
-      <ol class="steps">${(r.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+      <ol class="steps">${(r.steps||[]).map(s=>`<li>${stepText(s,'')}</li>`).join('')}</ol>
       <div style="display:grid; gap:8px; margin-top:16px">
         ${g.meal==='dinner'
           ? `<button class="btn primary" onclick="genKeep('pick')">${esc(makeFor(forDay))}</button>`

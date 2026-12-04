@@ -1,0 +1,1192 @@
+{
+ "rev": 1,
+ "note": "Dec 2026 step reformat: short steps by default, optional detail, grouped ingredients.",
+ "patches": {
+  "ss019rf": {
+   "ingredients": [
+    {
+     "qty": 1,
+     "unit": "lb",
+     "item": "rockfish fillets",
+     "prepNote": "patted dry",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 1.5,
+     "unit": "lb",
+     "item": "red potatoes",
+     "prepNote": "unpeeled, 3/4-inch cubes",
+     "category": "produce"
+    },
+    {
+     "qty": 12,
+     "unit": "oz",
+     "item": "green beans",
+     "prepNote": "trimmed",
+     "category": "produce"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "olive oil",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 1.5,
+     "unit": "tbsp",
+     "item": "honey",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Glaze"
+    },
+    {
+     "qty": 1.5,
+     "unit": "tsp",
+     "item": "brown sugar",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Glaze"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "smooth Dijon mustard",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Glaze"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "warm water",
+     "prepNote": "",
+     "category": "other",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    "Heat oven: 425°F, rack in the middle. Line a sheet pan with parchment.",
+    "Prep: Cube the potatoes, trim the beans, pat the fish dry and cut into 2 portions.",
+    "Make glaze: Whisk the honey, brown sugar, Dijon and water until smooth.",
+    "Roast potatoes: Toss with oil, salt and pepper. Roast on half the pan, 18 min.",
+    "Add beans: Flip the potatoes and push aside. Add the beans, roast 4 min.",
+    "Add fish: Brush with two-thirds of the glaze. Roast 8 min, until it flakes and reads 140°F.",
+    "Finish: Brush on the rest of the glaze. Plate the fish with the potatoes and beans."
+   ],
+   "stepsDetail": [
+    "Heat oven: Set a rack in the middle and heat the oven to 425°F. Line a large rimmed sheet pan with parchment.",
+    "Prep: Scrub the potatoes (no need to peel) and cut them into even 3/4-inch cubes so they cook at the same rate. Trim the stem ends off the green beans and halve any longer than 4 inches. Pat the rockfish very dry with paper towels and cut it into 2 equal portions. Handle it gently, it is delicate.",
+    "Make glaze: In a small bowl, whisk the honey, brown sugar, Dijon and 1 tsp warm water with a fork until the sugar dissolves and the glaze is smooth.",
+    "Roast potatoes: Toss the potatoes with 1 tbsp olive oil and a pinch of salt and pepper. Spread them on one half of the pan, cut sides down, with space between the cubes so they roast instead of steam. Roast 18 minutes.",
+    "Glaze the fish: While the potatoes roast, brush about two-thirds of the glaze over the tops of the fish. Save the rest for the end.",
+    "Add beans: Pull the pan out, flip the potatoes so the browned sides face up, and push them to one side. Spread the green beans on the open space and roast 4 minutes.",
+    "Add fish: Set the glazed fish on the parchment next to the beans, with space between the pieces. Roast 8 minutes.",
+    "Check doneness: The fish is done when it is opaque all the way through, flakes easily and reads 140°F in the thickest part. Thicker pieces may need 2 more minutes. The potatoes are done when a fork slides in easily and the outsides are golden. If the fish finishes first, move it to a plate and give the potatoes 3 to 5 more minutes.",
+    "Finish: Rest the pan 2 minutes. Brush the remaining glaze over the hot fish and move it with a thin spatula, since it flakes apart easily. Divide the potatoes and beans between 2 plates and top each with a piece of fish."
+   ],
+   "tips": [
+    "If the glaze darkens too fast, tent the fish with foil.",
+    "Fish done first? Move it to a plate and give the potatoes 3 to 5 more min."
+   ],
+   "storage": "Best eaten fresh. Leftovers keep 2 days in the fridge; reheat at 300°F for about 10 min.",
+   "equipment": "Sheet pan, parchment, small bowl, pastry brush",
+   "minutes": 40,
+   "prepMinutes": 10,
+   "tags": [
+    "fish",
+    "rockfish",
+    "seafood"
+   ],
+   "notes": "Swapped from Honey Dijon Salmon with Sweet Potatoes when the store was out (Dec 3)."
+  },
+  "sb018": {
+   "ingredients": [
+    {
+     "qty": 0.75,
+     "unit": "lb",
+     "item": "flank steak",
+     "prepNote": "sliced thin across the grain",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 2,
+     "unit": "tbsp",
+     "item": "cornstarch",
+     "prepNote": "",
+     "category": "canned-dry"
+    },
+    {
+     "qty": 4.5,
+     "unit": "cup",
+     "item": "broccoli florets",
+     "prepNote": "",
+     "category": "produce"
+    },
+    {
+     "qty": 3,
+     "unit": "whole",
+     "item": "green onions",
+     "prepNote": "thinly sliced",
+     "category": "produce"
+    },
+    {
+     "qty": 0.33,
+     "unit": "cup",
+     "item": "low-sodium soy sauce",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 2.5,
+     "unit": "tbsp",
+     "item": "brown sugar",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 2,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "white rice (dry)",
+     "prepNote": "",
+     "category": "grains-pasta",
+     "group": "Rice"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "red lentils (dry)",
+     "prepNote": "rinsed",
+     "category": "canned-dry",
+     "group": "Rice"
+    }
+   ],
+   "steps": [
+    "Start rice: Rinse the rice and lentils. Boil with water, cover, and cook on low 15 min. Rest off the heat, covered.",
+    "Prep: Slice the steak and pat dry. Mince the garlic, slice the green onions. Stir the soy sauce and brown sugar together.",
+    "Steam broccoli: While the rice cooks, steam 4 to 5 min until bright green and tender.",
+    "Coat beef: Toss the steak with the cornstarch until evenly dusted.",
+    "Sear beef: Nonstick skillet, medium-high. Cook in two batches, 2 to 3 min per side, until browned. Set aside.",
+    "Make sauce: Drop to medium. Cook the garlic 30 sec, add the soy mixture and simmer 2 min until syrupy.",
+    "Finish: Return the beef and toss 1 min to coat. Stir in most of the green onions.",
+    "Serve: Spoon over the rice with the broccoli. Top with the rest of the green onions."
+   ],
+   "stepsDetail": [
+    "Start rice: Rinse the rice and red lentils together in a fine strainer for 30 seconds. Put them in a saucepan with about 1 cup water and bring to a boil over high heat. Cover, turn to low and cook 15 minutes without lifting the lid, then move off the heat and keep covered 10 minutes. The lentils melt into the rice.",
+    "Prep: Cut the flank steak across the grain into strips about 1/4 inch thick and 2 inches long, and pat dry. Mince the garlic. Trim the green onions and slice them thinly on a slant. Stir the soy sauce and brown sugar together in a small bowl.",
+    "Steam broccoli: While the rice cooks, steam the broccoli 4 to 5 minutes, until bright green and just tender.",
+    "Coat beef: Put the beef in a bowl, sprinkle the cornstarch over it and toss about 30 seconds, until every strip is evenly dusted with no wet clumps.",
+    "Sear beef: Heat a large nonstick skillet over medium-high for 2 minutes. Add half the beef in a single layer, strips not touching. Cook 2 to 3 minutes without moving, flip and cook 1 to 2 minutes more, until browned with a light crust. Move to a plate and repeat with the rest. Two batches keeps it browning instead of steaming.",
+    "Make sauce: Turn the heat to medium and wipe out any burnt bits. Cook the garlic 20 to 30 seconds, until fragrant but not browned. Pour in the soy mixture, scrape up the browned bits and simmer 2 minutes, stirring, until slightly syrupy and coating a spoon.",
+    "Finish: Return the beef and its juices and toss about 1 minute, until glossy and coated. Turn off the heat so the beef stays tender. Stir in about two-thirds of the green onions.",
+    "Serve: Fluff the rice and divide between 2 plates. Spoon the beef and sauce over it, add the broccoli and sprinkle the remaining green onions on top."
+   ],
+   "tips": [
+    "Cook the beef in two batches so it browns instead of steaming."
+   ],
+   "storage": "Best fresh. Leftovers keep 3 days in the fridge; reheat in a skillet with a splash of water.",
+   "equipment": "Large nonstick skillet, saucepan with lid, steamer basket",
+   "minutes": 30,
+   "prepMinutes": 10,
+   "tags": [
+    "beef",
+    "asian-mild"
+   ],
+   "notes": "Adjusted for 50g protein and 8g fiber: less steak and rice, red lentils cooked into the rice, more broccoli."
+  },
+  "sc003bs": {
+   "ingredients": [
+    {
+     "qty": 1.75,
+     "unit": "lb",
+     "item": "boneless chicken thighs",
+     "prepNote": "1-inch cubes; breast works too",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 2,
+     "unit": "lb",
+     "item": "roasting veggies",
+     "prepNote": "your pick: Brussels sprouts, broccoli, carrots or green beans",
+     "category": "produce"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "olive oil",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 3.5,
+     "unit": "tbsp",
+     "item": "honey",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 6,
+     "unit": "tbsp",
+     "item": "low-sodium soy sauce",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 6,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 2,
+     "unit": "can",
+     "item": "sliced water chestnuts (8 oz)",
+     "prepNote": "drained, rinsed",
+     "category": "canned-dry",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "cup",
+     "item": "white rice (dry)",
+     "prepNote": "",
+     "category": "grains-pasta",
+     "group": "Rice"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "red lentils (dry)",
+     "prepNote": "rinsed",
+     "category": "canned-dry",
+     "group": "Rice"
+    }
+   ],
+   "steps": [
+    "Heat oven: 425°F, rack in the middle.",
+    "Prep: Cut the veggies into even bite-size pieces. Pat the chicken dry.",
+    "Make sauce: Stir the honey, soy sauce, garlic and water chestnuts together.",
+    "Roast veggies: Toss with oil, salt and pepper on a sheet pan. Roast 15 to 25 min until browned.",
+    "Start rice: While the veggies roast, rinse the rice and lentils. Boil with water, cover, and cook on low 15 min. Rest 10 min.",
+    "Brown chicken: Nonstick skillet, medium-high. Cook 3 min without stirring, then 3 to 4 min more.",
+    "Glaze: Drop to medium-low. Add the sauce and simmer 3 to 4 min, until sticky and the chicken reads 165°F.",
+    "Serve: Divide the rice, chicken and veggies into 4 containers, or 2 plates for dinner."
+   ],
+   "stepsDetail": [
+    "Heat oven: Set a rack in the middle and heat the oven to 425°F.",
+    "Prep: Trim the veggies and cut them into even bite-size pieces (halve Brussels sprouts, cut broccoli into florets, slice carrots). Trim the chicken, cut it into 1-inch cubes and pat dry so it browns.",
+    "Make sauce: Drain, rinse and pat dry the water chestnuts. Stir them with the minced garlic, honey and soy sauce in a bowl by the stove.",
+    "Roast veggies: Toss the veggies with the olive oil and a pinch of salt and pepper on a rimmed sheet pan in a single layer. Roast until browned and tender: Brussels sprouts 20 to 25 minutes, broccoli or green beans 15 to 18, carrots 25.",
+    "Start rice: Right after the veggies go in, rinse the rice and lentils for 30 seconds. Cook them in a saucepan with about 2 1/2 cups water: bring to a boil, cover, turn to low and cook 15 minutes without lifting the lid. Rest off the heat 10 minutes, covered, then fluff.",
+    "Brown chicken: When the rice has about 10 minutes left, heat a 12-inch nonstick skillet over medium-high for 2 minutes. Add the chicken in a single layer (two batches if crowded) and leave it 3 minutes until golden underneath. Stir and cook 3 to 4 minutes more, until browned on most sides.",
+    "Glaze: Turn the heat to medium-low and pour in the sauce. Simmer 3 to 4 minutes, stirring often, until syrupy and coating the chicken. Lower the heat if it bubbles hard. The biggest piece should be white inside, or 165°F.",
+    "Serve: Divide the rice, chicken with its sauce, and veggies evenly into 4 containers, or onto 2 plates for dinner."
+   ],
+   "tips": [
+    "Roast times: broccoli or green beans 15 to 18 min, Brussels sprouts 20 to 25, carrots 25.",
+    "Honey burns fast; lower the heat if the sauce bubbles hard."
+   ],
+   "storage": "Fridge up to 4 days. Microwave about 2 min with a splash of water.",
+   "equipment": "Sheet pan, 12-inch nonstick skillet, saucepan with lid",
+   "minutes": 35,
+   "prepMinutes": 10,
+   "tags": [
+    "chicken",
+    "asian-mild"
+   ],
+   "notes": "Your favorite version, with water chestnuts. Pick any veggie. Adjusted for 50g protein and 8g fiber: less rice and honey, red lentils cooked into the rice."
+  },
+  "h001": {
+   "ingredients": [
+    {
+     "qty": 1.5,
+     "unit": "lb",
+     "item": "boneless skinless chicken breasts or thighs",
+     "prepNote": "",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "olive oil",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Marinade"
+    },
+    {
+     "qty": 0.5,
+     "unit": "whole",
+     "item": "lemon",
+     "prepNote": "juiced",
+     "category": "produce",
+     "group": "Marinade"
+    },
+    {
+     "qty": 1,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Marinade"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "dried oregano",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Marinade"
+    },
+    {
+     "qty": 1.5,
+     "unit": "cup",
+     "item": "cooked white rice",
+     "prepNote": "",
+     "category": "grains-pasta",
+     "group": "Bowls"
+    },
+    {
+     "qty": 1.25,
+     "unit": "cup",
+     "item": "cooked brown or green lentils",
+     "prepNote": "precooked is fine",
+     "category": "canned-dry",
+     "group": "Bowls"
+    },
+    {
+     "qty": 1.5,
+     "unit": "whole",
+     "item": "cucumbers",
+     "prepNote": "diced",
+     "category": "produce",
+     "group": "Bowls"
+    },
+    {
+     "qty": 1,
+     "unit": "pint",
+     "item": "cherry tomatoes",
+     "prepNote": "halved",
+     "category": "produce",
+     "group": "Bowls"
+    },
+    {
+     "qty": 1,
+     "unit": "whole",
+     "item": "red onion",
+     "prepNote": "thinly sliced",
+     "category": "produce",
+     "group": "Bowls"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "hummus",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Bowls"
+    },
+    {
+     "qty": 0.75,
+     "unit": "cup",
+     "item": "spinach or arugula",
+     "prepNote": "",
+     "category": "produce",
+     "group": "Bowls",
+     "optional": true
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "crumbled feta",
+     "prepNote": "",
+     "category": "dairy-eggs",
+     "group": "Bowls",
+     "optional": true
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "kalamata olives",
+     "prepNote": "",
+     "category": "canned-dry",
+     "group": "Bowls",
+     "optional": true
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "lemon wedges",
+     "prepNote": "for serving",
+     "category": "produce",
+     "group": "Bowls",
+     "optional": true
+    },
+    {
+     "qty": 0.75,
+     "unit": "cup",
+     "item": "plain Greek yogurt",
+     "prepNote": "",
+     "category": "dairy-eggs",
+     "group": "Tzatziki"
+    },
+    {
+     "qty": 0.5,
+     "unit": "whole",
+     "item": "cucumber",
+     "prepNote": "grated and squeezed dry",
+     "category": "produce",
+     "group": "Tzatziki"
+    },
+    {
+     "qty": 1,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Tzatziki"
+    },
+    {
+     "qty": 0.75,
+     "unit": "tbsp",
+     "item": "fresh dill",
+     "prepNote": "chopped",
+     "category": "produce",
+     "group": "Tzatziki"
+    },
+    {
+     "qty": 0.5,
+     "unit": "whole",
+     "item": "lemon",
+     "prepNote": "juiced",
+     "category": "produce",
+     "group": "Tzatziki"
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "salt and pepper",
+     "prepNote": "to taste",
+     "category": "condiments-spices",
+     "group": "Tzatziki"
+    }
+   ],
+   "steps": [
+    "Heat oven: 375°F.",
+    "Marinate chicken: Toss with the marinade and a pinch of salt and pepper. Rest 15 min, or overnight.",
+    "Bake chicken: 20 to 25 min, until 165°F. Rest 5 min, then slice.",
+    "Prep veggies: While the chicken bakes, dice the cucumbers, halve the tomatoes and slice the onion.",
+    "Make tzatziki: Stir the tzatziki ingredients together.",
+    "Warm rice: Warm the rice and fold in the lentils.",
+    "Pack: Divide greens, rice, chicken and veggies into 4 containers. Add hummus, feta, olives and tzatziki."
+   ],
+   "tips": [
+    "Pack the tzatziki in small separate cups so the bowls stay crisp."
+   ],
+   "storage": "Fridge up to 4 days. Eat cold, or warm just the chicken and rice.",
+   "equipment": "Sheet pan, mixing bowls, box grater",
+   "minutes": 40,
+   "prepMinutes": 15,
+   "tags": [
+    "chicken",
+    "household"
+   ],
+   "macrosPerServing": {
+    "calories": 653,
+    "protein_g": 64,
+    "carbs_g": 71,
+    "fat_g": 12,
+    "fiber_g": 11,
+    "estimated": true
+   },
+   "notes": "Merged with your Mediterranean bowl versions. Changed from your original: rice instead of quinoa, 4 servings, lentils in the rice, marinade ingredients listed."
+  },
+  "h004": {
+   "ingredients": [
+    {
+     "qty": 2,
+     "unit": "lb",
+     "item": "pork tenderloin",
+     "prepNote": "bite-size pieces",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tbsp",
+     "item": "olive oil",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 6,
+     "unit": "cup",
+     "item": "broccoli florets",
+     "prepNote": "",
+     "category": "produce"
+    },
+    {
+     "qty": 2,
+     "unit": "whole",
+     "item": "carrots",
+     "prepNote": "thinly sliced",
+     "category": "produce"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "jasmine rice (dry)",
+     "prepNote": "",
+     "category": "grains-pasta",
+     "group": "Rice"
+    },
+    {
+     "qty": 1,
+     "unit": "cup",
+     "item": "red lentils (dry)",
+     "prepNote": "rinsed",
+     "category": "canned-dry",
+     "group": "Rice"
+    },
+    {
+     "qty": 4,
+     "unit": "tbsp",
+     "item": "low-sodium soy sauce",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "honey",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 4,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "rice vinegar",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "grated ginger",
+     "prepNote": "",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tsp",
+     "item": "sesame oil",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "cornstarch",
+     "prepNote": "mixed with 1 tbsp water",
+     "category": "canned-dry",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    "Start rice: Rinse the rice and lentils. Boil with water, cover, and cook on low 15 to 18 min.",
+    "Prep: Cut the pork and season with salt and pepper. Whisk the sauce, keeping the cornstarch slurry separate.",
+    "Steam veggies: While the rice cooks, steam the broccoli and carrots 5 to 6 min, until tender-crisp.",
+    "Sear pork: Heat the oil in a large skillet, medium-high. Sear in batches, 4 to 5 min, until browned and 145°F. Set aside.",
+    "Make sauce: Pour the sauce into the skillet and simmer 1 min. Stir in the slurry and cook 1 min until glossy.",
+    "Toss: Return the pork and toss to coat.",
+    "Pack: Divide the rice, veggies and pork into 4 containers."
+   ],
+   "tips": [
+    "Sear in batches so the pork browns instead of steaming."
+   ],
+   "storage": "Fridge up to 4 days. Add a splash of water before reheating.",
+   "equipment": "Large skillet, saucepan with lid, steamer basket",
+   "minutes": 35,
+   "prepMinutes": 15,
+   "tags": [
+    "pork",
+    "household"
+   ],
+   "notes": "Adjusted for 50g protein and 8g fiber: less rice, red lentils cooked into it."
+  },
+  "h029": {
+   "ingredients": [
+    {
+     "qty": 2,
+     "unit": "lb",
+     "item": "chicken tenderloins",
+     "prepNote": "",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 1.375,
+     "unit": "tsp",
+     "item": "Italian seasoning",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 1.25,
+     "unit": "tbsp",
+     "item": "olive oil",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 1.5,
+     "unit": "whole",
+     "item": "small onion",
+     "prepNote": "diced",
+     "category": "produce"
+    },
+    {
+     "qty": 4,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce"
+    },
+    {
+     "qty": 1,
+     "unit": "cup",
+     "item": "chicken broth",
+     "prepNote": "",
+     "category": "canned-dry"
+    },
+    {
+     "qty": 1.5,
+     "unit": "pint",
+     "item": "cherry tomatoes",
+     "prepNote": "",
+     "category": "produce"
+    },
+    {
+     "qty": 1.5,
+     "unit": "can",
+     "item": "Great Northern beans",
+     "prepNote": "drained and rinsed",
+     "category": "canned-dry"
+    },
+    {
+     "qty": 5.25,
+     "unit": "cup",
+     "item": "baby spinach",
+     "prepNote": "",
+     "category": "produce"
+    },
+    {
+     "qty": 0.75,
+     "unit": "cup",
+     "item": "nonfat Greek yogurt",
+     "prepNote": "",
+     "category": "dairy-eggs"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "grated parmesan",
+     "prepNote": "",
+     "category": "dairy-eggs"
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "salt and pepper",
+     "prepNote": "to taste",
+     "category": "condiments-spices"
+    }
+   ],
+   "steps": [
+    "Season chicken: Salt, pepper and Italian seasoning on both sides.",
+    "Sear chicken: Heat the oil in a large skillet, medium-high. Cook 4 to 5 min per side, until 165°F. Set aside.",
+    "Start sauce: Same pan. Cook the onion 3 to 4 min, then the garlic 30 sec.",
+    "Simmer: Add the broth and tomatoes. Simmer 3 to 4 min, until the tomatoes soften.",
+    "Add beans and spinach: Stir in and cook about 2 min, until the spinach wilts.",
+    "Make it creamy: Turn to low. Whisk a few spoonfuls of hot broth into the yogurt, then stir it in with the parmesan.",
+    "Finish: Return the chicken and simmer 2 min. Serve, or divide into 4 containers."
+   ],
+   "tips": [
+    "Warm the yogurt with hot broth first and keep the heat low after, so it doesn't curdle.",
+    "Good with crusty bread or roasted potatoes on the side."
+   ],
+   "storage": "Fridge up to 4 days. Reheat gently; high heat can split the sauce.",
+   "equipment": "Large skillet, small bowl, whisk",
+   "minutes": 30,
+   "prepMinutes": 10,
+   "tags": [
+    "chicken",
+    "household"
+   ],
+   "notes": "Changed from your original: 4 servings instead of 3."
+  },
+  "h054": {
+   "ingredients": [
+    {
+     "qty": 1.25,
+     "unit": "lb",
+     "item": "boneless skinless chicken breast",
+     "prepNote": "bite-size pieces",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "nonfat Greek yogurt",
+     "prepNote": "",
+     "category": "dairy-eggs",
+     "group": "Marinade"
+    },
+    {
+     "qty": 2,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Marinade"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "grated ginger",
+     "prepNote": "",
+     "category": "produce",
+     "group": "Marinade"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "garam masala",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Marinade"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tsp",
+     "item": "turmeric",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Marinade"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tsp",
+     "item": "paprika",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Marinade"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tsp",
+     "item": "salt",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Marinade"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tbsp",
+     "item": "butter",
+     "prepNote": "",
+     "category": "dairy-eggs",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0.5,
+     "unit": "whole",
+     "item": "medium onion",
+     "prepNote": "diced",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 2.5,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "grated ginger",
+     "prepNote": "",
+     "category": "produce",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "garam masala",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "cumin",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "paprika",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0.5,
+     "unit": "tsp",
+     "item": "turmeric",
+     "prepNote": "",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "cup",
+     "item": "crushed tomatoes",
+     "prepNote": "San Marzano ideal",
+     "category": "canned-dry",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "light coconut milk",
+     "prepNote": "",
+     "category": "canned-dry",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "nonfat Greek yogurt",
+     "prepNote": "",
+     "category": "dairy-eggs",
+     "group": "Sauce"
+    },
+    {
+     "qty": 1,
+     "unit": "cup",
+     "item": "chickpeas",
+     "prepNote": "drained and rinsed",
+     "category": "canned-dry",
+     "group": "Sauce"
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "salt",
+     "prepNote": "to taste",
+     "category": "condiments-spices",
+     "group": "Sauce"
+    },
+    {
+     "qty": 5.5,
+     "unit": "cup",
+     "item": "green beans",
+     "prepNote": "trimmed",
+     "category": "produce",
+     "group": "To serve"
+    },
+    {
+     "qty": 4,
+     "unit": "whole",
+     "item": "mini naan",
+     "prepNote": "or 3 large, halved",
+     "category": "bakery",
+     "group": "To serve"
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "cilantro",
+     "prepNote": "chopped",
+     "category": "produce",
+     "group": "To serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    "Marinate chicken: Mix with the marinade. Rest 30 min, or overnight.",
+    "Cook chicken: Large deep skillet, medium-high. Cook in batches until browned and 165°F. Set aside.",
+    "Soften onion: Melt the butter in the same pan. Cook the onion 5 to 6 min.",
+    "Toast spices: Add the garlic and ginger, 1 min. Stir in the spices, 30 sec.",
+    "Simmer sauce: Add the tomatoes and simmer 6 to 8 min. Stir in the coconut milk, yogurt and chickpeas; simmer 5 min.",
+    "Steam beans: While the sauce simmers, steam the green beans 5 to 6 min.",
+    "Combine: Return the chicken and simmer 3 to 5 min. Salt to taste.",
+    "Serve: With naan and green beans, cilantro on top. Or divide into 4 containers."
+   ],
+   "tips": [
+    "Marinate overnight for the most flavor."
+   ],
+   "storage": "Fridge up to 4 days. The chicken and sauce freeze well; warm the naan separately.",
+   "equipment": "Large deep skillet, steamer basket",
+   "minutes": 45,
+   "prepMinutes": 15,
+   "tags": [
+    "chicken",
+    "household"
+   ],
+   "notes": "Merged with your other butter chicken versions. Changed from your original: 4 servings, less butter and coconut milk, green beans added."
+  },
+  "h069": {
+   "ingredients": [
+    {
+     "qty": 1,
+     "unit": "lb",
+     "item": "lean chicken sausage",
+     "prepNote": "mild, casings removed",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 1,
+     "unit": "lb",
+     "item": "chicken breast",
+     "prepNote": "bite-size pieces",
+     "category": "meat-seafood"
+    },
+    {
+     "qty": 1,
+     "unit": "tbsp",
+     "item": "olive oil",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 1,
+     "unit": "whole",
+     "item": "medium onion",
+     "prepNote": "diced",
+     "category": "produce"
+    },
+    {
+     "qty": 2,
+     "unit": "whole",
+     "item": "medium carrots",
+     "prepNote": "diced",
+     "category": "produce"
+    },
+    {
+     "qty": 1,
+     "unit": "stalk",
+     "item": "celery",
+     "prepNote": "diced",
+     "category": "produce"
+    },
+    {
+     "qty": 3,
+     "unit": "clove",
+     "item": "garlic",
+     "prepNote": "minced",
+     "category": "produce"
+    },
+    {
+     "qty": 2,
+     "unit": "can",
+     "item": "white beans (15 oz)",
+     "prepNote": "drained and rinsed",
+     "category": "canned-dry"
+    },
+    {
+     "qty": 4,
+     "unit": "cup",
+     "item": "low-sodium chicken broth",
+     "prepNote": "",
+     "category": "canned-dry"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "dried thyme",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 1,
+     "unit": "tsp",
+     "item": "dried basil",
+     "prepNote": "",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 1,
+     "unit": "cup",
+     "item": "plain Greek yogurt",
+     "prepNote": "",
+     "category": "dairy-eggs"
+    },
+    {
+     "qty": 3,
+     "unit": "cup",
+     "item": "baby spinach or kale",
+     "prepNote": "chopped",
+     "category": "produce"
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "salt and pepper",
+     "prepNote": "to taste",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 2,
+     "unit": "tbsp",
+     "item": "grated parmesan",
+     "prepNote": "for topping",
+     "category": "dairy-eggs",
+     "optional": true
+    }
+   ],
+   "steps": [
+    "Brown meat: Heat the oil in a large pot, medium. Brown the sausage, breaking it up, with the chicken until it reads 165°F, 7 to 8 min. Set aside.",
+    "Soften veggies: Same pot. Cook the onion, carrots, celery and garlic 5 to 6 min.",
+    "Simmer: Add the beans, broth, herbs and meat. Simmer 15 min.",
+    "Blend (optional): A few pulses with an immersion blender make it creamier.",
+    "Add yogurt and greens: Turn to low. Stir in the yogurt, then the greens; cook 2 to 3 min until wilted.",
+    "Serve: Season to taste and top with parmesan. Or divide into 4 containers."
+   ],
+   "tips": [
+    "Keep it below a boil once the yogurt is in so it stays smooth."
+   ],
+   "storage": "Fridge up to 4 days, or freeze up to 3 months (before adding the yogurt if you can).",
+   "equipment": "Large pot, immersion blender (optional)",
+   "minutes": 40,
+   "prepMinutes": 10,
+   "tags": [
+    "chicken",
+    "sausage",
+    "soup",
+    "household"
+   ],
+   "notes": "Changed from your original: no chili heat, chicken sausage instead of turkey, extra chicken and beans."
+  },
+  "hb01": {
+   "ingredients": [
+    {
+     "qty": 1.25,
+     "unit": "cup",
+     "item": "liquid egg whites",
+     "prepNote": "about a 10 oz carton",
+     "category": "dairy-eggs"
+    },
+    {
+     "qty": 3,
+     "unit": "whole",
+     "item": "large eggs",
+     "prepNote": "",
+     "category": "dairy-eggs"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "cottage cheese",
+     "prepNote": "2% or 4%",
+     "category": "dairy-eggs"
+    },
+    {
+     "qty": 0.75,
+     "unit": "cup",
+     "item": "spinach",
+     "prepNote": "chopped",
+     "category": "produce"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "bell pepper",
+     "prepNote": "diced",
+     "category": "produce"
+    },
+    {
+     "qty": 0.25,
+     "unit": "cup",
+     "item": "red or yellow onion",
+     "prepNote": "diced",
+     "category": "produce"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "broccoli",
+     "prepNote": "finely chopped",
+     "category": "produce"
+    },
+    {
+     "qty": 0,
+     "unit": "",
+     "item": "garlic salt and black pepper",
+     "prepNote": "to taste",
+     "category": "condiments-spices"
+    },
+    {
+     "qty": 0.5,
+     "unit": "cup",
+     "item": "chicken sausage crumbles",
+     "prepNote": "or 3 oz deli ham, or 1/4 cup feta",
+     "category": "meat-seafood",
+     "optional": true
+    }
+   ],
+   "steps": [
+    "Heat oven: 375°F. Grease 8 muffin cups well, or use silicone liners.",
+    "Whisk: Egg whites, eggs, cottage cheese, garlic salt and pepper.",
+    "Add fillings: Stir in the veggies and the sausage, if using.",
+    "Fill: Divide among the cups, almost to the top.",
+    "Bake: 22 to 26 min, until set in the center.",
+    "Cool and pack: Cool completely, then pack 2 cups per breakfast."
+   ],
+   "tips": [
+    "Pair with Greek yogurt and berries, or a protein coffee."
+   ],
+   "storage": "Fridge 4 to 5 days or freezer 2 to 3 months. Microwave 30 to 45 sec (60 to 90 from frozen).",
+   "equipment": "Muffin tin, mixing bowl, whisk",
+   "minutes": 35,
+   "prepMinutes": 10,
+   "tags": [
+    "eggs",
+    "breakfast",
+    "household"
+   ],
+   "notes": "Changed from your original: 8 cups (4 servings) instead of 10; garlic salt instead of everything bagel seasoning; ham and chicken sausage instead of turkey."
+  }
+ }
+}
