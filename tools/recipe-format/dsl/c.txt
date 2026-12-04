@@ -1,0 +1,194 @@
+@sc028 t=15 p=15 eq=Cutting board, large platter
+Chop: Chop the romaine, chicken, bacon, eggs and avocado.
+Arrange: Lay the romaine on a platter. Arrange the toppings in rows and add the blue cheese.
+Serve: Drizzle with ranch.
+@sc029 t=40 p=10 eq=Large skillet with lid, pot, steamer basket
+Brown chicken: Large skillet, medium-high. Cook 4 min per side. Set aside.
+Cook onion: Cook the onion 6 min, stirring in the paprika for the last minute.
+Simmer: Add the broth and chicken. Simmer 15 min, until 165°F.
+Boil noodles: Cook per the package. Steam the green beans 5 to 6 min.
+Finish: Off the heat, stir in the sour cream.
+Serve: Spoon over the noodles, beans on the side.
+@sc030 t=25 p=10 eq=Large skillet, steamer basket
+Cook veggies: Skillet with a little oil, medium-high. Cook the onion and mushrooms 8 min.
+Cook chicken: Add the chicken and cook 4 min, until 165°F.
+Melt cheese: Top with the provolone and cover 1 min to melt.
+Steam beans: 5 to 6 min.
+Serve: Pile into toasted rolls. Beans on the side.
+@sc031 t=45 p=10 eq=Dutch oven, saucepan with lid
+Brown chicken: Dutch oven, medium-high. Cook 4 min per side. Set aside.
+Soften veggies: Cook the onion and carrots 5 min.
+Simmer: Add the beans, broth, thyme and chicken. Simmer 25 min, until the chicken reads 165°F.
+Cook rice: While the stew simmers, cook the rice, about 15 min plus 5 min rest.
+Pack: Divide the rice and stew into 4 containers.
+@sc032 t=40 p=10 eq=Large pot
+Simmer: Put the lentils, potatoes, carrots, broth and cumin in a pot. Simmer 15 min.
+Add chicken: Add the whole chicken breasts and simmer 15 min, until 165°F.
+Shred: Shred the chicken and stir it back in.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sc033 t=45 p=10 eq=Saucepan with lid, baking dish
+Heat oven: 375°F.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Mix: Stir the rice with the beans, chicken and most of the enchilada sauce. Spread in a baking dish.
+Top: Add the rest of the sauce and the cheese.
+Bake: 20 min, until bubbly.
+Pack: Cut into 4 portions.
+@sc034 t=35 p=5 eq=Large skillet, saucepan with lid
+Start rice: Cook the rice, about 15 min plus 5 min rest.
+Brown chicken: Large skillet, medium-high. Cook 5 min.
+Simmer: Add the passata, garam masala and chickpeas. Simmer 15 min, until the chicken reads 165°F.
+Finish: Off the heat, stir in the yogurt.
+Pack: Divide the rice and curry into 4 containers.
+@sc035 t=25 p=10 eq=Large pot, large skillet
+Boil pasta: Cook 2 min less than the box says. Drain.
+Brown meat: Large skillet, medium-high. Cook the sausage and chicken 8 min, until the chicken reads 165°F.
+Wilt kale: Add the garlic and kale. Cook 3 min, until wilted.
+Toss: Add the pasta and parmesan.
+Pack: Divide into 4 containers.
+@sc036 t=35 p=10 eq=Sheet pan, pot
+Heat oven: 425°F.
+Roast chicken: Toss with the juice of 1 lemon, oregano, salt and pepper. Roast with the green beans 18 min, until the chicken reads 165°F.
+Cook orzo: Boil per the package. Drain and toss with the chickpeas and remaining lemon.
+Pack: Divide the orzo, chicken, beans and feta into 4 containers. Add the cucumber the day you eat it.
+@sc037 t=40 p=10 eq=Large pot
+Simmer: Put everything in a pot and simmer 30 min, until the potatoes are tender and the chicken reads 165°F.
+Shred: Shred the chicken and stir it back in.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sc038 t=55 p=10 eq=Saucepan with lid, steamer basket, baking dish
+Heat oven: 375°F.
+Cook rice: Cook the brown rice, about 40 min.
+Steam broccoli: 6 to 8 min, until soft.
+Mix: Stir the rice, broccoli, chicken and beans with the milk and most of the cheese. Spread in a baking dish and top with the rest.
+Bake: 20 min.
+Pack: Cut into 4 portions.
+@sc039 t=35 p=10 eq=Sheet pan, saucepan with lid
+Heat oven: 425°F.
+Glaze: Stir the honey and Dijon together. Brush over the chicken and carrots.
+Roast: 25 min, until the chicken reads 165°F.
+Cook rice: While it roasts, rinse the rice and lentils and cook together, 15 to 18 min.
+Pack: Divide the rice, chicken and carrots into 4 containers.
+@sc040 t=40 p=10 eq=Large pot
+Brown chicken: Large pot, medium-high. Cook 5 min.
+Simmer: Add the broth, passata, beans and zucchini. Simmer 15 min.
+Add pasta: Stir in the ditalini and cook 9 min, until tender and the chicken reads 165°F.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days. The pasta soaks up broth, so add a splash when reheating.
+@sb001 t=20 p=5 eq=Skillet, small saucepan
+Brown beef: Skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F).
+Season: Add the taco seasoning and a splash of water. Simmer 2 min.
+Warm: Heat the tortillas and refried beans.
+Serve: Build tacos with beef, beans, lettuce, cheese and yogurt.
+@sb002 t=35 p=10 eq=Pot, cast iron skillet, sheet pan
+Boil potatoes: Cover with salted water and boil 15 min, until soft. Mash with the milk, butter and garlic.
+Heat oven: 425°F for the asparagus.
+Roast asparagus: Toss with a little oil and salt. Roast 10 to 12 min.
+Sear steak: Pat dry and season. Hot skillet, 4 min per side for medium (135°F). Rest 5 min.
+Serve: Slice the steak and plate with the mash and asparagus.
+@sb003 t=25 p=10 eq=Large skillet, saucepan with lid
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Mix sauce: Stir the soy, oyster sauce, brown sugar and cornstarch with 2 tbsp water.
+Sear beef: Hot skillet with a little oil. Cook in batches, 1 to 2 min per side. Set aside.
+Cook broccoli: Add the broccoli and a splash of water. Cook 3 min.
+Toss: Return the beef, add the sauce and toss until glossy.
+Serve: Spoon over the rice.
+@sb004 t=45 p=15 eq=Large skillet, pot
+Make meatballs: Mix the beef, breadcrumbs, egg and parmesan. Roll 12 meatballs.
+Brown: Skillet with a little oil, medium-high. Brown on all sides, 5 min.
+Simmer: Add the marinara and simmer 20 min, until 160°F inside.
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Serve: Spoon the meatballs and sauce over the spaghetti.
+@sb005 t=25 p=10 eq=Large skillet, steamer basket
+Cook onion: Skillet with a little oil. Cook 6 min.
+Cook steak: Toss the steak with the fajita seasoning. Add and cook 3 min.
+Fill: Fill the tortillas with steak, onion and cheese and fold.
+Toast: Clean skillet, medium. 3 min per side.
+Steam beans: 5 to 6 min.
+Serve: Cut into wedges with guacamole. Beans on the side.
+@sb006 t=55 p=15 eq=Pot, ovenproof skillet or baking dish
+Heat oven: 400°F.
+Boil potatoes: Boil 15 min, until soft. Mash with the butter.
+Brown beef: Skillet, medium-high. Cook with the onion 8 min, until no pink remains (160°F).
+Simmer: Add the carrots, tomato paste, broth and green beans. Simmer 10 min.
+Top and bake: Spread the mash over the beef. Bake 20 min, until golden.
+Serve: Rest 5 min, then scoop.
+@sb007 t=30 p=10 eq=Saucepan with lid, large skillet
+Marinate: Toss the beef with the soy, brown sugar, pear and garlic. Rest 15 min.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Sear beef: Very hot skillet. Cook 2 to 3 min, until browned.
+Wilt spinach: Toss the spinach in the hot pan 1 min.
+Serve: Spoon the beef and spinach over the rice. No sesame.
+@sb008 t=30 p=5 eq=Large deep skillet with lid
+Brown beef: Large skillet, medium-high. Cook the ground beef and steak pieces 8 min, until no pink remains (160°F).
+Simmer pasta: Add the pasta, broth and milk. Cover and simmer 8 to 10 min, until tender.
+Finish: Stir in the cheese, ketchup and mustard.
+Serve: Divide between 2 bowls.
+tip: Chickpea pasta goes soft fast, so start checking at 8 min.
+@sb009 t=35 p=5 eq=Large deep skillet with lid
+Brown beef: Skillet, medium-high. Cook the ground beef and steak pieces with the seasoning 8 min, until no pink remains (160°F).
+Simmer: Add the passata, beans, macaroni and 1 1/2 cups water. Cover and simmer 12 min.
+Finish: Top with cheddar and cover 1 min to melt.
+Serve: Divide between 2 bowls.
+@sb010 t=35 p=10 eq=Sheet pan, cast iron skillet
+Heat oven: 425°F.
+Roast: Toss the potatoes and green beans with a little oil. Roast potatoes 25 min, adding the beans for the last 15.
+Sear steak: Hot skillet, 4 min per side for medium (135°F). Rest 5 min, then slice.
+Dress greens: Toss with the vinaigrette.
+Serve: Top the greens with steak, potatoes, beans and blue cheese.
+@sb011 t=40 p=10 eq=Large skillet, pot, steamer basket
+Brown beef: Large skillet, medium-high. Cook in batches 4 min. Set aside.
+Cook veggies: Cook the onion and mushrooms 6 min.
+Make gravy: Stir in the flour, then the broth. Return the beef and simmer 20 min.
+Boil noodles: Cook per the package. Steam the green beans 5 to 6 min.
+Serve: Spoon the beef and gravy over the noodles. Beans on the side.
+@sb012 t=25 p=10 eq=Large skillet, steamer basket
+Cook veggies: Skillet with a little oil, medium-high. Cook the onion and mushrooms 8 min.
+Cook steak: Add the beef and cook 2 min.
+Melt cheese: Top with provolone and cover 1 min.
+Steam beans: 5 to 6 min.
+Serve: Pile into toasted rolls. Beans on the side.
+@sb013 t=45 p=15 eq=Large skillet, pot, steamer basket
+Boil potatoes: Boil 15 min, until soft. Mash with salt and pepper.
+Make meatballs: Mix the beef, breadcrumbs, egg and allspice. Roll small meatballs.
+Brown: Skillet, medium-high. Brown on all sides, 5 min.
+Simmer: Add the broth and half-and-half. Simmer 12 min, until thick and the meatballs reach 160°F.
+Steam beans: 5 to 6 min.
+Serve: Spoon over the mashed potatoes. Beans on the side.
+@sb014 t=25 p=10 eq=Wok or large skillet
+Sear beef: Hot wok with a little oil. Cook in batches, 1 to 2 min per side. Set aside.
+Stir-fry veggies: Cook the green beans and carrot 3 min.
+Toss: Add the udon, beef and teriyaki. Toss 2 min.
+Serve: Divide between 2 bowls.
+@sb015 t=40 p=10 eq=Sheet pan, skillet
+Heat oven: 425°F.
+Bake fries: Toss with a little oil and salt. Bake 30 min, flipping once. Add the green beans for the last 15 min.
+Brown beef: Skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F).
+Simmer: Add the passata, ketchup, brown sugar and Worcestershire. Simmer 10 min.
+Serve: Spoon onto toasted buns. Fries and beans on the side.
+@sb016 t=45 p=10 eq=Sheet pan, cast iron skillet
+Heat oven: 425°F.
+Bake fries: Toss with a little oil and salt. Bake 30 min, flipping once. Add the green beans for the last 15 min.
+Herb butter: Mash the butter with the parsley.
+Sear steak: Hot skillet, 4 min per side for medium (135°F). Rest 5 min.
+Serve: Top the steak with herb butter. Fries, beans and greens on the side.
+@sb017 t=45 p=10 eq=Skillet, baking dish
+Heat oven: 375°F.
+Brown beef: Skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F). Stir in half the beans.
+Roll: Fill the tortillas and set seam side down in a baking dish.
+Top: Pour on the sauce, then the rest of the beans and the cheese.
+Bake: 20 min, until bubbly.
+Serve: Divide between 2 plates.
+@sb019 t=50 p=10 eq=Large skillet, pot
+Soften veggies: Skillet with a little oil, medium. Cook the carrot and onion 6 min.
+Brown beef: Add the beef and cook 6 min, until no pink remains (160°F).
+Simmer: Pour in the milk and simmer until mostly absorbed, then add the passata. Simmer 30 min.
+Boil pasta: Cook per the package. Drain.
+Serve: Toss with the ragu and top with parmesan.
+@sb020 t=35 p=10 eq=Large skillet, pot, steamer basket
+Boil potatoes: Boil 15 min, until soft. Mash.
+Sear patties: Skillet, medium-high. Cook 4 min per side. Set aside.
+Make gravy: Cook the onions 10 min. Stir in the flour, then the broth.
+Simmer: Return the patties and simmer 8 min, until 160°F.
+Steam beans: 5 to 6 min.
+Serve: Plate the patties and gravy with the mash and beans.

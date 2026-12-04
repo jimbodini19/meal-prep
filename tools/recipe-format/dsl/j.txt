@@ -1,0 +1,265 @@
+@h070 t=45 p=10 eq=Large pot with lid
+x: 13 salt and pepper|to taste|-
+Brown chicken: Heat the oil in a large pot, medium. Cook 5 to 6 min, breaking it up. Season with salt and pepper.
+Add veggies: Add the onion, garlic, carrots, celery and zucchini. Cook 5 min.
+Season: Stir in the cumin, paprika and oregano.
+Simmer: Add the lentils, tomatoes and broth. Boil, then cover and simmer 25 to 30 min, until the lentils are tender.
+Finish: Stir in the greens, 2 to 3 min.
+Pack: Divide into 4 containers.
+tip: A squeeze of lemon brightens it up.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@h071 t=45 p=10 eq=Pot, large skillet, baking dish
+x: 0 chickpea or protein pasta|Banza or Barilla Protein+|-
+x: 11 smoked paprika|optional|opt
+x: 12 salt and pepper|to taste|-
+Heat oven: 375°F.
+Boil pasta: Chickpea pasta cooks fast; drain at 6 to 7 min since it finishes in the oven.
+Brown meat: Heat the oil. Cook the onion and garlic 3 to 4 min, then the meat with the seasonings until it reads 165°F (chicken) or 160°F (beef).
+Simmer: Add the tomatoes and simmer 10 min, until saucy.
+Mix creamy layer: Stir the cottage cheese and yogurt until smooth.
+Assemble: Combine the pasta, sauce and creamy mix in a baking dish. Top with mozzarella and parmesan.
+Bake: 20 to 25 min, until bubbly. Rest 5 min.
+Pack: Divide into 4 containers.
+@h072 t=35 p=10 eq=Sheet pan
+x: 9 salt and pepper|to taste|-
+x: 10 lemon|a squeeze before serving|opt
+Heat oven: 425°F.
+Roast veggies: Toss the green beans and carrots with most of the oil and the spices. Roast 15 min.
+Season steak: Rub with the garlic, salt, pepper and the rest of the oil.
+Roast steak: Push the veggies aside and add the steak. Roast 12 to 15 min (135°F for medium).
+Slice: Rest 5 min, then slice thin against the grain.
+Pack: Divide the warm lentils, veggies and steak into 4 containers.
+@h073 t=35 p=10 eq=Sheet pan
+x: 12 salt and pepper|to taste|-
+Heat oven: 425°F.
+Roast veggies: Toss the sprouts, onion, zucchini and pepper with most of the oil, garlic powder, paprika, salt and pepper. Roast 15 min.
+Season steak: Rub with garlic, lemon juice, oregano, salt, pepper and the rest of the oil.
+Roast steak: Push the veggies aside and add the steak. Roast 12 to 15 min (135°F for medium).
+Slice: Rest 5 min, then slice thin against the grain.
+Pack: Mix the lentils into the warm rice. Divide with the veggies and steak into 4 containers.
+@h074 t=50 p=10 eq=Large pot
+x: 14 cinnamon|optional; adds depth, not heat|opt
+x: 15 salt and pepper|to taste|-
+Soften veggies: Heat the oil in a large pot. Cook the onion, garlic, carrot, zucchini and pepper 6 min.
+Brown beef: Add and cook 6 to 8 min, until no pink remains (160°F).
+Simmer: Stir in the beans, tomatoes, broth and seasonings. Simmer uncovered 30 to 40 min, until thick.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@h075 t=35 p=10 eq=Sheet pan, large skillet
+x: 1 cooked green lentils|about 1/2 cup dry|-
+x: 11 salt and pepper|to taste|-
+x: 14 fresh parsley|for topping|opt
+Heat oven: 400°F.
+Roast veggies: Toss with half the oil, salt and pepper. Roast 20 to 25 min.
+Cook lentils: If not precooked, simmer in water about 20 min, until tender.
+Brown chicken: Rest of the oil, medium-high. Cook with the garlic and spices 8 to 10 min, until 165°F. Stir in the lentils.
+Make sauce: Whisk the yogurt, lemon juice and a pinch of salt.
+Pack: Divide the veggies and chicken into 4 containers. Pack the sauce separately.
+@h076 t=40 p=10 eq=Sheet pan, skillet, saucepan with lid
+g: Chicken 0-11
+g: Veggies 12-17
+g: Sauce 18-22
+g: Toppings 23-25
+x: 7 cinnamon|optional|opt
+x: 8 salt|plus 1/2 tsp black pepper|-
+x: 11 white rice (dry)|about 4 cups cooked|-
+x: 17 salt and pepper|to taste|-
+x: 21 tahini|optional|opt
+x: 22 salt|pinch|-
+x: 23 cucumber|diced, for topping|opt
+x: 24 parsley or cilantro|for topping|opt
+x: 25 crumbled feta|for topping|opt
+Heat oven: 425°F.
+Roast veggies: Toss the carrots, zucchini, onion and chickpeas with the oil, salt and pepper. Roast 20 to 25 min, flipping halfway.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Cook chicken: Heat the oil, medium. Cook the chicken with the spices and lemon juice 7 to 8 min, until 165°F.
+Make sauce: Stir the yogurt, garlic, lemon juice, tahini and salt.
+Pack: Divide the rice, veggies and chicken into 4 containers. Pack the sauce and toppings separately.
+@h077 t=30 p=10 eq=Pot, large skillet
+x: 1 chickpea or protein pasta|penne|-
+x: 2 marinara sauce|no added sugar|-
+x: 10 grated parmesan|or part-skim mozzarella|opt
+x: 11 salt and pepper|to taste|-
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Brown chicken: Large skillet, medium. Cook with salt, pepper and herbs until 165°F.
+Add veggies: Add the onion, garlic, zucchini, mushrooms and pepper. Cook 5 to 7 min.
+Simmer: Stir in the marinara and simmer 5 min. Wilt in the spinach.
+Toss: Add the pasta.
+Pack: Divide into 4 containers and top with parmesan.
+@h078 t=40 p=10 eq=Sheet pan, saucepan with lid
+g: Chicken and veggies 0,3-12
+g: Rice 1-2,13
+x: 11 salt and pepper|to taste|-
+x: 12 fresh parsley|for topping|opt
+Heat oven: 400°F. Line a sheet pan with parchment.
+Season chicken: Season with salt, pepper and half the garlic and herbs.
+Toss veggies: Toss with the oil and the rest of the garlic, herbs, salt and pepper. Spread around the chicken.
+Roast: 25 to 30 min, flipping the chicken halfway, until 165°F.
+Cook rice: Rinse the rice and lentils and cook together in the broth, 15 to 18 min.
+Pack: Divide the rice, chicken and veggies into 4 containers.
+@h079 t=35 p=10 eq=Sheet pan, saucepan with lid, steamer basket
+g: Chicken and veggies 0-12
+g: Garlic yogurt sauce 13-17
+x: 11 salt and pepper|to taste|-
+x: 12 lemon|zest and juice of 1|-
+x: 17 salt and pepper|to taste|-
+Heat oven: 400°F.
+Season: Toss the chicken with the oil, herbs, spices, lemon zest and juice, salt and pepper.
+Roast: Spread with the veggies on a sheet pan. Roast 20 to 25 min, flipping halfway, until 165°F.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Make sauce: Stir the yogurt, garlic, lemon juice, oil, salt and pepper.
+Steam beans: 5 to 6 min.
+Pack: Divide into 4 containers. Pack the sauce separately.
+@h080 t=35 p=15 eq=Sheet pan, steamer basket
+g: Meatballs 0-9
+g: Veggies 10-16
+x: 3 plain breadcrumbs|-|-
+x: 16 salt and pepper|to taste|-
+x: 17 lemon or balsamic glaze|for serving|opt
+Heat oven: 400°F. Line a sheet pan with parchment.
+Make meatballs: Mix the meatball ingredients and form about 20 balls.
+Arrange: Meatballs on one side. Veggies on the other, tossed with the oil, Italian seasoning, salt and pepper.
+Bake: 20 to 25 min, flipping the meatballs halfway, until 165°F.
+Steam beans: 5 to 6 min.
+Pack: 5 meatballs and a cup of veggies per container.
+@h081 t=25 p=10 eq=Large skillet
+x: 10 salt and black pepper|to taste|-
+x: 11 avocado|sliced at serving|-
+x: 12 parsley or lemon|for finishing|opt
+Soften onion: Heat the oil, medium. Cook the onion and garlic 2 to 3 min.
+Brown chicken: Add and cook, breaking it up, with the oregano, thyme, salt and pepper.
+Add veggies: When the chicken is nearly done, add the zucchini, mushrooms, tomatoes and beans. Cook 7 to 10 min, until the chicken reads 165°F.
+Pack: Divide into 4 containers. Add avocado when you eat it.
+@h082 t=35 p=10 eq=Sheet pan, small bowl, steamer basket
+g: Salmon 0-6
+g: Veggies 7-11
+x: 4 fresh ginger|minced; optional|opt
+x: 5 lime|juiced; or lemon|-
+x: 6 black pepper|to taste|-
+x: 11 salt and black pepper|-|-
+Heat oven: 400°F. Line a sheet pan with parchment.
+Make glaze: Whisk the soy, oil, lime juice, honey and ginger. Spoon over the salmon on one side of the pan.
+Roast potatoes: Toss with the oil, garlic powder, salt and pepper. Spread on the other side. Roast 10 min.
+Add beans: Add the green beans and shrimp, tossed in a little oil and salt.
+Roast: 10 to 12 min more, until the salmon reads 145°F and the shrimp are pink.
+Steam extra beans: 5 to 6 min.
+Pack: Divide into 4 containers.
+tip: Broil 2 min at the end to caramelize the glaze.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+@h083 t=30 p=10 eq=Sheet pan, small bowl
+g: Cod 0-6
+g: Veggies 7-14
+x: 0 cod fillets|or halibut, tilapia or haddock|-
+x: 2 lemon|zest and juice of 1|-
+x: 6 salt and black pepper|to taste|-
+x: 14 salt and pepper|to taste|-
+Heat oven: 400°F. Line a sheet pan with parchment.
+Roast veggies: Toss the veggies and chickpeas with the oil, thyme, salt and pepper. Spread on the pan.
+Season cod: Mix the lemon, spices, oil, salt and pepper. Brush over the cod.
+Bake: Nestle the cod on the veggies. Bake 18 to 22 min, until it flakes and reads 145°F.
+Pack: Divide into 4 containers.
+tip: Broil the last 2 to 3 min for color.
+store: Fridge up to 3 days; eat these first.
+@h084 t=6h p=10 eq=Slow cooker, saucepan with lid, steamer basket
+x: 3 light coconut milk|or plain Greek yogurt|-
+x: 12 salt and black pepper|to taste|-
+x: 13 fresh basil, mozzarella pearls or Greek yogurt|for topping|opt
+x: 14 DEL
+Load: Add everything except the spinach, broccoli, rice and toppings to the slow cooker.
+Cook: Low 6 hours or high 3 to 4, until the chicken reads 165°F.
+Add greens: Stir in the spinach for the last 30 min.
+Shred: Gently shred the chicken in the pot.
+Cook rice: Cook the rice, about 15 min plus 5 min rest. Steam the broccoli 4 to 5 min.
+Pack: Divide into 4 containers.
+@h085 t=7h p=10 eq=Slow cooker
+x: 11 salt and pepper|to taste|-
+Load: Add everything except the broccoli and beans to the slow cooker.
+Cook: Low 6 to 7 hours or high 3 1/2 to 4, until the chicken reads at least 165°F.
+Add veggies: Stir in the broccoli and beans for the last 30 min.
+Shred: Shred the chicken lightly.
+Pack: Divide into 4 containers.
+@h086 t=7h p=10 eq=Slow cooker, saucepan with lid
+x: 6 black soybeans|or black beans|-
+x: 12 salt and pepper|to taste|-
+x: 14 avocado, Greek yogurt, cilantro or lime|for topping|opt
+Load: Chicken on the bottom. Top with the veggies, tomatoes, chiles, beans, tomato paste and spices. Pour in the broth.
+Cook: Low 6 to 7 hours or high 3 1/2 to 4, until the chicken shreds.
+Shred: Shred and stir back in. Rest on warm 10 to 15 min.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Pack: Divide into 4 containers. Add toppings when eating.
+@h087 t=30 p=10 eq=Large skillet
+x: 12 salt and black pepper|to taste|-
+x: 13 feta, parsley or lemon|for topping|opt
+Brown beef: Heat the oil, medium-high. Cook the onion and garlic 2 to 3 min, then the beef until no pink remains (160°F).
+Add veggies: Stir in the pepper, carrots and broccoli. Cook 5 to 7 min.
+Season: Add the soy, vinegar, herbs, salt and pepper, then the beans. Heat through.
+Pack: Divide the rice and beef mixture into 4 containers.
+@h088 t=30 p=10 eq=Large skillet
+x: 11 salt and pepper|to taste|-
+x: 13 plain Greek yogurt|2 tbsp per bowl|-|0.5|cup
+x: 14 avocado|sliced, for topping|opt
+x: 15 cilantro|for topping|opt
+x: 16 shredded lettuce|for topping|opt
+Soften onion: Heat the oil, medium. Cook the onion and garlic 2 to 3 min.
+Brown chicken: Add and cook, breaking it up, until 165°F.
+Add veggies: Stir in the pepper, zucchini and spices. Cook 5 to 7 min.
+Add beans: Stir in the beans and lime juice. Heat 2 min.
+Pack: Divide the rice and chicken mixture into 4 containers. Top with yogurt.
+@h089 t=25 p=15 eq=Pot, large bowl, small bowl
+g: Salad 0-10
+g: Dressing 11-17
+x: 1 cooked chickpeas|optional|opt
+x: 2 chickpea pasta|penne or rotini|-
+x: 8 kalamata olives|sliced; optional|opt
+x: 10 fresh parsley or basil|optional|opt
+x: 16 salt and pepper|to taste|-
+x: 17 nonfat plain Greek yogurt|-|-
+Boil pasta: Cook per the package. Rinse cold and drain.
+Make dressing: Whisk the oil, lemon juice, vinegar, Dijon, garlic, yogurt, salt and pepper.
+Toss: Combine the pasta, chicken, veggies, chickpeas, olives, feta and herbs with the dressing.
+Steam beans: 5 to 6 min.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days. Eat cold.
+@h090 t=40 p=25 eq=Sheet pan, skillet, saucepan with lid
+g: Chicken 0-6
+g: Bowls 7-15
+x: 1 lemon|zest and juice of 1|-
+x: 6 salt and pepper|to taste|-
+x: 16 tzatziki or hummus|1 tbsp per bowl|opt
+Marinate: Toss the chicken with the lemon, garlic, oil, oregano, thyme, salt and pepper. Rest 20 min, or overnight.
+Heat oven: 400°F.
+Roast veggies: Spread the veggies and chickpeas on a sheet pan with a drizzle of oil, salt and pepper. Roast 25 min, flipping once.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Cook chicken: Skillet, medium. Cook until browned and 165°F.
+Pack: Divide the rice, veggies and chicken into 4 containers. Top with feta and herbs.
+@h091 t=7h p=15 eq=Slow cooker
+x: 11 salt and pepper|to taste|-
+x: 13 spinach or kale|1 to 2 handfuls, stirred in at the end|opt
+Load: Chicken on the bottom. Top with the sweet potatoes, carrots, celery, onion, garlic and green beans.
+Season: Sprinkle with thyme, parsley, paprika, salt and pepper. Pour in the broth.
+Cook: Low 6 to 7 hours or high 3 1/2 to 4, until the chicken reads 165°F.
+Shred: Shred the chicken and stir back in.
+Finish: Add the lemon juice, peas and greens. Rest 5 min.
+Pack: Divide into 4 containers.
+tip: Nice with a little parmesan or a spoon of Greek yogurt on top.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@h092 t=7h p=10 eq=Slow cooker, saucepan with lid
+x: 6 red bell pepper|chopped; optional|opt
+x: 13 salt and pepper|to taste|-
+x: 14 baby spinach|1 to 2 cups, stirred in at the end|opt
+Load: Chicken on the bottom. Top with the oil, onion, carrots, celery, zucchini, peppers, garlic, tomatoes, herbs and broth.
+Cook: Low 6 to 7 hours or high 3 to 4, until the chicken reads 165°F.
+Shred: Shred the chicken and stir back in.
+Finish: Stir in the peas and spinach for the last 5 min. Season to taste.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Pack: Divide the stew and rice into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@h093 t=6h p=10 eq=Slow cooker, saucepan with lid, steamer basket
+x: 11 fresh parsley|for topping|opt
+x: 12 zucchini, red onion or green beans|for extra volume|opt
+Season: Pat the chicken dry and season with salt, pepper and herbs.
+Load: Put in the slow cooker. Top with the garlic and lemon slices. Pour in the broth, lemon juice and oil.
+Cook: Low 5 to 6 hours or high 2 1/2 to 3 1/2, until 165°F.
+Cook rice: Cook the rice, about 15 min plus 5 min rest. Steam the green beans 5 to 6 min.
+Shred: Shred or slice the chicken and spoon the juices over.
+Pack: Divide into 4 containers.

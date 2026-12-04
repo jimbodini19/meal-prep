@@ -1,0 +1,217 @@
+@r101 t=4h p=15 eq=Slow cooker or pressure cooker, sheet pan, steamer basket
+Cook pork: Season with paprika, garlic powder, salt and pepper. Slow cook on low 6 to 8 hours, or pressure cook 25 min, until it shreds easily.
+Heat oven: 425°F.
+Roast potatoes: Toss the potato cubes with a little oil and salt. Roast 30 to 35 min, flipping halfway, until golden.
+Shred: Shred the pork with two forks and toss with the BBQ sauce.
+Warm sides: Warm the baked beans. Steam the green beans 8 to 10 min, until soft.
+Pack: Divide the potatoes, pork, beans and green beans into 4 containers.
+@r102 t=40 p=10 eq=Large skillet with lid or baking dish, saucepan with lid
+Cook chicken: Cover the chicken with salsa verde and simmer, covered, 20 to 25 min, until it reads 165°F.
+Start rice: While the chicken cooks, cook the rice, about 15 min plus 5 min rest.
+Shred: Shred the chicken right in the sauce with two forks.
+Warm beans: Heat the black beans until soft.
+Pack: Divide the rice, beans, chicken and cheese into 4 containers. Pack the yogurt, lime and cilantro separately.
+tip: Add the yogurt and a squeeze of lime the day you eat it.
+@r103 t=35 p=10 eq=Large skillet, saucepan with lid
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Brown beef: Large skillet, medium-high. Cook 6 to 8 min, breaking it up, until no pink remains (160°F).
+Season: Add the garlic and ginger for 1 min, then the soy, brown sugar and sesame oil. Simmer 2 min. Set aside.
+Cook veggies: Same pan. Cook the carrots, zucchini and cabbage 6 to 8 min, until soft.
+Pack: Divide the rice, beef and veggies into 4 containers.
+note: Closest to the protein and fiber floor. Use a little more lentil if fiber reads low.
+@r104 t=25 p=10 eq=Large pot, large skillet
+Boil pasta: Cook the pasta 2 min less than the box says. Drain.
+Cook zucchini: Melt the butter with the oil in a large skillet, medium-high. Cook the zucchini 4 min.
+Cook shrimp: Add the shrimp and garlic. Cook 2 to 3 min, until pink and opaque.
+Finish: Add the lime zest and juice. Toss with the pasta and parsley.
+Pack: Divide into 4 containers.
+tip: Reheat gently so the shrimp stays tender.
+store: Fridge up to 3 days; eat these first. Microwave at half power with a splash of water.
+@r001 t=35 p=10 eq=Saucepan with lid, pot, skillet, sheet pan
+Heat oven: 425°F.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Simmer lentils: Simmer the lentils in the broth 15 to 20 min, until very soft.
+Roast veggies: Toss the zucchini and carrots with half the oil and the paprika. Roast 20 min, until tender.
+Sear chicken: Heat the rest of the oil in a skillet, medium-high. Cook 6 to 8 min, until 165°F.
+Pack: Divide the rice, lentils, chicken and veggies into 4 containers.
+note: 
+@r002 t=45 p=10 eq=Large skillet, pot, baking dish
+Heat oven: 400°F.
+Brown beef: Large skillet, medium-high. Cook with the onion 8 min, until no pink remains (160°F).
+Simmer sauce: Add the passata and Italian seasoning. Simmer 15 min.
+Boil pasta: While the sauce simmers, cook the pasta 2 min less than the box says. Drain.
+Bake: Toss the pasta with the sauce in a baking dish. Top with both cheeses. Bake 15 min, until bubbly.
+Pack: Divide into 4 containers.
+note: 
+@r105 t=35 p=10 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Make glaze: Stir the soy sauce, honey, ginger and garlic together.
+Sear chicken: Large nonstick skillet, medium-high. Cook 6 to 8 min, until browned and 165°F.
+Glaze: Add the glaze and simmer 2 to 3 min, until sticky.
+Steam veggies: Steam the green beans and carrots 8 to 10 min, until soft.
+Pack: Divide the rice, chicken and veggies into 4 containers.
+@r106 t=40 p=10 eq=Large pot, large skillet, potato masher
+Boil potatoes: Cover with salted water and boil 15 to 18 min, until soft. Drain.
+Mash: Mash the potatoes with half the white beans, salt and pepper.
+Brown beef: Large skillet, medium-high. Cook with the onion 8 min, until no pink remains (160°F).
+Simmer: Stir in the tomato paste, broth and the rest of the beans. Simmer 8 to 10 min, until thick.
+Steam beans: Steam the green beans 8 to 10 min, until soft.
+Pack: Divide the mash, beef and green beans into 4 containers.
+@r107 t=35 p=10 eq=Sheet pan, saucepan with lid
+Heat oven: 400°F.
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Roast: Put the salmon and zucchini on a sheet pan with the oil, lemon zest and juice, dill, salt and pepper. Roast 12 to 15 min, until the salmon flakes and reads 145°F.
+Cook beans: Steam the green beans 5 to 6 min.
+Pack: Divide the rice, salmon, zucchini and green beans into 4 containers.
+tip: Reheat gently at half power so the salmon doesn't dry out.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+note: 
+@r108 t=30 p=10 eq=Large pot, large skillet
+Boil pasta: Cook the pasta 2 min less than the box says. Drain.
+Sear chicken: Large skillet, medium-high. Cook 6 to 8 min, until 165°F. Set aside.
+Cook veggies: Same pan. Cook the garlic and zucchini 4 to 5 min.
+Make sauce: Take the pan off the heat. Stir in the broth, yogurt and parmesan until smooth.
+Toss: Add the pasta and chicken and toss to coat.
+Pack: Divide into 4 containers.
+tip: Keep the yogurt sauce off the heat or it will split.
+@r109 t=35 p=10 eq=Large skillet, saucepan with lid
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear pork: Large skillet, medium-high. Cook in batches, 2 to 3 min per side, until 145°F.
+Glaze: Add the honey, soy sauce and garlic. Simmer 2 min, until sticky.
+Cook veggies: In another pan, cook the carrots and zucchini 6 to 8 min, until soft.
+Pack: Divide the rice, pork and veggies into 4 containers.
+@r110 t=40 p=10 eq=Large skillet with lid, saucepan with lid
+Cook chicken: Cover the chicken with enchilada sauce and simmer, covered, 20 to 25 min, until 165°F.
+Start rice: While the chicken cooks, cook the rice, about 15 min plus 5 min rest.
+Shred: Shred the chicken right in the sauce.
+Warm beans: Heat the black beans until soft.
+Pack: Divide the rice, beans and chicken into 4 containers. Top with cheese and cilantro.
+note: 
+@r111 t=40 p=15 eq=Sheet pan, saucepan, large pot
+Heat oven: 400°F. Line a sheet pan with parchment.
+Make meatballs: Mix the chicken, egg, breadcrumbs and half the parmesan. Roll into 1 1/2-inch balls.
+Bake: 18 to 20 min, until 165°F inside.
+Simmer sauce: Simmer the passata with the Italian seasoning 10 min.
+Boil pasta: Cook the pasta 2 min less than the box says. Drain.
+Pack: Toss the meatballs in the sauce. Divide with the pasta into 4 containers and top with the rest of the parmesan.
+@r112 t=30 p=5 eq=Large skillet, saucepan with lid
+Start rice: Cook the rice, about 15 min plus 5 min rest.
+Brown beef: Large skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F).
+Season: Stir in the taco seasoning and a splash of water. Simmer 2 min.
+Warm beans: Heat the pinto beans until soft.
+Pack: Divide the rice, beans, beef and cheese into 4 containers. Pack the yogurt and lime separately.
+@r113 t=40 p=10 eq=Sheet pan, saucepan, steamer basket
+Heat oven: 425°F.
+Roast: Toss the chicken and potatoes with the oil, lemon zest, half the juice, oregano, salt and pepper. Roast 25 to 30 min, until the potatoes are golden and the chicken reads 165°F.
+Warm beans: Heat the white beans with the rest of the lemon juice.
+Steam green beans: 8 to 10 min, until soft.
+Pack: Slice the chicken. Divide everything into 4 containers.
+@r114 t=45 p=10 eq=Large pot, potato masher
+Simmer chicken: Put the chicken, broth, onion and cumin in a pot. Simmer 20 min, until 165°F.
+Shred: Take out the chicken and shred it.
+Add beans: Add the beans, mash about a third of them, and return the chicken. Simmer 15 min.
+Finish: Off the heat, stir in the yogurt.
+Pack: Divide into 4 containers and top with the cheese.
+tip: Soups reheat better than anything else in the rotation.
+store: Fridge up to 4 days, or freeze up to 3 months.
+note: 
+@r115 t=50 p=10 eq=Large pot
+Brown beef: Large pot, medium-high. Cook with the onion 8 min, until no pink remains (160°F).
+Season: Stir in the chili powder, 1 min.
+Simmer: Add the passata, broth and lentils. Simmer 25 min, until the lentils melt in.
+Add beans: Stir in the kidney beans and simmer 10 min more.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@r116 t=45 p=15 eq=Large deep skillet, blender
+Sear chicken: Large skillet, medium-high. Cook 6 to 8 min, until 165°F. Set aside.
+Cook veggies: Same pan. Cook the carrots and potatoes 10 min, until starting to soften.
+Make sauce: Blend the beans, broth and milk until smooth.
+Simmer: Pour the sauce over the veggies, add the thyme and simmer 10 min, until the potatoes are tender.
+Finish: Return the chicken with the green beans and simmer 5 min.
+Pack: Divide into 4 containers.
+note: Pot pie flavor, with a bean-thickened sauce instead of crust.
+@r117 t=60 p=10 eq=Dutch oven or large pot, saucepan with lid
+Sear pork: Dutch oven, medium-high. Brown on all sides, 5 min.
+Braise: Add the onion, salsa verde and broth. Cover and simmer 35 to 40 min, until tender.
+Add beans: Stir in the beans and simmer 10 min.
+Cook rice: While the pork braises, cook the rice, about 15 min plus 5 min rest.
+Pack: Divide the rice and stew into 4 containers. Top with cilantro.
+@r118 t=50 p=15 eq=Large pot, skillet, steamer basket, baking dish
+Heat oven: 400°F.
+Boil potatoes: Cover with salted water and boil 15 to 18 min, until soft. Drain.
+Mash: Mash with the beans, yogurt and garlic powder.
+Cook chicken: Sear in a skillet, medium-high, 6 to 8 min, until 165°F.
+Steam broccoli: 6 to 8 min, until soft.
+Bake: Layer the mash, chicken and broccoli in a baking dish. Top with cheddar. Bake 15 min, until melted.
+Pack: Divide into 4 containers.
+@r119 t=40 p=10 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Soften veggies: Large skillet, medium. Cook the onion, ginger and carrots 8 min, until soft.
+Bloom spices: Stir in the curry powder, 30 sec.
+Simmer: Add the chicken and coconut milk. Simmer 12 to 15 min, until the chicken reads 165°F.
+Steam broccoli: 4 to 5 min.
+Pack: Divide the rice, curry and broccoli into 4 containers.
+note: Curry flavor without heat; coconut keeps it gentle.
+@r120 t=35 p=10 eq=Large skillet, large pot
+Brown pork: Large skillet, medium-high. Cook with the onion and garlic 8 min, until no pink remains (160°F).
+Simmer: Add the passata and Italian seasoning. Simmer 20 min.
+Boil pasta: While the sauce simmers, cook the pasta 2 min less than the box says. Drain.
+Toss: Toss the pasta with the ragu.
+Pack: Divide into 4 containers and top with parmesan.
+@r121 t=2h p=15 eq=Dutch oven or pressure cooker
+Sear beef: Dutch oven, medium-high. Brown in batches, 4 to 5 min each. Set aside.
+Soften onion: Cook the onion with the tomato paste 4 min.
+Braise: Return the beef, add the broth and thyme. Cover and simmer 90 min (or pressure cook 35 min).
+Add veggies: Add the potatoes and carrots. Simmer 20 to 25 min, until tender.
+Finish: Stir in the beans and heat through.
+Pack: Divide into 4 containers.
+tip: Tastes even better on day 3.
+store: Fridge up to 4 days, or freeze up to 3 months.
+note: 
+@d201 t=25 p=5 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear salmon: Pat dry and season. Large skillet, medium-high. Cook 4 min per side, until it reads 145°F.
+Make sauce: Add the butter, garlic and lemon juice to the pan and spoon it over the fish for 1 min.
+Cook beans: Steam or sauté the green beans 5 min.
+Serve: Plate the rice, salmon and beans. Spoon the pan sauce over the top.
+@d202 t=35 p=10 eq=Large skillet, large pot, sheet pan
+Heat broiler: Rack 6 inches from the top.
+Bread chicken: Dip the chicken in beaten egg, then in the breadcrumbs mixed with parmesan.
+Fry chicken: Large skillet with a little oil, medium-high. Cook 4 min per side, until 165°F.
+Boil pasta: Cook the spaghetti per the box. Warm the sauce.
+Broil: Move the chicken to a sheet pan. Top with some sauce and the mozzarella. Broil 2 min, until bubbly.
+Serve: Toss the spaghetti with the rest of the sauce and top with the chicken.
+@d203 t=30 p=10 eq=Pot, large skillet, steamer basket
+Boil potatoes: Cover with salted water and boil 15 min, until soft. Drain.
+Mash: Mash with the milk and half the butter.
+Sear steak: Pat dry and season. Hot skillet, medium-high. Cook 2 to 3 min, turning, until browned.
+Garlic butter: Add the rest of the butter and the garlic for the last minute.
+Steam broccoli: 4 to 5 min.
+Serve: Plate the mash, steak and broccoli.
+@d204 t=35 p=5 eq=Sheet pan
+Heat oven: 425°F.
+Roast veggies: Toss the carrots and potatoes with the oil, salt and pepper. Roast 20 min.
+Glaze chops: Stir the Dijon and honey together and brush over the chops.
+Roast chops: Add to the pan and roast 12 to 15 min, until 145°F.
+Serve: Rest the chops 5 min, then serve with the veggies.
+@d205 t=20 p=5 eq=Large pot, large skillet
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Save a cup of pasta water, then drain.
+Cook garlic: Melt the butter in a large skillet, medium. Cook the garlic 1 min.
+Cook shrimp: Add the shrimp and cook 2 to 3 min, until pink.
+Toss: Add the pasta, spinach, lemon juice, parmesan and a splash of pasta water. Toss until the spinach wilts.
+Serve: Divide between 2 plates.
+tip: Drain the chickpea pasta as soon as it's tender so it doesn't go mushy.
+note: No red pepper flakes.
+@d206 t=20 p=5 eq=Skillet
+Cook chicken: Cook and shred the chicken, then toss with the taco seasoning and a splash of water. Skip this if using rotisserie.
+Fill: Fill the tortillas with chicken, beans and cheese, and fold.
+Toast: Dry skillet, medium. Cook 3 min per side, until golden and melty.
+Serve: Cut into wedges. Serve with the yogurt for dipping.
+@d207 t=30 p=10 eq=Large skillet, pot, steamer basket
+Boil noodles: Cook the egg noodles per the package.
+Sear beef: Large skillet, medium-high. Cook in batches, 1 to 2 min per side. Set aside.
+Cook veggies: Cook the onion and mushrooms 6 min.
+Make sauce: Stir in the flour, then the broth. Simmer 5 min, until thick.
+Finish: Off the heat, stir in the sour cream and beef.
+Steam beans: Steam the green beans 5 to 6 min.
+Serve: Spoon the stroganoff over the noodles, with the green beans on the side.

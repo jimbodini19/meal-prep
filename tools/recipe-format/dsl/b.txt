@@ -1,0 +1,197 @@
+@d208 t=35 p=10 eq=Sheet pan, cast iron or heavy skillet, steamer basket
+Heat oven: 425°F.
+Bake fries: Toss with a little oil and salt. Bake 30 min, flipping once.
+Steam beans: While the fries bake, steam the green beans 5 to 6 min.
+Smash patties: Heat the skillet very hot. Smash the beef balls thin, cook 2 min, flip, add cheese and cook 1 min, until 160°F.
+Serve: Stack two patties per bun with lettuce and sauce. Fries and beans on the side.
+tip: Check the buns for seeds.
+note: 
+@d209 t=25 p=5 eq=Large pot, large skillet
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Add the broccoli for the last 3 min. Drain.
+Cook chicken: Large skillet, medium-high. Cook 6 to 7 min, until 165°F.
+Make sauce: Add the garlic for 30 sec, then the cream and parmesan. Simmer 2 min.
+Toss: Add the pasta and broccoli and toss to coat.
+Serve: Divide between 2 plates.
+tip: Drain the chickpea pasta as soon as it's tender so it doesn't go mushy.
+@d210 t=25 p=5 eq=Sheet pan, large skillet, nonstick pan, steamer basket
+Heat oven: 400°F.
+Bake bacon: On a sheet pan, 15 to 18 min, until crisp.
+Crisp hash browns: Skillet with a little oil, medium-high. Cook 5 min per side.
+Cook eggs: Whisk the eggs with the egg whites and scramble over medium-low, 3 to 4 min.
+Steam beans: Steam the green beans 5 to 6 min.
+Serve: Toast the sourdough and plate everything with the fruit.
+note: Skip seeded berries.
+@d211 t=25 p=10 eq=Sheet pan or air fryer, mixing bowl
+Heat oven: 425°F.
+Coat fish: Pat the cod dry, season, and press into the panko.
+Bake: 12 min (or air-fry 9 min), until it flakes and reads 145°F.
+Make slaw: Toss the cabbage with lime juice and mayo or yogurt.
+Serve: Warm the tortillas and fill with fish and slaw.
+@d212 t=35 p=5 eq=Large deep skillet with lid
+Brown chicken: Season and brown the thighs 4 min per side. Set aside.
+Soften onion: Same pan. Cook the onion 4 min.
+Add rice: Stir in the rice, lentils and paprika, then the broth. Nestle the chicken back in.
+Simmer: Cover and simmer on low 18 min, until the rice is tender and the chicken reads 165°F.
+Add spinach: Stir in the spinach until wilted.
+Serve: Divide between 2 plates.
+@sc001 t=45 p=10 eq=Sheet pan
+Heat oven: 425°F.
+Roast potatoes: Toss with half the oil, salt and pepper. Roast 15 min.
+Add chicken: Season the thighs with oregano, salt and pepper. Add to the pan with the lemon slices and green beans, tossed in the rest of the oil.
+Roast: 25 min more, until the chicken reads at least 165°F.
+Serve: Squeeze the roasted lemon over everything.
+@sc002 t=30 p=10 eq=Large skillet, large pot
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Brown chicken: Dredge in flour. Brown in the butter 3 min per side, until 165°F. Set aside.
+Make sauce: Add the broth, lemon juice and capers. Simmer 2 min, then return the chicken.
+Toss: Add the pasta and spinach and toss in the sauce.
+Serve: Divide between 2 plates.
+@sc003 t=30 p=5 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Cook the rice, about 15 min plus 5 min rest.
+Brown chicken: Large skillet, medium-high. Cook 6 min.
+Glaze: Add the garlic, honey and soy. Simmer until sticky and the chicken reads 165°F.
+Steam broccoli: 4 to 5 min.
+Serve: Plate the rice, chicken and broccoli.
+@sc004 t=20 p=10 eq=Skillet, steamer basket
+Steam beans: Steam the green beans 5 to 6 min.
+Mix filling: Toss the chicken, romaine, dressing, parmesan and croutons.
+Roll: Fill the tortillas and roll tight.
+Toast: Seam side down in a dry skillet, 2 min.
+Serve: Halve the wraps. Beans on the side.
+@sc005 t=40 p=10 eq=Pot, large skillet, steamer basket
+Boil potatoes: Cover with salted water and boil 15 min, until soft. Mash with the milk and half the butter.
+Brown chicken: Large skillet, medium-high. Cook 3 to 4 min per side, until 165°F. Set aside.
+Cook mushrooms: Melt the rest of the butter. Cook the mushrooms 5 min.
+Make sauce: Add the Marsala and broth. Simmer until reduced by half, then return the chicken to warm.
+Steam beans: 5 to 6 min.
+Serve: Plate the mash and chicken, spoon the sauce over, beans on the side.
+@sc006 t=35 p=10 eq=Sheet pan
+Heat oven: 425°F.
+Roast potatoes: Toss with the oil. Roast 15 min.
+Add the rest: Add the sausage, chicken breast pieces, zucchini and green beans with the Italian seasoning.
+Roast: 15 min more, until the chicken reads 165°F.
+Serve: Divide between 2 plates.
+@sc007 t=25 p=10 eq=Large skillet or wok
+Cook chicken: Hot pan with a little oil, medium-high. Cook 5 min, until 165°F.
+Scramble eggs: Push the chicken aside and scramble the eggs.
+Stir-fry: Add the carrots, rice and lentils. Stir-fry 4 min.
+Season: Add the soy sauce and green onions.
+Serve: Divide between 2 bowls.
+tip: Day-old rice fries best.
+@sc008 t=50 p=10 eq=Ovenproof skillet or pot, baking dish
+Heat oven: 400°F.
+Cook filling: Melt the butter. Cook the onion and chicken 6 min. Stir in the flour.
+Simmer: Add the broth, milk and carrots. Simmer until thick, 5 min. Stir in the peas.
+Top: Pour into a baking dish and lay the pastry on top.
+Bake: 22 min, until golden.
+Serve: Rest 5 min, then scoop onto plates.
+@sc009 t=25 p=10 eq=Large skillet
+Marinate: Toss the chicken with lemon juice, oregano and a little oil. Rest 10 min.
+Sear: Large skillet, medium-high. Cook 6 to 7 min, until 165°F.
+Warm pitas: A few seconds in a dry pan.
+Serve: Fill the pitas with chicken, romaine, cucumber and tzatziki.
+@sc010 t=25 p=5 eq=Skillet, saucepan with lid
+Start rice: Cook the rice, about 15 min plus 5 min rest.
+Sear chicken: Season with taco seasoning. Cook 5 min per side, until 165°F, then slice.
+Warm beans: Heat the black beans.
+Serve: Build bowls with rice, beans, chicken, cheese, avocado and sour cream.
+@sc011 t=25 p=10 eq=Large pot, wok or large skillet
+Boil noodles: Cook per the package. Drain.
+Stir-fry chicken: Hot wok with a little oil. Cook 5 min, until 165°F.
+Add veggies: Add the green beans and carrot. Cook 4 min.
+Toss: Add the noodles, soy sauce, oyster sauce and ginger. Toss 1 min.
+Serve: Divide between 2 bowls.
+@sc012 t=30 p=10 eq=Large skillet, steamer basket
+Bread chicken: Dip in beaten egg, then in panko mixed with parmesan.
+Fry: Half the oil in a skillet, medium-high. Cook 3 to 4 min per side, until 165°F.
+Steam beans: Steam the green beans 5 to 6 min.
+Dress salad: Toss the arugula with lemon juice and the rest of the oil.
+Serve: Top the cutlets with the salad. Beans on the side.
+@sc013 t=40 p=10 eq=Large skillet, saucepan with lid
+Start rice: Cook the rice, about 15 min plus 5 min rest.
+Brown chicken: Large skillet, medium-high. Cook 5 min. Set aside.
+Make sauce: Soften the onion and garlic 4 min. Stir in the garam masala, then the passata and cream.
+Simmer: Return the chicken and simmer 12 min, until 165°F.
+Serve: Spoon over the rice.
+@sc014 t=40 p=10 eq=Pot, baking dish
+Heat oven: 400°F.
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Add the broccoli for the last 2 min. Drain.
+Assemble: Toss with the chicken and Alfredo in a baking dish. Top with both cheeses.
+Bake: 15 min, until bubbly.
+Serve: Divide between 2 plates.
+@sc015 t=60 p=5 eq=Sheet pan, small saucepan, steamer basket
+Heat oven: 425°F.
+Bake potato: Prick and bake 50 min, until soft.
+Warm chicken: Heat the chicken in the BBQ sauce.
+Steam beans: 5 to 6 min.
+Serve: Split the potato and load with chicken, cheese, sour cream and green onion. Beans on the side.
+@sc016 t=35 p=10 eq=Sheet pan, saucepan with lid
+Heat oven: 425°F.
+Roast chicken: Rub with cumin, paprika and a little oil. Roast 20 min, until 165°F, then slice.
+Cook rice: While the chicken roasts, cook the rice, about 15 min plus 5 min rest.
+Serve: Plate with rice, cucumber, hummus and a drizzle of yogurt.
+@sc017 t=30 p=5 eq=Large skillet, pot
+Boil pasta: Cook the penne per the box. Drain.
+Sear chicken: Large skillet, medium-high. Cook 6 min per side, until 165°F. Set aside.
+Make sauce: Cook the garlic 30 sec. Add the cream, parmesan and Italian seasoning, then wilt in the spinach.
+Serve: Return the chicken and serve over the penne.
+@sc018 t=40 p=10 eq=Large pot
+Simmer: Put the chicken, carrots, celery and onion in the broth. Simmer 20 min, until the chicken reads 165°F.
+Shred: Take out the chicken and shred it.
+Add noodles: Return the chicken, add the noodles and simmer 7 min. Add the peas for the last 3 min.
+Serve: Ladle into bowls.
+store: Fridge up to 4 days. Noodles soak up broth, so add a splash when reheating.
+@sc019 t=40 p=10 eq=Sheet pan, wire rack, steamer basket
+Heat oven: 425°F.
+Bake fries: Toss with a little oil and salt. Bake 30 min total, flipping once.
+Coat tenders: Dip in egg, then panko. Set on a rack.
+Bake tenders: Add for the last 18 min, until 165°F.
+Steam beans: 5 to 6 min.
+Serve: With ranch for dipping.
+@sc020 t=45 p=10 eq=Baking dish
+Heat oven: 375°F.
+Mix filling: Stir the chicken, beans and half the salsa verde.
+Roll: Fill the tortillas, roll and set seam side down in a baking dish.
+Top: Pour on the rest of the salsa and sprinkle the cheese.
+Bake: 20 min, until bubbly.
+Serve: With yogurt on top.
+@sc021 t=30 p=5 eq=Large deep skillet with lid
+Brown chicken: Large skillet, medium-high. Cook 5 min.
+Simmer orzo: Add the orzo and broth. Cover and simmer 12 min, until tender and the chicken reads 165°F.
+Finish: Stir in the lemon zest and juice, spinach and feta.
+Serve: Divide between 2 plates.
+@sc022 t=35 p=10 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Bread chicken: Dip in beaten egg, then panko.
+Fry: Skillet with a thin layer of oil, medium-high. Cook 4 min per side, until 165°F.
+Steam broccoli: 4 to 5 min.
+Serve: Slice the chicken. Plate with rice, cabbage, broccoli and tonkatsu sauce.
+@sc023 t=30 p=10 eq=Skillet, saucepan with lid
+Start rice: Cook the rice, about 15 min plus 5 min rest.
+Sear chicken: Season with oregano, salt, pepper and a squeeze of lemon. Cook 6 to 7 min, until 165°F, then slice.
+Warm chickpeas: Heat in a small pan.
+Serve: Build bowls with rice, chickpeas, chicken and cucumber. Top with tzatziki and feta.
+@sc024 t=50 p=10 eq=Dutch oven with lid, steamer basket
+Simmer: Simmer the chicken, carrots and celery in the broth 20 min, until the chicken reads 165°F. Shred the chicken.
+Make dumplings: Stir the biscuit mix and milk into a soft dough.
+Cook dumplings: Drop spoonfuls onto the simmering soup. Cover and cook 15 min without lifting the lid.
+Steam beans: 5 to 6 min.
+Serve: Ladle into bowls with beans on the side.
+@sc025 t=25 p=10 eq=Pot, skillet, blender
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Make sauce: Blend the basil, parmesan, oil and garlic. No nuts.
+Sear chicken: Skillet, medium-high. Cook 6 min, until 165°F.
+Toss: Toss the pasta, chicken and basil sauce.
+Serve: Divide between 2 plates.
+@sc026 t=40 p=10 eq=Baking dish, sheet pan, toothpicks
+Heat oven: 400°F.
+Roll: Layer ham and Swiss on each piece of chicken, roll up and secure with toothpicks.
+Coat: Brush with Dijon and press into the panko.
+Bake: 25 min, until 165°F. Roast the green beans on a sheet pan alongside for the last 15 min.
+Serve: Remove the toothpicks and slice.
+@sc027 t=25 p=10 eq=Wok or large skillet, steamer basket
+Stir-fry chicken: Hot wok with a little oil. Cook 6 min, until 165°F.
+Add veggies: Add the bok choy and carrots. Cook 3 min.
+Add noodles: Add the udon and teriyaki. Toss 2 min.
+Steam broccoli: 4 to 5 min.
+Serve: Divide between 2 bowls.

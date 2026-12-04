@@ -1,0 +1,206 @@
+@ss009 t=20 p=5 eq=Large skillet or wok
+Cook shrimp: Hot pan with a little oil. Cook 3 min, until pink. Set aside.
+Scramble eggs: Scramble and set aside.
+Stir-fry: Cook the rice, carrots and lentils 4 min.
+Combine: Return the shrimp and eggs. Add the soy and green onions.
+Serve: Divide between 2 bowls.
+@ss010 t=35 p=5 eq=Sheet pan, small bowl
+Heat oven: 425°F.
+Roast potatoes: Toss with a little oil. Roast 15 min.
+Add salmon: Add the salmon and asparagus. Roast 12 min, until the salmon flakes and reads 145°F.
+Make sauce: Stir the dill and lemon juice into the yogurt.
+Serve: Spoon the sauce over the salmon.
+@ss011 t=35 p=10 eq=Pot, large skillet, steamer basket
+Boil potatoes: Boil 15 min, until soft. Mash with the warm broth and cheddar.
+Crisp bacon: Skillet, medium. Cook until crisp.
+Cook shrimp: Cook in the bacon fat 3 min, until pink.
+Steam beans: 5 to 6 min.
+Serve: Spoon the shrimp and bacon over the potatoes. Top with green onion.
+@ss012 t=30 p=15 eq=Large skillet, steamer basket
+Make cakes: Gently mix the crab, panko, egg, half the mayo and Old Bay. Form 6 cakes.
+Fry: Skillet with a little oil, medium. Cook 3 to 4 min per side, until golden.
+Cook shrimp: Same pan, 2 to 3 min, until pink.
+Make aioli: Stir lemon juice into the rest of the mayo. Steam the green beans 5 to 6 min.
+Serve: Plate the cakes and shrimp with greens, beans and aioli.
+@ss013 t=30 p=5 eq=Ovenproof skillet
+Heat oven: 400°F.
+Simmer: Cook the passata, chickpeas, garlic, olives and oregano in an ovenproof skillet 5 min.
+Add cod: Nestle the cod into the sauce.
+Bake: 12 min, until it flakes and reads 145°F.
+Serve: Spoon into shallow bowls.
+@ss014 t=30 p=10 eq=Large skillet or wok, bowl for soaking noodles, steamer basket
+Soak noodles: Cover with hot water until soft, 6 to 8 min. Drain.
+Cook shrimp: Hot pan with a little oil. Cook 2 to 3 min, until pink. Push aside.
+Scramble eggs: Scramble in the same pan.
+Toss: Add the noodles, fish sauce, brown sugar and lime juice. Toss 2 min.
+Steam broccoli: 4 to 5 min.
+Serve: Top with sprouts and green onions.
+@ss015 t=35 p=15 eq=Pot, large skillet, steamer basket
+Boil potatoes: Boil 15 min, until soft. Mash.
+Make cakes: Mix the salmon, panko, egg and mayo. Form 6 cakes.
+Fry: Skillet with a little oil, medium. Cook 3 min per side.
+Cook shrimp: Same pan, 2 to 3 min, until pink.
+Steam beans: 5 to 6 min.
+Serve: Plate the cakes and shrimp with mash and beans.
+@ss016 t=30 p=5 eq=Pot, large skillet
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Cook garlic: Melt the butter in a skillet, medium. Cook the garlic 1 min.
+Make sauce: Add the wine and clam juice. Simmer 3 min, then add the clams.
+Toss: Add the pasta and parsley.
+Serve: Divide between 2 plates with a spoonful of yogurt on top.
+@ss017 t=30 p=10 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Soften onion: Skillet with a little oil. Cook 5 min.
+Simmer: Stir in the curry powder, then the coconut milk. Simmer 5 min.
+Add shrimp: Cook 3 min, until pink. Stir in the spinach to wilt.
+Steam broccoli: 4 to 5 min.
+Serve: Over the rice with the broccoli.
+@ss018 t=20 p=5 eq=Skillet, saucepan
+Mix tuna: Stir the tuna, mayo and celery.
+Build: Spread on the bread and top with cheddar.
+Griddle: Skillet, medium. 3 min per side, until melty.
+Heat soup: Warm the soup and add the peas for 3 min.
+Serve: Sandwiches with the soup.
+@ss019 t=35 p=5 eq=Sheet pan
+Heat oven: 425°F.
+Roast potatoes: Toss with a little oil. Roast 20 min.
+Make glaze: Stir the maple syrup and Dijon.
+Add salmon: Brush the salmon with the glaze. Add to the pan with the green beans.
+Roast: 12 min, until the salmon flakes and reads 145°F.
+Serve: Divide between 2 plates.
+tip: Out of maple syrup? Use honey with a little brown sugar.
+@ss020 t=25 p=10 eq=Pot, large skillet
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Cook shrimp: Melt the butter, medium. Cook the garlic and shrimp 3 min, until pink.
+Add zucchini: Cook 2 min.
+Toss: Add the pasta and lemon juice.
+Serve: Divide between 2 plates.
+@ss021 t=30 p=5 eq=Large skillet, saucepan with lid, sheet pan
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Roast asparagus: 425°F, 10 to 12 min.
+Sear halibut: Skillet with a little oil, medium-high. Cook 4 min per side, until it flakes and reads 145°F. Set aside.
+Make sauce: Melt the butter with the lemon juice and capers.
+Serve: Spoon the sauce over the fish, with rice and asparagus.
+@ss022 t=30 p=10 eq=Large skillet, steamer basket
+Dredge: Toss the shrimp in the flour and cornstarch.
+Fry: Skillet with a thin layer of oil, medium-high. Cook 2 min per side, until golden.
+Steam beans: 5 to 6 min.
+Toast rolls: Toast and spread with the sauce.
+Serve: Fill with lettuce and shrimp. Beans on the side.
+@ss023 t=25 p=10 eq=Skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear salmon: Skillet, medium-high. Cook 4 min per side, until 145°F. Flake and toss with the soy.
+Steam broccoli: 4 to 5 min.
+Serve: Build bowls with rice, salmon, avocado, mango, cucumber and broccoli. No sesame.
+@ss024 t=40 p=10 eq=Large pot
+Crisp bacon: Pot, medium. Cook until crisp.
+Soften onion: Cook in the bacon fat 5 min.
+Simmer: Add the potatoes and broth. Simmer 12 min.
+Add seafood: Stir in the cream, cod and shrimp. Simmer 5 min, until the fish flakes. Add the peas for the last 3 min.
+Serve: Ladle into bowls.
+@ss025 t=30 p=5 eq=Large skillet with lid
+Cook potatoes: Skillet with a little oil, covered, 12 min.
+Add sausage: Add the sausage, sliced zucchini and green beans. Cook 6 min.
+Add shrimp: Add the shrimp and paprika. Cook 3 min, until pink.
+Serve: Divide between 2 plates.
+@ss026 t=25 p=5 eq=Pot, large skillet
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Sear salmon: Skillet, medium-high. Cook 4 min per side, until 145°F. Flake.
+Make sauce: Simmer the cream with lemon juice and dill 1 min.
+Toss: Add the pasta, salmon and spinach.
+Serve: Divide between 2 plates.
+@ss027 t=25 p=10 eq=Pot, wok or large skillet
+Boil noodles: Cook per the package. Drain.
+Cook shrimp: Hot wok with a little oil. Cook 3 min, until pink. Set aside.
+Stir-fry veggies: Cook the green beans and sliced carrot 3 min.
+Toss: Add the noodles, shrimp and teriyaki.
+Serve: Divide between 2 bowls.
+@ss028 t=30 p=10 eq=Sheet pan, wire rack
+Heat oven: 425°F.
+Bread fish: Dip the cod in beaten egg, then panko.
+Bake: 14 min, until it flakes and reads 145°F. Roast the green beans on the pan alongside.
+Make slaw: Toss the coleslaw mix with the tartar sauce.
+Serve: Build the sandwiches with fish and slaw. Beans on the side.
+@ss029 t=40 p=10 eq=Saucepan, large skillet, small pot for broth
+Warm broth: Keep the broth hot in a small pot.
+Make risotto: Toast the rice and lentils in a saucepan 1 min. Add the broth a ladle at a time, stirring, for 20 min.
+Finish: Stir in the parmesan and lemon.
+Sear scallops: Hot skillet with the butter. Cook 2 min per side, until golden and opaque.
+Steam beans: 5 to 6 min.
+Serve: Top the risotto with the scallops. Beans on the side.
+@ss030 t=20 p=10 eq=Pot, large bowl
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain and rinse cold.
+Toss: Mix with the tuna, mayo, celery, cucumber and dill.
+Serve: Divide between 2 bowls.
+@ss031 t=35 p=10 eq=Sheet pan, two saucepans
+Heat oven: 400°F.
+Cook lentils: Simmer 20 min, until tender. Drain.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Roast: Bake the salmon and sliced carrots 14 min, until the salmon reads 145°F.
+Make sauce: Stir the dill and lemon juice into the yogurt.
+Pack: Divide everything into 4 containers.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+@ss032 t=25 p=5 eq=Pot, large skillet
+Boil pasta: Cook 2 min less than the box says. Drain.
+Cook shrimp: Skillet with a little oil. Cook the garlic and shrimp 3 min, until pink.
+Add beans: Add the beans and spinach. Cook until wilted.
+Toss: Add the pasta, lemon juice and parmesan.
+Pack: Divide into 4 containers.
+store: Fridge up to 3 days; eat these first. Reheat gently.
+@ss033 t=30 p=10 eq=Large pot
+Simmer: Put the potatoes, chickpeas, passata, broth and paprika in a pot. Simmer 15 min.
+Add cod: Add the chunks and simmer 6 min, until the fish flakes.
+Pack: Divide into 4 containers.
+store: Fridge up to 3 days; eat these first.
+@ss034 t=25 p=5 eq=Skillet, saucepan with lid
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min. Stir in the lime juice.
+Sear shrimp: Toss with taco seasoning. Hot skillet, 3 min, until pink.
+Warm beans: Heat the black beans.
+Pack: Divide the rice, beans and shrimp into 4 containers. Top with cheese.
+store: Fridge up to 3 days; eat these first. Reheat gently.
+@ss035 t=45 p=5 eq=Saucepan with lid, sheet pan, steamer basket
+Cook rice: Cook the brown rice, about 40 min. Fold in the beans.
+Heat oven: 400°F.
+Bake salmon: Brush with teriyaki. Bake 14 min, until 145°F.
+Steam broccoli: 4 to 5 min.
+Pack: Divide into 4 containers.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+@ss036 t=20 p=10 eq=Pot, large bowl
+Boil pasta: Cook per the box. Drain and rinse cold.
+Toss: Mix with the tuna, beans, celery, oil and lemon juice.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days. Eat cold.
+@ss037 t=30 p=10 eq=Large pot, saucepan with lid, steamer basket
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Simmer lentils: Simmer the lentils in the coconut milk, 2 cups water and curry powder 18 min.
+Add shrimp: Cook 3 min, until pink. Stir in the spinach to wilt.
+Steam broccoli: 4 to 5 min.
+Pack: Divide the rice, curry and broccoli into 4 containers.
+store: Fridge up to 3 days; eat these first. Reheat gently.
+@ss038 t=40 p=10 eq=Sheet pan, baking dish, saucepan
+Heat oven: 425°F.
+Cook lentils: Simmer 20 min, until tender. Drain.
+Roast potatoes: Toss the potatoes and onion with the oil. Roast 25 min. Fold in the lentils.
+Bake cod: Top with lemon slices. Bake 12 min at 400°F, until it flakes and reads 145°F.
+Pack: Divide the hash and cod into 4 containers.
+store: Fridge up to 3 days; eat these first.
+@ss039 t=30 p=5 eq=Sheet pan, pot
+Heat oven: 400°F.
+Bake salmon: 14 min, until 145°F. Flake.
+Boil pasta: Cook 2 min less than the box says. Drain.
+Toss: Stir in the cream cheese, lemon juice and spinach until wilted. Fold in the salmon.
+Pack: Divide into 4 containers.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+@ss040 t=35 p=10 eq=Large deep skillet with lid
+Brown sausage: Skillet, medium-high. Cook the sausage and sliced celery 5 min.
+Simmer rice: Add the rice, lentils, passata, paprika and water. Cover and simmer 18 min.
+Add shrimp: Stir in the beans and shrimp. Cook 4 min, until pink.
+Pack: Divide into 4 containers.
+store: Fridge up to 3 days; eat these first.
+@g1795974354687 t=60 p=15 eq=Large pot
+Soften veggies: Heat the oil in a large pot, medium. Cook the onion, carrots and celery 6 min. Add the garlic 30 sec.
+Simmer peas: Add the split peas, broth, water, thyme and bay leaves. Simmer 30 min.
+Add pork: Add the pork and potatoes. Simmer 15 to 20 min, until the peas are soft and the pork reads 145°F.
+Finish: Remove the bay leaves. Stir in the spinach, vinegar and salt.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months. Add a splash of water when reheating; it thickens.

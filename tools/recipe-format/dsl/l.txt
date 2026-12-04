@@ -1,0 +1,185 @@
+@h111 t=40 p=10 eq=Sheet pan, skillet, small bowl, steamer basket
+g: Chicken 0-5
+g: Sweet potatoes 6-9
+g: Bowls 10-12
+g: Pesto yogurt sauce 13-16
+x: 5 salt and pepper|1/2 tsp each|-
+x: 8 salt and pepper|1/2 tsp each|-
+x: 16 salt and pepper|to taste|-
+Heat oven: 400°F.
+Roast sweet potatoes: Toss with the onion, oil, salt and pepper. Roast 25 to 30 min, flipping halfway.
+Cook chicken: Toss with the pesto, lemon juice, garlic powder, salt and pepper. Skillet with the oil, medium. Cook 6 to 8 min, until 165°F.
+Make sauce: Stir the yogurt, pesto and lemon juice. Season.
+Steam beans: 5 to 6 min.
+Pack: Divide the sweet potatoes, chicken, celery, cucumber and beans into 4 containers. Top with parmesan and pack the sauce separately.
+tip: Check the pesto label for nuts.
+@h112 t=35 p=15 eq=Skillet or grill pan, 2 bowls, steamer basket
+g: Chicken 0-5
+g: Wraps 6
+g: Tzatziki 7-12
+g: Cucumber-tomato salad 13-18
+x: 4 salt and pepper|1/2 tsp each|-
+x: 12 salt and pepper|to taste|-
+x: 18 salt and pepper|to taste|-
+Marinate: Toss the chicken with the oil, lemon juice, oregano, garlic powder, salt and pepper.
+Cook chicken: Grill or pan-sear 5 to 7 min per side, until 165°F. Slice.
+Make tzatziki: Stir the tzatziki ingredients.
+Make salad: Toss the tomatoes, cucumber and onion with the oil, vinegar, salt and pepper.
+Steam beans: 5 to 6 min.
+Pack: Divide the chicken, salad and beans into 4 containers. Pack the wraps and tzatziki separately and build the day you eat.
+note: 
+@h113 t=40 p=10 eq=Large pot, small bowl, whisk
+x: 0 chicken breast|or rotisserie|-
+x: 2 cooked white or brown rice|-|-
+Soften veggies: Heat the oil in a large pot, medium. Cook the onion, carrots, celery and garlic 5 min.
+Cook chicken: Add the broth and raw chicken. Simmer 15 to 20 min, until 165°F. Shred and return.
+Add rice: Stir in the rice, lentils and oregano.
+Temper eggs: Whisk the eggs and lemon juice. Slowly whisk in a ladle of hot broth, then stir it back into the soup.
+Finish: Add salt, pepper and parsley. Rest 5 min on low to thicken. Don't boil.
+Pack: Divide into 4 containers.
+tip: Swap in orzo for the rice, or add white beans for more protein.
+store: Fridge up to 4 days. Reheat gently so the egg doesn't curdle.
+note: 
+@h114 t=45 p=40 eq=Large skillet, saucepan with lid, sheet pan
+g: Chicken 0-9
+g: Cilantro lime rice 10-14,22
+g: Veggies 15-21
+x: 6 mild chili powder|-|-
+Marinate: Mix the soy, honey, garlic, spices, salt, pepper and lime juice. Coat the chicken. Rest 30 min, or overnight.
+Heat oven: 400°F.
+Roast veggies: Toss with the oil, garlic powder, cumin and salt. Roast 20 min.
+Cook rice: Rinse the rice and lentils. Simmer in the broth with salt about 15 min. Stir in the lime juice and cilantro.
+Cook chicken: Skillet with the oil, medium-high. 5 to 7 min per side, until 165°F. Rest, then slice.
+Pack: Divide the rice, chicken and veggies into 4 containers.
+@h115 t=40 p=15 eq=Sheet pan, saucepan with lid
+g: Chicken 0-7
+g: Veggies 8-15
+x: 11 sweet potato|cubed; or cauliflower|-
+x: 16 white rice (dry)|-|-
+Heat oven: 400°F. Line a sheet pan with parchment.
+Marinate: Mix the oil, garlic, spices, salt, pepper and lemon juice. Coat the chicken. Rest 15 min, or overnight.
+Toss veggies: Toss with the oil, garlic powder, salt and pepper. Spread on one side of the pan.
+Bake: Chicken on the other side. Roast 25 min, flipping halfway, until 165°F.
+Cook rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Pack: Divide into 4 containers.
+@h116 t=40 p=40 eq=Large skillet, saucepan with lid, steamer basket
+g: Marinade 0-6
+g: Sauce 7-16
+x: 15 nonfat Greek yogurt|or light coconut milk|-
+Marinate: Toss the chicken with the yogurt, lemon juice, turmeric, garam masala, salt and pepper. Rest 30 min, or overnight.
+Cook chicken: Skillet, medium-high. Cook 5 to 7 min, until golden. Set aside.
+Start sauce: Heat the oil. Cook the onion 3 min, then the garlic, ginger and spices 1 to 2 min.
+Simmer: Add the tomatoes and simmer 10 min. Blend smooth if you like.
+Finish: Stir in the yogurt, return the chicken and simmer 5 min, until 165°F.
+Cook rice: Cook the rice, about 15 min plus 5 min rest. Steam the broccoli 4 to 5 min.
+Pack: Divide into 4 containers.
+@h117 t=40 p=10 eq=Pot, large skillet, baking dish
+g: Creamy base 9-12
+x: 0 chickpea pasta|or lentil or whole wheat|-
+x: 8 salt and pepper|3/8 tsp salt, 1/2 tsp pepper|-
+Heat oven: 375°F.
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Brown chicken: Heat the oil, medium. Cook the onion and garlic 2 to 3 min, then the chicken 5 min, until 165°F.
+Simmer: Add the tomato sauce, diced tomatoes and seasonings. Simmer 5 to 7 min.
+Mix creamy base: Whisk the yogurt, ricotta and half the mozzarella.
+Assemble: Toss the pasta with the sauce and creamy base in a baking dish. Top with the rest of the mozzarella and the parmesan.
+Bake: 20 min, then broil 2 to 3 min until golden.
+Pack: Divide into 4 containers.
+@h118 t=35 p=15 eq=Large skillet, second skillet, steamer basket
+g: Meatballs 0-9
+g: Zoodles and sauce 10-14
+x: 1 plain breadcrumbs|-|-
+x: 14 salt and black pepper|to taste|-
+x: 15 parmesan and fresh basil|for topping|opt
+Make meatballs: Mix the meatball ingredients. Roll 16 to 18 balls.
+Brown: Skillet with the oil, medium. Cook 5 to 7 min, turning.
+Simmer: Pour in the marinara and simmer 10 min, until the meatballs reach 165°F.
+Cook zoodles: Second pan with the oil, medium. Sauté with garlic powder, salt and pepper 2 to 3 min. Don't overcook.
+Steam beans: 5 to 6 min.
+Pack: Divide the zoodles, meatballs and beans into 4 containers.
+@h119 t=45 p=10 eq=Large pot or Dutch oven
+g: Toppings 16-18
+x: 15 salt and black pepper|to taste|-
+x: 16 shredded cheese|cheddar or Monterey Jack|opt
+x: 17 Greek yogurt|instead of sour cream|opt
+x: 18 cilantro or green onions|chopped|opt
+Soften veggies: Heat the oil, medium. Cook the onion and pepper 3 to 4 min, then the garlic 30 sec.
+Brown chicken: Add and cook 5 min, until 165°F.
+Season: Stir in the tomato paste and spices.
+Simmer: Add the tomatoes, tomato sauce, beans and broth. Simmer uncovered 20 to 30 min, until thick.
+Pack: Divide into 4 containers. Pack the toppings separately.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@h120 t=30 p=10 eq=Sheet pan, large skillet, saucepan
+g: Shrimp 0-7
+g: Rice 8-11,17
+g: Broccoli 12-16
+x: 6 salt and black pepper|to taste|-
+x: 7 chopped parsley|for topping|-
+x: 9 low-sodium chicken broth|optional, for cooking the rice|opt
+x: 11 salt and pepper|to taste|-
+x: 14 salt and pepper|to taste|-
+x: 16 lemon zest|optional|opt
+Heat oven: 400°F.
+Roast broccoli: Toss with the oil, garlic powder, salt and pepper. Roast 15 to 20 min, flipping halfway. Add the lemon zest.
+Warm rice: Heat the rice and fold in the lentils.
+Cook shrimp: Melt the butter with the oil, medium. Cook the garlic 30 sec. Add the shrimp, paprika, salt and pepper. Cook 2 to 3 min per side, until pink.
+Finish: Stir in the lemon juice 30 sec. Top with parsley.
+Pack: Divide into 4 containers.
+store: Fridge up to 3 days; eat these first. Reheat gently.
+@h121 t=40 p=35 eq=Skillet, sheet pan
+g: Honey mustard marinade 1-6
+x: 6 salt and black pepper|to taste|-
+x: 7 sweet potatoes|cubed|-
+x: 8 Brussels sprouts and bell peppers|-|-
+x: 9 cooked white rice|1/2 cup per serving|-
+Marinate: Mix the Dijon, honey, oil, vinegar, garlic powder, salt and pepper. Coat the chicken. Rest 30 min, or overnight.
+Heat oven: 400°F.
+Roast veggies: Toss the sweet potatoes, sprouts and peppers with a little oil, salt and pepper. Roast 20 to 25 min, flipping halfway.
+Cook chicken: Skillet, medium. Cook until 165°F, 5 to 7 min per side if whole. Rest, then slice.
+Warm rice: Heat the rice and fold in the lentils.
+Pack: Divide the rice, veggies and chicken into 4 containers.
+@h122 t=25 p=10 eq=Sheet pan
+x: 6 dried oregano|or thyme or dill|-
+x: 7 salt and black pepper|to taste|-
+x: 8 grated parmesan|1 tbsp, for the asparagus|opt
+Heat oven: 400°F. Line a sheet pan with parchment.
+Season salmon: Skin side down. Drizzle with some of the oil and season with paprika, oregano, garlic, salt and pepper. Squeeze lemon over and top with lemon slices.
+Add asparagus and shrimp: Arrange around the salmon with the rest of the oil, salt and pepper.
+Bake: 12 to 15 min, until the salmon flakes and reads 145°F and the shrimp are pink.
+Pack: Divide into 4 containers with lemon wedges.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+@h123 t=25 p=10 eq=Large skillet, steamer basket
+x: 0 lean ground chicken|93% lean|-
+x: 1 cooked jasmine or brown rice|-|-
+x: 6 sesame or olive oil|-|-
+x: 7 garlic powder, onion powder, salt and pepper|to taste|-
+Warm rice: Heat the rice and fold in the lentils.
+Brown chicken: Heat the oil in a large pan. Cook 6 to 8 min, until 165°F.
+Add veggies: Add the peppers, carrots and seasonings. Stir-fry until soft.
+Season: Stir in the soy sauce.
+Steam broccoli: 4 to 5 min.
+Pack: Divide the rice, chicken and broccoli into 4 containers.
+@h124 t=30 p=10 eq=Sheet pan
+x: 0 salmon fillet|-|-
+x: 2 zucchini or asparagus|cut into chunks|-
+x: 3 cherry tomatoes|optional|opt
+x: 4 cooked white rice|-|-
+x: 9 salt and pepper|to taste|-
+x: 10 lemon wedges|for serving|-
+Heat oven: 400°F. Line a sheet pan with parchment.
+Season salmon: Rub with some of the oil, the garlic, herbs, paprika, salt and pepper.
+Add veggies: Toss the veggies and shrimp with the rest of the oil, salt and pepper. Spread around the salmon.
+Bake: 12 to 15 min, until the salmon flakes and reads 145°F.
+Warm rice: Heat the rice and fold in the lentils.
+Pack: Divide into 4 containers. Squeeze lemon over.
+store: Fridge up to 3 days; eat these first. Microwave at half power.
+@hb02 t=35 p=10 eq=Muffin tin, mixing bowl, whisk
+x: 8 shredded mozzarella or parmesan|optional|opt
+x: 10 salt and pepper|-|-
+Heat oven: 375°F. Grease 8 muffin cups well, or use silicone liners.
+Whisk: Egg whites, eggs, cottage cheese, salt, pepper and seasoning.
+Add fillings: Stir in the rice, mushrooms, carrots, spinach, garlic and chicken.
+Fill: Divide among the cups, about 3/4 full. Sprinkle with cheese if using.
+Bake: 22 to 25 min, until set and lightly golden.
+Cool and pack: Cool slightly before removing. 2 bites per breakfast.
+store: Fridge 4 to 5 days or freezer 2 to 3 months. Microwave 30 to 45 sec (60 to 90 from frozen).

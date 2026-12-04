@@ -1,0 +1,206 @@
+@sp015 t=40 p=5 eq=Sheet pan, large skillet
+Heat oven: 425°F.
+Roast potatoes: Toss with half the oil. Roast 25 min, adding the broccoli for the last 12.
+Sear chops: Skillet with the rest of the oil, medium-high. Cook 5 min per side, until 145°F.
+Warm applesauce: A minute in the microwave.
+Serve: Plate the chops with potatoes, broccoli and applesauce.
+@sp016 t=25 p=5 eq=Pot, large skillet, bowl
+Crisp pancetta: Skillet, medium. Cook 5 min, until crisp. Take off the heat.
+Whisk: Whisk the eggs, egg whites and pecorino.
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Save a cup of pasta water, then drain.
+Toss: Off the heat, toss the pasta with the pancetta, egg mixture and a splash of pasta water until creamy.
+Add spinach: Fold in until just wilted.
+Serve: Divide between 2 plates.
+tip: Toss off the heat so the eggs turn creamy, not scrambled.
+@sp017 t=30 p=10 eq=Skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Pickle carrots: Toss the carrots with the rice vinegar. Set aside.
+Brown pork: Skillet, medium-high. Cook the ground pork and pork pieces with the fish sauce and brown sugar 8 min, until no pink remains (160°F).
+Steam broccoli: 4 to 5 min.
+Serve: Spoon over the rice with cucumber, pickled carrots, broccoli and cilantro.
+@sp018 t=30 p=10 eq=Pot, skillet, steamer basket
+Boil potatoes: Cube and boil 12 min, until tender. Drain and cool.
+Make salad: Toss with the mayo, Dijon and celery.
+Cook meat: Skillet, medium-high. Brown the sausages and the pork pieces 6 to 8 min, until the pork reads 145°F.
+Warm sauerkraut: A few minutes in a small pan. Steam the green beans 5 to 6 min.
+Serve: Plate the sausage and pork with sauerkraut, potato salad and beans.
+@sp019 t=30 p=5 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear chops: Skillet, medium-high. Cook 5 min per side, until 145°F.
+Glaze: Add the honey, minced garlic and soy. Spoon over the chops 1 min.
+Steam beans: 5 to 6 min.
+Serve: Plate the chops with rice and beans.
+@sp020 t=30 p=5 eq=Sheet pan, large skillet
+Heat oven: 425°F.
+Roast: Toss the potatoes with a little oil. Roast 25 min, adding the asparagus for the last 10.
+Sear pork: Skillet, medium-high. Cook the medallions 3 min per side, until 145°F. Set aside.
+Make sauce: Add the broth to the pan and scrape up the bits. Stir in the cream and Dijon and simmer 2 min.
+Serve: Spoon the sauce over the pork, with potatoes and asparagus.
+@sp021 t=25 p=10 eq=Large skillet, heavy pan to press, steamer basket
+Build: Layer the pork, ham, Swiss, pickles and mustard in the rolls.
+Press: Hot buttered skillet, medium. Weigh down with a heavy pan and cook 3 min per side.
+Steam beans: 5 to 6 min.
+Serve: Halve the sandwiches. Beans on the side.
+@sp022 t=30 p=10 eq=Pot, large skillet, steamer basket
+Boil pierogi: 4 min. Drain.
+Brown meat: Skillet, medium-high. Cook the sausage, chicken pieces and onion 6 to 8 min, until the chicken reads 165°F.
+Crisp pierogi: Add the pierogi and butter. Cook 5 min, until golden.
+Steam beans: 5 to 6 min.
+Serve: With yogurt on top. Beans on the side.
+@sp023 t=30 p=10 eq=Large skillet, steamer basket
+Brown meat: Skillet, medium-high. Cook the sausage and chicken pieces 6 to 8 min, until the chicken reads 165°F. Set aside.
+Crisp gnocchi: Melt the butter with the sage. Cook the gnocchi 5 to 6 min, until golden.
+Toss: Add the meat, spinach and parmesan. Toss until the spinach wilts.
+Steam beans: 5 to 6 min.
+Serve: Divide between 2 plates.
+@sp024 t=30 p=5 eq=Skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear pork: Skillet, medium-high. Cook 6 to 8 min, until 145°F.
+Glaze: Add the pineapple and teriyaki. Simmer 2 min.
+Steam broccoli: 4 to 5 min.
+Serve: Over the rice with the broccoli.
+@sp025 t=45 p=10 eq=Large pot, small saucepan with lid
+Brown pork: Large pot, medium-high. Cook 5 min.
+Simmer: Add the broth, salsa verde and beans. Simmer 35 min, until the pork is tender.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Serve: Ladle the soup over the rice. Top with cabbage and lime.
+@sp026 t=60 p=10 eq=Sheet pan, skillet, steamer basket
+Heat oven: 425°F.
+Bake potato: Prick and bake 50 min, until soft.
+Cook bacon: Skillet, medium. Cook until crisp, then chop.
+Brown beef: Same pan. Cook 6 to 8 min, until no pink remains (160°F).
+Steam beans: 5 to 6 min.
+Serve: Split the potato and load with beef, bacon, cheese, yogurt and green onion.
+@sp027 t=50 p=10 eq=Dutch oven, saucepan with lid, steamer basket
+Brown pork: Dutch oven, medium-high. Cook 5 min.
+Braise: Add the passata, paprika, cumin and broth. Simmer 35 min, until tender.
+Cook rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Steam beans: 5 to 6 min.
+Serve: Spoon the pork over the rice. Beans on the side.
+@sp028 t=20 p=5 eq=Sheet pan, steamer basket
+Heat oven: 425°F.
+Build: Spread the flatbreads with marinara and top with mozzarella.
+Bake: 10 min, until bubbly.
+Steam beans: 5 to 6 min.
+Top: Add the prosciutto, arugula and a drizzle of balsamic.
+Serve: Cut into slices. Beans and a bowl of yogurt on the side.
+@sp029 t=35 p=15 eq=Sheet pan, skillet, steamer basket
+Heat oven: 400°F.
+Make meatballs: Mix the ground pork with the fish sauce. Roll into 1-inch balls.
+Bake: 15 min, until 160°F.
+Cook extra pork: Season the pork pieces and cook in a skillet until 145°F.
+Steam broccoli: 4 to 5 min.
+Serve: Spread the rolls with mayo and fill with meatballs, pork, carrot, cucumber and cilantro.
+@sp030 t=40 p=10 eq=Large pot, potato masher
+Soften veggies: Pot with a little oil, medium. Cook the onion and celery 5 min.
+Simmer: Add the potatoes and broth. Simmer 15 min, until tender.
+Finish: Stir in the ham, milk and peas. Mash a little to thicken. Heat 3 min.
+Serve: Ladle into bowls and top with cheddar.
+@sp031 t=35 p=10 eq=Sheet pan, saucepan
+Heat oven: 425°F.
+Roast: Rub the pork and carrots with half the oil, rosemary, salt and pepper. Roast 20 to 25 min, until the pork reads 145°F. Rest 5 min.
+Make mash: Warm the beans with the garlic and the rest of the oil. Mash roughly.
+Pack: Slice the pork. Divide the mash, pork and carrots into 4 containers.
+@sp032 t=35 p=5 eq=Sheet pan, saucepan with lid, small pot
+Heat oven: 425°F.
+Roast pork: Rub with taco seasoning. Roast 20 min, until 145°F. Rest, then dice.
+Cook rice: While the pork roasts, cook the rice, about 15 min plus 5 min rest.
+Warm beans: Heat the black beans with the salsa.
+Pack: Divide the rice, beans and pork into 4 containers. Top with cheese.
+@sp033 t=40 p=10 eq=Large pot
+Brown pork: Large pot, medium-high. Cook 5 min.
+Simmer: Add the lentils, potatoes, sliced carrots, broth and paprika. Simmer 30 min, until the lentils are tender.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sp034 t=45 p=5 eq=Saucepan with lid, large skillet, steamer basket
+Cook rice: Cook the brown rice, about 40 min. Fold in the beans.
+Sear pork: Large skillet, medium-high. Cook in batches 3 to 4 min, until 145°F.
+Glaze: Toss all the pork with the teriyaki.
+Steam broccoli: 4 to 5 min.
+Pack: Divide the rice, pork and broccoli into 4 containers.
+@sp035 t=40 p=10 eq=Large skillet, pot
+Soften veggies: Large skillet, medium. Cook the diced onion and carrots 6 min.
+Brown pork: Add the pork and cook 6 min, until no pink remains (160°F).
+Simmer: Add the passata and simmer 25 min.
+Boil pasta: Cook 2 min less than the box says. Drain.
+Pack: Toss with the sauce and parmesan. Divide into 4 containers.
+@sp036 t=45 p=10 eq=Two saucepans, sheet pan
+Simmer peas: Simmer the split peas in water 35 min, until soft.
+Cook rice: Cook the rice, about 15 min plus 5 min rest. Stir in the split peas.
+Heat oven: 425°F.
+Roast: Brush the chops with the Dijon and honey. Roast with the green beans 15 min, until 145°F.
+Pack: Slice the chops. Divide with the rice and beans into 4 containers.
+@sp037 t=4h p=15 eq=Slow cooker, large skillet, saucepan with lid
+Slow cook: Put the pork in with the orange juice and cumin. Cook on low 6 hours, until it shreds easily.
+Shred and crisp: Shred, then crisp in a hot skillet 5 min.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Warm beans: Heat the pinto beans.
+Pack: Divide the rice, beans and pork into 4 containers.
+@sp038 t=40 p=10 eq=Large pot
+Brown meat: Large pot, medium-high. Cook the sausage and pork 8 min.
+Simmer: Add the broth, cubed potatoes and beans. Simmer 20 min.
+Add kale: Stir in the chopped kale and cook 3 min.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sp039 t=40 p=10 eq=Sheet pan, pot
+Heat oven: 425°F.
+Make glaze: Stir the Dijon and honey together.
+Roast: Brush the pork with half the glaze. Roast with the green beans 20 to 25 min, until 145°F.
+Boil: Simmer the lentils 20 min, adding the cubed potatoes for the last 12.
+Toss: Drain and toss warm with the rest of the glaze and the oil.
+Pack: Slice the pork. Divide everything into 4 containers.
+@sp040 t=25 p=10 eq=Large skillet or wok
+Cook pork: Hot pan with a little oil. Cook 6 min, until 145°F. Set aside.
+Scramble eggs: Scramble and set aside.
+Stir-fry: Cook the rice, carrots and chickpeas 4 min.
+Combine: Add the pork, eggs and soy. Toss 1 min.
+Pack: Divide into 4 containers.
+@ss001 t=25 p=5 eq=Sheet pan, saucepan with lid, steamer basket
+Heat oven: 400°F.
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Glaze salmon: Stir the honey, soy and minced garlic. Brush over the salmon.
+Bake: 12 min, until it flakes and reads 145°F.
+Steam broccoli: 4 to 5 min.
+Serve: Plate the salmon with rice and broccoli.
+@ss002 t=25 p=10 eq=Skillet, steamer basket
+Make slaw: Toss the cabbage and mango with half the lime juice.
+Season shrimp: Toss with the cumin and the rest of the lime juice.
+Sear: Hot skillet with a little oil. Cook 2 min per side, until pink.
+Steam beans: 5 to 6 min.
+Serve: Fill the tortillas with shrimp and slaw. Top with sour cream.
+@ss003 t=30 p=5 eq=Sheet pan, baking dish, skillet
+Heat oven: 425°F.
+Roast potatoes: Toss with a little oil. Roast 20 min, adding the green beans for the last 15.
+Bake cod: Top with the butter and lemon slices. Bake 12 min at 400°F, until it flakes and reads 145°F.
+Wilt spinach: Toss the spinach in a skillet with the cod's pan juices.
+Serve: Plate the cod with potatoes, spinach and beans.
+@ss004 t=25 p=5 eq=Pot, large skillet
+Boil orzo: Cook per the package. Drain.
+Cook garlic: Melt the butter in a skillet, medium. Cook the garlic 1 min.
+Cook shrimp: Add and cook 3 min, until pink.
+Toss: Add the orzo, lemon juice, parmesan and spinach. Toss until wilted.
+Serve: Divide between 2 plates.
+@ss005 t=45 p=10 eq=Sheet pan, wire rack
+Heat oven: 425°F.
+Bake fries: Toss with a little oil and salt. Bake 30 min total, adding the green beans for the last 15.
+Coat fish: Dip the cod in beaten egg, then panko. Set on a rack.
+Bake fish: Add for the last 14 min, until it flakes and reads 145°F.
+Serve: With tartar sauce and lemon.
+@ss006 t=25 p=10 eq=Skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear salmon: Hot skillet with a little oil. Cook the cubes 4 min, until 145°F.
+Glaze: Add the teriyaki and toss.
+Steam broccoli: 4 to 5 min.
+Serve: Build bowls with rice, salmon, avocado, cucumber, carrots and broccoli. No sesame.
+@ss007 t=25 p=5 eq=Pot, large skillet
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Add the broccoli for the last 3 min. Drain.
+Cook shrimp: Skillet, medium. Cook the garlic 30 sec, then the shrimp 3 min, until pink.
+Make sauce: Add the cream and parmesan. Simmer 1 min.
+Toss: Add the pasta and broccoli.
+Serve: Divide between 2 plates.
+@ss008 t=25 p=5 eq=Saucepan, large skillet, steamer basket
+Make pilaf: Cook per the box.
+Season fish: Sprinkle the tilapia with thyme, garlic powder and salt.
+Sear: Melt the butter, medium-high. Cook 3 min per side, until it flakes and reads 145°F.
+Steam beans: 5 to 6 min.
+Serve: Plate the fish with pilaf and beans.

@@ -1,0 +1,221 @@
+@h046 t=45 p=10 eq=Large pot
+x: 8 salt|to taste|-
+x: 9 lemon|a squeeze at the end; skip if sensitive|opt
+Start soup: Put the broth, carrots, celery, zucchini, garlic and ginger in a large pot. Bring to a boil.
+Add chicken: Add the whole chicken breasts, rice and lentils. Simmer 20 to 25 min, until the chicken reads 165°F.
+Shred: Take out the chicken, shred and return it.
+Finish: Simmer 5 to 10 min more, until the rice is soft. Salt to taste.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months. Add a splash of broth when reheating.
+@h047 t=9h p=15 eq=Slow cooker, skillet
+x: 4 small potatoes|optional|opt
+Load: Onion on the bottom, corned beef on top fat side up. Sprinkle the spice packet over and pour in the broth.
+Cook: Low 8 to 9 hours (best) or high 4 to 5.
+Add potatoes: Add the potatoes and carrots for the last 2 to 3 hours.
+Add cabbage: Add the wedges for the last 60 to 90 min.
+Cook steak: Sear the sirloin pieces in a skillet until browned.
+Slice: Rest the beef 5 to 10 min, then slice against the grain.
+Pack: Divide the meat and veggies into 4 containers with a little broth.
+@h048 t=50 p=10 eq=Sheet pan, large skillet
+x: 0 large spaghetti squash|halved and seeded|-
+Heat oven: 400°F.
+Roast squash: Halve, seed, drizzle with a little oil and salt. Roast cut side down 35 to 40 min, until tender. Shred with a fork.
+Cook veggies: Skillet with the oil, medium. Cook the onion 3 to 4 min, then the garlic and mushrooms 3 min.
+Brown chicken: Add and cook 6 to 7 min, until 165°F. Season.
+Add sauce: Stir in the marinara and spinach. Simmer 5 min.
+Pack: Divide the squash and sauce into 4 containers. Top with mozzarella and parmesan.
+@h049 t=30 p=10 eq=Pot, large skillet, steamer basket
+x: 10 salt and pepper|to taste|-
+x: 11 extra spinach or broccoli|for more fiber|opt
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Save 1/2 cup pasta water, then drain.
+Cook chicken: Heat the oil, medium-high. Season and cook 6 to 8 min, until 165°F. Set aside.
+Start sauce: Same pan. Onion 3 to 4 min, garlic 30 sec, then the broth and Italian seasoning. Simmer 3 to 4 min.
+Make it creamy: Turn to low. Whisk a little warm broth into the yogurt, then stir it in with the parmesan and spinach.
+Combine: Add the chicken and pasta with a splash of pasta water.
+Steam beans: 5 to 6 min.
+Pack: Divide into 4 containers.
+@h050 t=35 p=5 eq=Large skillet with lid
+Cook chicken: Skillet, medium. Add the chicken and a little salsa verde. Cover and cook 8 to 10 min, flip and cook 5 to 8 min more, until 165°F.
+Shred: Shred and return to the pan with the rest of the salsa, spices and lime juice. Simmer 3 to 5 min.
+Add beans: Stir in the black beans and simmer 5 min.
+Warm rice: Heat the cooked rice.
+Pack: Divide the rice and chicken into 4 containers. Top with yogurt.
+tip: Oven instead: bake covered at 400°F for 25 to 30 min. Slow cooker: low 6 hours.
+@h051 t=1h45m p=15 eq=Large heavy pot with lid
+x: 14 salt and black pepper|to taste|-
+Sear beef: Pat dry and salt. Heat the oil in a heavy pot and brown in batches. Set aside.
+Soften veggies: Lower the heat. Cook the onion, carrots and celery 6 to 8 min. Add the garlic 1 min, then the tomato paste 1 min.
+Simmer: Add the tomatoes, broth, seasonings, bay leaf and beef. Cover and simmer 60 to 75 min, until tender.
+Finish: Stir in the beans and spinach. Simmer uncovered 5 to 10 min. Remove the bay leaf.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@h052 t=45 p=10 eq=Large pot, small saucepan with lid
+x: 1 salt and pepper|to taste|-
+x: 9 white beans|extra, for fiber|-|0.5|cup
+x: 11 lemon|juice of 1 large|-
+x: 16 salt and black pepper|to taste|-
+Soften veggies: Heat the oil in a large pot. Cook the onion, carrots and celery 5 to 7 min. Add the garlic 1 min.
+Simmer chicken: Add the broth, Italian seasoning, thyme and whole chicken breasts. Simmer 15 to 20 min, until 165°F.
+Shred: Take out the chicken, shred and return it.
+Add beans: Stir in the beans and greens. Simmer 5 min.
+Make it creamy: Whisk a ladle of hot broth into the yogurt, then stir it in with the lemon juice and zest.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Pack: Divide the soup and rice into 4 containers.
+@h053 t=40 p=15 eq=2 sheet pans, saucepan, steamer basket
+g: Meatballs 0-7
+g: Lemon orzo 8-12
+g: Veggies 13-17
+g: Sauce 18-22
+x: 12 salt|to taste|-
+x: 17 salt and pepper|to taste|-
+x: 22 salt|to taste|-
+Heat oven: 400°F.
+Make meatballs: Mix the meatball ingredients and form about 18 balls. Bake 18 to 20 min, until 165°F.
+Roast veggies: Toss with the oil, salt and pepper. Roast 20 to 25 min.
+Cook orzo: Boil the broth, add the orzo and simmer 8 to 10 min. Stir in the oil and lemon juice.
+Make sauce: Stir the yogurt, cucumber, lemon juice, garlic and salt.
+Steam beans: 5 to 6 min.
+Pack: Divide into 4 containers. Pack the sauce separately.
+@h055 t=30 p=10 eq=Large skillet
+x: 10 salt and black pepper|to taste|-
+x: 11 grated parmesan|1/4 cup, for topping|opt
+Brown chicken: Large skillet, medium-high. Cook with salt and pepper 6 to 8 min, until 165°F.
+Add veggies: Add the onion, garlic, peppers and zucchini. Cook 5 to 7 min.
+Simmer: Stir in the crushed tomatoes, beans and seasoning. Simmer 5 min.
+Finish: Stir in the cooked rice.
+Pack: Divide into 4 containers. Sprinkle with parmesan if you like.
+@h056 t=40 p=10 eq=Sheet pan, skillet, small pan
+g: Veggies 1-5
+g: Beef 0,6-11
+g: Lime crema 12-15
+x: 5 salt and pepper|to taste|-
+x: 15 salt|pinch|-
+Heat oven: 425°F.
+Roast veggies: Toss the sweet potatoes, pepper and onion with the oil, salt and pepper. Roast 25 to 30 min, flipping once.
+Brown beef: Skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F). Stir in the spices.
+Warm beans: Heat in a small pan.
+Make crema: Whisk the yogurt, lime juice, honey and salt.
+Pack: Divide the veggies, beef and beans into 4 containers. Pack the crema separately.
+@h057 t=30 p=10 eq=Sheet pan
+g: Chicken 0-5
+g: Veggies 6-11
+x: 13 lemon wedges|for serving|opt
+Heat oven: 425°F.
+Season chicken: Pat dry. Toss with oil, garlic, Italian seasoning, salt and pepper.
+Season veggies: Toss the broccoli, carrots and pepper with oil, salt and pepper.
+Roast: Spread the veggies on a sheet pan and nestle in the chicken. Roast 18 to 20 min, until 165°F.
+Add cheese: Sprinkle with parmesan and roast 2 to 3 min more.
+Pack: Divide with the warmed chickpeas into 4 containers. Squeeze lemon over.
+@h058 t=40 p=10 eq=Sheet pan, large skillet, small bowl
+g: Pork 0-2
+g: Veggies 3-7
+g: Dijon sauce 8-13
+x: 1 salt and black pepper|to taste|-
+x: 2 garlic powder or dried thyme|1/2 tsp|opt
+x: 7 salt and pepper|to taste|-
+x: 13 salt and pepper|to taste|-
+Heat oven: 425°F.
+Roast veggies: Toss the potatoes, carrots and green beans with the oil, salt and pepper. Roast 25 to 30 min, flipping once.
+Sear chops: Pat dry and season. Skillet with a little oil, medium-high. Sear 3 to 4 min per side, until 145°F. Rest 5 min.
+Make sauce: Whisk the yogurt, Dijon, honey, oil, herbs, salt and pepper.
+Pack: Slice the pork. Divide with the veggies into 4 containers. Pack the sauce separately.
+tip: Thick chops? Finish them in the oven 5 to 8 min.
+@h059 t=30 p=10 eq=Large skillet, saucepan with lid
+g: Sauce 6-12
+x: 12 cornstarch|mixed with 2 tbsp water|-
+Cook rice: Cook the rice and warm the lentils.
+Brown chicken: Large skillet, medium-high. Cook with salt and pepper 6 to 8 min, until 165°F.
+Add veggies: Add the broccoli and pepper. Cook 4 to 5 min.
+Add sauce: Whisk the sauce with the slurry and pour it in. Simmer 1 to 2 min, until glossy.
+Finish: Stir in the edamame and green onions, then fold in the rice and lentils.
+Pack: Divide into 4 containers.
+@h060 t=7h p=15 eq=Slow cooker, skillet, saucepan with lid
+x: 14 salt and black pepper|to taste|-
+x: 15 lemon|a squeeze at the end|opt
+Brown chicken: Skillet with salt and pepper, 6 to 8 min. Move to the slow cooker.
+Load: Add the veggies, beans, broth, tomato paste and seasonings.
+Cook: Low 6 to 7 hours or high 3 to 4, until the chicken reads 165°F.
+Finish: Turn to warm. Stir in the yogurt and parmesan, and lemon if you like.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Pack: Divide the stew and rice into 4 containers.
+@h061 t=30 p=10 eq=Large skillet
+x: 10 salt and black pepper|to taste|-
+Brown chicken: Large skillet, medium-high. Cook with salt and pepper 6 to 8 min, until 165°F.
+Soften onion: Add the onion and garlic. Cook 4 to 5 min.
+Make it creamy: Turn to medium-low. Stir in the broth, yogurt, parmesan and Italian seasoning. Keep below a boil.
+Finish: Add the tomatoes and spinach and stir until wilted.
+Pack: Fold in the pasta and beans. Divide into 4 containers.
+@h062 t=35 p=10 eq=Sheet pan, large skillet, small bowl
+g: Chicken 0-5
+g: Veggies 6-10
+g: Sauce 11-15
+x: 2 lemon|zest and juice of 1|-
+x: 5 salt and black pepper|to taste|-
+x: 10 salt and pepper|to taste|-
+x: 15 salt and pepper|to taste|-
+Heat oven: 425°F.
+Roast veggies: Toss the broccoli, carrots and onion with oil, salt and pepper. Roast 20 to 25 min, flipping once.
+Cook chicken: Heat the oil, medium-high. Season with lemon zest, garlic, oregano, salt and pepper. Cook 6 to 7 min per side, until 165°F. Finish with the lemon juice.
+Make sauce: Whisk the yogurt, lemon juice, oil, garlic powder, salt and pepper.
+Pack: Divide the chicken, veggies, chickpeas and rice into 4 containers. Pack the sauce separately.
+@h063 t=30 p=10 eq=Pot, wok or large skillet
+g: Sauce 6-12
+x: 12 cornstarch|mixed with 2 tbsp water|-
+Boil noodles: Cook until al dente. Drain and rinse cold.
+Sear beef: Hot wok, in batches with salt and pepper, 2 to 3 min per side. Set aside.
+Cook veggies: Same pan. Cook the cabbage, carrots and pepper 4 to 5 min. Add the garlic and ginger 30 sec.
+Add sauce: Whisk the sauce with the slurry and pour it in. Simmer 1 to 2 min, until thick.
+Combine: Add the noodles, beef and edamame and toss. Top with green onions.
+Pack: Divide into 4 containers.
+@h064 t=45 p=15 eq=Large pot
+x: 0 ground chicken or mild Italian chicken sausage|or ground chicken plus Italian seasoning|-
+x: 11 salt|plus pepper to taste|-
+x: 14 grated parmesan|for topping|opt
+x: 15 fresh basil|for topping|opt
+Brown meat: Large pot, medium. Cook the ground chicken and chicken breast pieces 8 min, until 165°F.
+Soften veggies: Add the onion, carrots and celery, 6 to 7 min. Add the garlic and Italian seasoning, 1 min.
+Simmer: Add the tomatoes, broth and beans. Bring to a boil.
+Add pasta: Cook 8 to 12 min, until tender.
+Finish: Stir in the spinach and parmesan, 2 min. Add the lemon juice, salt and pepper.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days. The pasta soaks up broth, so add a splash when reheating.
+@h065 t=30 p=20 eq=Pot, skillet, small bowl, steamer basket
+g: Salad 0-8
+g: Dressing 9-17
+x: 16 salt and black pepper|to taste|-
+x: 17 water|to thin|-
+Boil eggs: Cover with water, bring to a boil, then cover off the heat 10 min. Cool in ice water and chop.
+Cook bacon: Skillet, medium, until crisp. Chop.
+Make dressing: Whisk the dressing ingredients, adding water until pourable.
+Steam beans: 5 to 6 min.
+Pack: Divide the greens into 4 containers. Top with chicken, bacon, egg, tomatoes, cucumber, mushrooms and cheese. Pack the dressing and avocado separately.
+store: Fridge up to 4 days with the dressing on the side.
+@h066 t=45 p=15 eq=Large pot with lid
+x: 15 salt and pepper|to taste|-
+x: 16 grated parmesan|1/2 cup|opt
+x: 17 cooked high-protein pasta|chickpea or protein pasta|-
+Brown beef: Large pot, medium-high. Cook with salt and pepper 6 to 8 min, until no pink remains (160°F).
+Soften: Add the onion and garlic, 3 to 4 min.
+Simmer: Add the carrots, crushed tomatoes, broth, tomato paste and seasonings. Cover and simmer 20 to 25 min.
+Add veggies: Add the zucchini, green beans, white beans and spinach. Simmer 10 min.
+Finish: Stir in the parmesan if using.
+Pack: Divide into 4 containers and top with pasta.
+store: Fridge up to 4 days, or freeze up to 3 months (without the pasta).
+@h067 t=40 p=10 eq=Large pot, second pot for noodles
+x: 6 garlic|minced|-|3|clove
+x: 13 high-protein noodles|chickpea noodles or protein ramen|-
+x: 14 soft-boiled egg|for topping|opt
+Poach chicken: Season and poach in part of the broth 10 to 12 min, until 165°F. Shred.
+Make broth: Add the rest of the broth, soy, vinegar, sesame oil, ginger and garlic. Simmer 5 min.
+Add veggies: Stir in the cabbage, mushrooms, carrot and edamame. Simmer 5 to 7 min.
+Boil noodles: In a separate pot, until al dente. Drain.
+Combine: Add the noodles, chicken, bok choy and green onions. Simmer 1 to 2 min.
+Pack: Divide into 4 containers. Top with a halved egg.
+@h068 t=50 p=10 eq=Large pot, immersion blender (optional)
+Brown meat: Heat the oil in a large pot, medium. Brown the sausage and chicken pieces until the chicken reads 165°F. Set aside.
+Soften veggies: Cook the onion, garlic, carrots and zucchini 5 to 6 min.
+Build base: Stir in the tomato paste, roasted peppers and spices, 1 to 2 min.
+Simmer: Add the beans, broth and meat. Simmer 20 to 25 min.
+Blend (optional): Blend half the soup for a creamier texture.
+Finish: Stir in the yogurt and greens, 2 to 3 min.
+Pack: Divide into 4 containers.

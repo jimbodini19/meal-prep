@@ -1,0 +1,222 @@
+@h002 t=60 p=15 eq=Instant Pot or slow cooker, sheet pan, large bowl
+g: Pork 0-9
+g: Potatoes 10,12-14
+g: Slaw 11
+g: Drizzle 15-18
+x: 18 smoked paprika|pinch|-
+Heat oven: 425°F.
+Cook pork: Cut into 2 or 3 pieces. Put in the Instant Pot with the broth, Worcestershire and spices. Pressure cook 20 min, then natural release 10 min.
+Roast potatoes: While the pork cooks, toss with the oil, paprika, salt and pepper. Roast 25 to 30 min, flipping halfway.
+Shred: Shred the pork, simmer the liquid on Sauté 5 to 8 min, then stir in the BBQ sauce and pork.
+Make slaw: Toss with a splash of vinegar, salt and pepper. Keep it raw and crunchy.
+Make drizzle: Stir the yogurt, BBQ sauce, vinegar and paprika.
+Pack: Divide the pork, potatoes and slaw into 4 containers. Pack the drizzle separately.
+tip: Slow cooker instead: low 5 to 6 hours, until it shreds.
+tip: Add the drizzle after reheating.
+@h003 t=45 p=10 eq=Sheet pan, large skillet, small bowl
+g: Chicken and veggies 0-5
+g: Sauce 6-12
+x: 12 cornstarch|mixed with 1 tbsp cold water|-
+Heat oven: 425°F.
+Roast potatoes: Halve and toss with half the oil, salt and pepper. Roast 20 min.
+Add beans: Toss with the rest of the oil and add to the pan. Roast 15 to 18 min more.
+Sear chicken: Season with Italian seasoning, salt and pepper. Skillet, medium-high, until golden and 165°F. Rest.
+Start sauce: Same skillet. Cook the garlic 30 sec. Add the broth, Dijon and Italian seasoning and simmer 2 to 3 min.
+Thicken: Stir in the slurry until slightly thick.
+Make it creamy: Off the heat, stir a little warm sauce into the yogurt, then stir it in with the parmesan.
+Pack: Slice the chicken and coat with the sauce. Divide with the potatoes and beans into 4 containers.
+tip: Reheat gently so the yogurt sauce doesn't separate.
+@h005 t=8h p=20 eq=Slow cooker or Dutch oven, skillet
+x: 14 salt and black pepper|to taste|-
+x: 15 olive oil or cooking spray|for browning|-
+Brown beef: Season with salt and pepper. Brown in batches in a hot oiled skillet.
+Load: Put the beef, potatoes, carrots, onion, garlic, tomato paste, Worcestershire, herbs and broth in the slow cooker.
+Cook: Low 7 to 8 hours or high 4 to 5, until fork-tender.
+Thicken: Stir the cornstarch with a little cold water, stir it in and cook on high 15 to 20 min.
+Add peas: Stir in for the last 10 min.
+Finish: Turn off the heat. Stir a little hot broth into the yogurt, then stir it in. Remove the bay leaf.
+Pack: Divide into 4 containers.
+tip: Stovetop instead: brown in a Dutch oven, add everything but the peas and yogurt, and simmer covered 1 1/2 to 2 hours.
+tip: Don't boil it after the yogurt goes in.
+store: Fridge up to 4 days. Add a splash of broth when reheating if it thickened.
+@h006 t=40 p=10 eq=Large pot, blender or bowl
+g: Soup 0-12,18
+g: Cheese topping 13-17
+x: 10 salt|plus black pepper to taste|-
+x: 11 spinach|fresh|opt
+x: 17 black pepper|to taste|-
+Brown beef: Large pot, medium-high. Cook with the onion 6 to 8 min, until no pink remains (160°F). Add the garlic 30 sec.
+Season: Stir in the tomato paste and spices. Cook 1 min.
+Simmer: Add the crushed tomatoes and broth. Simmer 10 min.
+Cook noodles: Add the broken noodles and simmer 8 to 12 min. Add the spinach and peas for the last 3 min.
+Make topping: Blend the cottage cheese, ricotta, parmesan, Italian seasoning and pepper until creamy.
+Pack: Divide the soup into 4 containers. Pack the cheese topping separately.
+tip: Stir the cheese topping in after reheating.
+store: Fridge up to 4 days. The noodles soak up broth, so add a splash when reheating.
+@h007 t=30 p=10 eq=Large skillet, nonstick pan, saucepan with lid
+g: Sauce 6-11
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Brown beef: Large skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F).
+Add sauce: Stir in the garlic and ginger 30 sec. Add the soy, honey, vinegar, sesame oil and a splash of water. Simmer 2 to 3 min, until glossy.
+Cook veggies: Steam the edamame per the package. Sauté the bell pepper 3 to 4 min.
+Pack: Divide the rice, beef, edamame, pepper and cucumber into 4 containers. Top with green onions.
+@h008 t=70 p=15 eq=Saucepan with lid, large skillet, baking dish, foil
+g: Filling 0-14
+g: Topping 15-18
+x: 14 salt and black pepper|to taste|-
+x: 18 salt|pinch|-
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Heat oven: 400°F.
+Prep peppers: Halve lengthwise, seed, and set cut side up in a baking dish.
+Brown beef: Large skillet, medium-high. Cook with the onion 6 to 8 min, until no pink remains (160°F).
+Make filling: Add the beans, tomatoes, salsa, rice, broth and spices. Simmer 5 to 7 min.
+Stuff: Fill the peppers and top with cheese.
+Bake: Cover with foil, 25 min. Uncover and bake 8 to 10 min more, until tender.
+Make topping: Stir the yogurt, salsa, cumin and salt.
+Pack: 2 pepper halves per container with the topping on the side.
+@h009 t=40 p=10 eq=Sheet pan, cast iron skillet, small bowl
+g: Chimichurri 4-7
+x: 8 salt and pepper|to taste|-
+Heat oven: 425°F.
+Roast potatoes: Halve and toss with half the oil. Roast 20 min.
+Add veggies: Add the asparagus and green beans with the rest of the oil. Roast 10 to 12 min more.
+Make chimichurri: Chop the parsley and garlic. Stir with the vinegar and oil.
+Sear steak: Season. Very hot skillet, 2 to 3 min per side for 3/4-inch steaks (135°F for medium). Rest 5 min.
+Pack: Slice the steak and spoon the chimichurri over. Divide with the veggies into 4 containers.
+@h010 t=35 p=10 eq=Large skillet with lid, saucepan with lid
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Cook chicken: Dice and cook with the cumin and garlic powder, 6 to 7 min, until 165°F.
+Add veggies: Add the diced peppers and beans. Cook 4 min.
+Simmer: Add the enchilada sauce and simmer 3 to 4 min. Stir in the rice.
+Melt cheese: Top with cheese and cover until melted.
+Pack: Divide into 4 containers with yogurt on the side.
+@h011 t=30 p=10 eq=Large skillet, saucepan with lid
+x: 9 salt, pepper and Italian seasoning|to taste|-
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Cook shrimp: Heat the oil and cook the garlic 30 sec. Add the seasoned shrimp, 2 to 3 min per side, until pink. Set aside.
+Cook veggies: Add the broccoli, tomatoes and broth. Cook 4 to 5 min.
+Make it creamy: Turn to low. Stir in the yogurt and parmesan.
+Finish: Return the shrimp.
+Pack: Divide the rice and shrimp into 4 containers.
+tip: Don't boil it once the yogurt is in.
+store: Fridge up to 3 days; eat these first. Reheat gently.
+@h012 t=40 p=10 eq=Large pot, blender or potato masher, small saucepan
+x: 13 salt and pepper|to taste|-
+Season chicken: Cut into bite-size pieces. Toss with the cumin, garlic powder, oregano, chili powder, salt and pepper.
+Simmer: Put the chicken, onion, peppers, beans, chiles and broth in a pot. Boil, then simmer 20 to 25 min, until the chicken reads 165°F.
+Thicken: Mash or blend about a cup of the beans and broth and stir back in.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Finish: Turn to low and stir in the yogurt.
+Pack: Divide into 4 containers with rice. Top with cheese.
+tip: Don't boil it once the yogurt is in.
+store: Fridge up to 4 days, or freeze up to 3 months (without the yogurt if you can).
+@h013 t=35 p=10 eq=Large skillet with lid, saucepan with lid
+x: 8 salsa, avocado or cilantro|for serving|opt
+Cook rice: Cook the rice, about 15 min plus 5 min rest. Or use microwave rice.
+Cook chicken: Cut into bites. Heat half the oil and cook with half the seasoning 5 to 7 min, until 165°F. Set aside.
+Cook veggies: Add the rest of the oil and the sliced peppers and onion. Cook 5 to 7 min.
+Add beans: Add the beans and the rest of the seasoning. Cook 2 min.
+Combine: Stir in the rice and chicken.
+Melt cheese: Top with cheese and cover 2 to 3 min.
+Pack: Divide into 4 containers.
+@h014 t=25 p=5 eq=Pot, large skillet
+x: 7 salt and pepper|to taste|-
+x: 8 Italian seasoning|to taste|opt
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Save 1/2 cup pasta water, then drain.
+Cook chicken: Cut into bites. Heat the oil, season and cook 5 to 7 min, until 165°F. Set aside.
+Cook tomatoes: Same pan, 4 to 5 min, pressing a few to burst. Add the spinach to wilt.
+Make it creamy: Turn the heat all the way down. Stir in the yogurt, parmesan and a splash of pasta water.
+Combine: Add the pasta and chicken and toss.
+Pack: Divide into 4 containers.
+tip: Don't let it boil once the yogurt is in.
+@h015 t=35 p=5 eq=Large skillet with lid
+x: 6 salt and pepper|to taste|-
+x: 7 Italian seasoning|to taste|opt
+Cook potatoes: Cut into 1/2-inch pieces. Skillet with a little of the oil and salt, covered, medium, 10 to 12 min.
+Add chicken: Cut into bites. Add with the rest of the oil and seasoning. Cook 5 to 7 min, until 165°F.
+Add tomatoes: Cook 3 to 4 min, until they soften.
+Add spinach: Stir in until wilted.
+Melt cheese: Top with mozzarella and cover 2 to 3 min.
+Pack: Divide into 4 containers.
+tip: Shortcut: use precooked baby potatoes.
+@h016 t=40 p=15 eq=Sheet pan, large skillet, 2 shallow bowls
+g: Schnitzel 0-7
+g: Potatoes and beans 8-11
+g: Dill sauce 12-17
+x: 6 salt and pepper|to taste|-
+x: 11 salt and pepper|to taste|-
+x: 17 salt and pepper|to taste|-
+Heat oven: 425°F.
+Roast potatoes: Toss with the oil, salt and pepper. Roast cut side down 20 min. Add the green beans and roast 10 to 12 min more.
+Pound pork: Between plastic wrap to 1/4 to 1/2 inch thick.
+Bread: Mix the panko, parmesan and seasonings. Dip each chop in beaten egg, then the crumbs.
+Fry: Heat the oil, medium-high. Cook 2 to 3 min per side, until golden and 145°F.
+Make sauce: Stir the yogurt, dill, lemon juice, Dijon, garlic, salt and pepper.
+Pack: Divide the pork, potatoes and beans into 4 containers. Spoon the sauce over the pork.
+tip: Squeeze fresh lemon over the schnitzel right before eating.
+@h017 t=30 p=10 eq=Large skillet, steamer basket
+g: Chicken 0-4
+g: Skillet 5-8
+g: Sauce 9-14
+x: 4 salt and pepper|to taste|-
+x: 14 salt and pepper|to taste|-
+Par-cook potatoes: Microwave with a splash of water 5 to 6 min.
+Cook chicken: Heat the oil, season and cook 5 to 7 min, until 165°F. Set aside.
+Cook veggies: Same pan. Cook the onion 3 min, then the broccoli and potatoes 5 to 6 min.
+Start sauce: Add the garlic 30 sec. Pour in the broth and Dijon and simmer 2 to 3 min.
+Make it creamy: Turn to low. Stir in the yogurt and parmesan.
+Finish: Return the chicken and simmer on low 1 to 2 min. Steam the green beans 5 to 6 min.
+Pack: Divide into 4 containers.
+tip: Don't let it boil once the yogurt is in.
+@h018 t=40 p=10 eq=Ovenproof skillet, pot, blender, baking dish
+x: 3 salt and pepper|to taste|-
+Heat oven: 400°F.
+Sear chicken: Season. Ovenproof skillet with the oil, 2 to 3 min per side. Move to the oven 8 to 12 min, until 165°F.
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Make sauce: Blend the cottage cheese and parmesan until smooth. Warm the marinara and stir it in. Wilt the spinach.
+Assemble: Toss the pasta in the sauce. Slice the chicken over the top and add the mozzarella.
+Bake: 8 to 10 min, until bubbly.
+Pack: Divide into 4 containers.
+@h019 t=30 p=10 eq=Large skillet, saucepan with lid
+x: 1 cooked white rice|about 3 cups cooked total|-
+x: 9 salt and pepper|to taste|-
+x: 13 salt|pinch|-
+x: 14 shredded lettuce|for topping|opt
+x: 15 tomatoes|diced, for topping|opt
+x: 16 cilantro|for topping|opt
+x: 17 avocado|for topping|opt
+g: Beef 0-9
+g: Lime crema 10-13
+g: Toppings 14-17
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Brown beef: Large skillet, medium-high. Cook 6 to 8 min, until no pink remains (160°F).
+Add veggies: Add the onion and pepper. Cook 4 to 5 min.
+Season: Stir in the spices, then the beans. Cook 2 to 3 min.
+Make crema: Stir the yogurt, lime juice, salsa and salt.
+Pack: Divide the rice and beef into 4 containers. Pack the crema and toppings separately.
+@h020 t=25 p=5 eq=Pot, large skillet, steamer basket
+Boil pasta: Chickpea pasta cooks fast, 7 to 9 min. Drain.
+Cook shrimp: Heat the oil. Cook the garlic 30 sec, then the shrimp 2 to 3 min, until pink. Set aside.
+Make sauce: Add the broth and tomatoes. Turn to low and stir in the yogurt and parmesan.
+Combine: Add the spinach, pasta, shrimp and lemon juice. Toss until wilted.
+Steam beans: 5 to 6 min.
+Pack: Divide into 4 containers.
+tip: Keep the heat low once the yogurt is in so it doesn't separate.
+store: Fridge up to 3 days; eat these first. Reheat gently.
+@h021 t=40 p=15 eq=Large skillet, baking dish, steamer basket
+x: 8 cumin, garlic powder and paprika|to taste|-
+Heat oven: 375°F.
+Cook filling: Skillet with a little oil. Cook the chicken, sliced peppers and onion with the spices 7 to 8 min, until the chicken reads 165°F.
+Layer: In a baking dish, layer tortillas, chicken mixture, beans and cheese. Repeat.
+Bake: About 20 min, until bubbly.
+Steam beans: 5 to 6 min.
+Pack: Cut into 4 portions. Pack the yogurt and salsa separately.
+@h022 t=40 p=10 eq=Sheet pan
+x: 5 lemon|for squeezing|-
+x: 6 garlic, Italian seasoning, salt and pepper|to taste|-
+Heat oven: 425°F.
+Roast potatoes: Halve and toss with half the oil. Roast 20 min.
+Add salmon: Add the salmon, shrimp and green beans. Top the salmon with parmesan, garlic and seasoning. Drizzle with the rest of the oil.
+Roast: 12 to 15 min, until the salmon flakes and reads 145°F.
+Pack: Squeeze lemon over everything. Divide into 4 containers.
+store: Fridge up to 3 days; eat these first. Microwave at half power.

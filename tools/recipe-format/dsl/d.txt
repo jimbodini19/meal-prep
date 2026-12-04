@@ -1,0 +1,211 @@
+@sb021 t=25 p=5 eq=Skillet
+Brown beef: Skillet, medium-high. Cook with the taco seasoning and a splash of water 6 to 8 min, until no pink remains (160°F).
+Warm fillings: Heat the refried beans and rice.
+Roll: Layer the beans, rice, beef and cheese on the tortillas and roll tight.
+Toast: Seam side down in a skillet, 3 min, then flip 1 min.
+Serve: Cut in half.
+@sb022 t=40 p=5 eq=Sheet pan
+Heat oven: 425°F.
+Roast potatoes: Toss with half the oil and the garlic powder. Roast 20 min.
+Add the rest: Toss the steak and broccoli with the rest of the oil, salt and pepper. Add to the pan.
+Roast: 8 to 10 min more, until the steak reads 135°F for medium.
+Serve: Divide between 2 plates.
+@sb023 t=35 p=10 eq=Large pot, strainer, bowl for soaking noodles
+Simmer broth: Simmer the broth with the halved onion, sliced ginger and star anise 20 min. Strain.
+Soak noodles: Cover with hot water until soft, 6 to 8 min. Drain and divide between 2 bowls.
+Add peas: Return the broth to a boil and add the peas for 3 min.
+Assemble: Lay the raw beef slices over the noodles. Ladle the boiling broth over to cook it.
+Serve: Top with bean sprouts and basil.
+tip: Freeze the steak 15 min first to slice it paper thin.
+@sb024 t=35 p=10 eq=Large deep skillet with lid, steamer basket
+Brown: Skillet, medium-high. Brown the meatballs, steak pieces and mushrooms 6 min.
+Simmer: Add the broth and noodles. Cover and simmer 10 min, until the meatballs reach 160°F.
+Finish: Off the heat, stir in the sour cream.
+Steam beans: 5 to 6 min.
+Serve: Divide between 2 plates.
+@sb025 t=30 p=10 eq=Sheet pan, steamer basket
+Heat oven: 400°F.
+Bake beef: Mix the beef with the oregano, garlic powder and salt. Press into a thin sheet on a lined pan. Bake 15 min, until 160°F.
+Steam beans: 5 to 6 min.
+Slice: Cut the beef into strips. Warm the pitas.
+Serve: Fill the pitas with beef, romaine, cucumber and tzatziki.
+@sb026 t=25 p=5 eq=Saucepan, sheet pan, steamer basket
+Heat broiler: Rack in the upper third.
+Make jus: Simmer the broth with the Worcestershire.
+Build: Dip the beef in the jus briefly, pile onto the rolls and top with Swiss.
+Broil: 2 min, until melted.
+Steam beans: 5 to 6 min.
+Serve: With cups of jus for dipping.
+@sb027 t=25 p=10 eq=Pot, wok or large skillet
+Boil noodles: Cook per the package. Drain.
+Sear beef: Hot wok with a little oil. Cook 1 to 2 min per side. Set aside.
+Stir-fry veggies: Cook the cabbage, carrots and broccoli 3 to 4 min.
+Toss: Add the noodles, beef, soy and oyster sauce. Toss 1 min.
+Serve: Divide between 2 bowls.
+@sb028 t=70 p=15 eq=Loaf pan or sheet pan
+Heat oven: 375°F.
+Mix: Combine the beef, breadcrumbs, egg and grated onion. Shape into a loaf.
+Glaze: Spread the ketchup on top.
+Bake: 55 min, with the carrots tossed in a little oil alongside, until the loaf reads 160°F.
+Rest: 10 min, then slice.
+Serve: Plate with the carrots.
+@sb029 t=30 p=10 eq=Saucepan with lid, cast iron skillet
+Cook rice: Cook the rice, about 15 min plus 5 min rest. Stir in the lime juice and cilantro.
+Sear steak: Hot skillet, 5 min per side for medium (135°F). Rest 5 min, then slice thin.
+Warm beans: Heat the black beans.
+Serve: Build bowls with rice, beans, steak, avocado and cheese.
+@sb030 t=60 p=10 eq=Large pot
+Brown beef: Large pot, medium-high. Brown on all sides, 5 min.
+Simmer: Add the chopped carrots, celery and onion, the broth and the barley. Simmer 45 min, until the beef and barley are tender.
+Serve: Ladle into bowls.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sb031 t=40 p=10 eq=Large pot, saucepan with lid
+Brown beef: Large pot, medium-high. Cook with the onion and seasoning 8 min, until no pink remains (160°F).
+Simmer: Add the passata and beans. Simmer 25 min.
+Cook rice: While the chili simmers, cook the rice, about 15 min plus 5 min rest.
+Pack: Divide the rice and chili into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sb032 t=40 p=10 eq=Large skillet, pot
+Soften veggies: Large skillet, medium. Cook the carrots and onion 6 min.
+Brown beef: Add the beef and cook 6 min, until no pink remains (160°F).
+Simmer: Add the passata and simmer 25 min.
+Boil pasta: Cook 2 min less than the box says. Drain.
+Pack: Toss with the sauce and parmesan. Divide into 4 containers.
+@sb033 t=30 p=5 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Sear beef: Hot skillet with a little oil. Cook in batches, 1 to 2 min per side.
+Glaze: Return all the beef and toss with the teriyaki.
+Steam broccoli: 4 to 5 min.
+Pack: Divide the rice, beef and broccoli into 4 containers.
+@sb034 t=60 p=15 eq=Two pots, large skillet, baking dish
+Heat oven: 400°F.
+Cook lentils: Simmer in water 20 min, until tender. Drain.
+Boil potatoes: Boil 15 min, until soft. Mash.
+Brown beef: Skillet, medium-high. Cook 8 min, until no pink remains (160°F).
+Simmer: Add the lentils, carrots, tomato paste and broth. Simmer 10 min.
+Bake: Spread in a baking dish, top with the mash and bake 20 min.
+Pack: Cut into 4 portions.
+@sb035 t=80 p=10 eq=Dutch oven
+Brown beef: Dutch oven, medium-high. Brown in batches, 4 to 5 min each.
+Simmer: Add the chopped carrots and onion, broth and barley. Simmer 60 min, until the beef is tender.
+Add beans: Stir in the beans for the last 10 min.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days, or freeze up to 3 months.
+@sb036 t=40 p=10 eq=Sheet pan, large skillet
+Heat oven: 425°F.
+Roast potatoes: Toss with a little oil and salt. Roast 25 min.
+Sear steak: Large skillet, medium-high. Cook the steak and onion with the paprika 5 to 6 min, until the steak reads 135°F.
+Add beans: Stir in the black beans to warm.
+Pack: Combine with the potatoes and divide into 4 containers.
+@sb037 t=45 p=10 eq=Saucepan with lid, skillet, baking dish
+Heat oven: 375°F.
+Cook rice: Cook the rice, about 15 min plus 5 min rest.
+Brown beef: Skillet, medium-high. Cook 8 min, until no pink remains (160°F).
+Layer: Layer the rice, beans, beef and salsa in a baking dish. Top with cheese.
+Bake: 20 min.
+Pack: Cut into 4 portions.
+@sb038 t=35 p=10 eq=Large skillet, pot
+Boil pasta: Cook 2 min less than the box says. Drain.
+Sear beef: Large skillet, medium-high. Cook in batches, 1 to 2 min per side. Set aside.
+Make sauce: Cook the mushrooms 6 min. Stir in the flour, then the broth.
+Simmer: Return the beef and simmer 5 min.
+Finish: Off the heat, stir in the yogurt. Toss with the pasta.
+Pack: Divide into 4 containers.
+tip: Keep the yogurt off the heat so it doesn't split.
+@sb039 t=40 p=15 eq=Large pot
+Make meatballs: Mix the beef, breadcrumbs and egg. Roll into small 1-inch balls.
+Brown: Large pot with a little oil. Brown on all sides, 5 min.
+Simmer: Add the broth and beans. Simmer 10 min.
+Add pasta: Stir in the pasta and cook 8 min. Add the peas for the last 3 min.
+Add spinach: Stir in until wilted.
+Pack: Divide into 4 containers.
+store: Fridge up to 4 days. The pasta soaks up broth, so add a splash when reheating.
+@sb040 t=30 p=10 eq=Large skillet, saucepan with lid
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min. Fold in the kidney beans.
+Brown beef: Large skillet, medium-high. Cook with the garlic 8 min, until no pink remains (160°F).
+Season: Add the soy and brown sugar. Simmer 2 min.
+Pack: Divide the rice, beef and carrots into 4 containers. No sesame.
+@sp001 t=40 p=10 eq=Pot, ovenproof skillet
+Heat oven: 425°F.
+Boil sweet potatoes: Boil 15 min, until soft. Mash with half the butter.
+Sear pork: Ovenproof skillet, medium-high. Brown on all sides, 5 min.
+Roast: Move the skillet to the oven. Roast 15 min, until 145°F. Rest 5 min.
+Cook apples: Same skillet. Cook the apples in the rest of the butter with the cider and thyme 5 min.
+Serve: Slice the pork and spoon the apples over. Mash on the side.
+@sp002 t=30 p=10 eq=Large skillet, steamer basket
+Crisp pork: Hot skillet with a little oil. Cook the shredded pork with the orange and lime juice 5 min, until crisp at the edges.
+Steam beans: 5 to 6 min.
+Warm tortillas: A few seconds per side in a dry pan.
+Serve: Fill the tortillas with pork, cabbage and cilantro. Top with yogurt.
+@sp003 t=30 p=10 eq=Large skillet
+Bread pork: Dip in beaten egg, then panko.
+Fry: Half the oil in a skillet, medium-high. Cook 3 min per side, until 145°F. Set aside.
+Cook beans: Add the rest of the oil and sauté the green beans 6 to 8 min.
+Serve: With lemon wedges.
+@sp004 t=35 p=10 eq=Large skillet, saucepan with lid, steamer basket
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Fry pork: Toss in cornstarch. Skillet with a thin layer of oil, medium-high. Cook 6 to 8 min, until crisp and 145°F.
+Make sauce: Simmer the pineapple juice, ketchup, vinegar and brown sugar 2 min.
+Toss: Add the pork and pineapple and toss to coat.
+Steam broccoli: 4 to 5 min.
+Serve: Over the rice with the broccoli.
+@sp005 t=35 p=10 eq=Pot, large skillet, steamer basket
+Boil potatoes: Boil 15 min, until soft. Mash.
+Sear chops: Skillet, medium-high. Cook 5 min per side, until 145°F. Set aside.
+Make sauce: Cook the mushrooms 5 min. Add the broth and cream and simmer until slightly thick.
+Finish: Return the chops to warm.
+Steam beans: 5 to 6 min.
+Serve: Plate the chops with sauce, mash and beans.
+@sp006 t=20 p=10 eq=Saucepan, skillet, steamer basket
+Cook extra pork: Season the extra pork pieces and cook in a skillet until 145°F. Shred or chop.
+Warm pork: Heat all the pork in the BBQ sauce.
+Make slaw: Toss the coleslaw mix with the dressing.
+Steam beans: 5 to 6 min.
+Serve: Pile pork and slaw on toasted buns. Beans on the side.
+@sp007 t=25 p=10 eq=Large skillet or wok
+Cook pork: Hot pan with a little oil. Cook 5 min, until 145°F.
+Scramble eggs: Push the pork aside and scramble the eggs.
+Stir-fry: Add the carrots, rice and lentils. Stir-fry 4 min.
+Season: Add the soy and green onions.
+Serve: Divide between 2 bowls.
+@sp008 t=35 p=10 eq=Large skillet with lid
+Brown meat: Skillet, medium-high. Brown the sausage and chicken pieces 6 min, until the chicken reads 165°F. Set aside.
+Cook potatoes: Add the potatoes, cover and cook 12 min.
+Add veggies: Add the onion, zucchini and green beans. Cook 6 min.
+Finish: Return the meat and add the Italian seasoning.
+Serve: Divide between 2 plates.
+@sp009 t=40 p=10 eq=Pot, large skillet
+Boil spaetzle: Cook per the package. Drain and toss with half the butter.
+Bread pork: Dip in beaten egg, then breadcrumbs.
+Fry: Melt the rest of the butter with a little oil. Cook 3 min per side, until 145°F.
+Serve: With spaetzle and lemon wedges.
+@sp010 t=25 p=10 eq=Pot, skillet, steamer basket
+Make broth: Simmer the broth and whisk in the miso.
+Sear pork: Hot skillet. Cook the slices 2 min per side, until 145°F.
+Cook noodles: Boil the ramen and bok choy per the package. Steam the broccoli 4 to 5 min.
+Serve: Divide the noodles and veggies between 2 bowls. Ladle in the broth and top with pork, a halved egg and green onion.
+@sp011 t=35 p=5 eq=Sheet pan, pot, steamer basket
+Heat oven: 425°F.
+Roast pork: Pat dry and rub with paprika, salt and pepper. Roast 20 to 25 min, until 145°F. Brush with half the BBQ sauce for the last 5 min.
+Make mac: Boil the elbows 7 to 8 min. Drain, return to low heat and stir in the milk and cheddar until creamy.
+Steam beans: 5 to 6 min.
+Serve: Rest the pork 5 min, slice, and drizzle with the rest of the sauce.
+@sp012 t=25 p=10 eq=Baking dish, foil, saucepan, blender
+Heat oven: 350°F.
+Build sliders: Split the rolls, layer in ham and Swiss, and brush the tops with Dijon.
+Bake: Cover with foil, 15 min.
+Make soup: Blend the white beans with a ladle of soup until smooth, then heat with the rest.
+Steam beans: 5 to 6 min.
+Serve: Sliders with the soup and beans.
+@sp013 t=35 p=15 eq=Skewers, sheet pan, saucepan with lid
+Marinate: Toss the pork with lemon juice, oregano and a little oil. Rest 15 min.
+Start rice: Rinse the rice and lentils and cook together, 15 to 18 min.
+Heat broiler: Rack 6 inches from the top.
+Broil: Thread onto skewers. Broil 10 min, turning once, until 145°F. Roast the green beans on the same pan.
+Serve: Plate with rice, cucumber, feta and tzatziki.
+@sp014 t=25 p=10 eq=Pot, wok or large skillet
+Boil noodles: Cook per the package. Drain.
+Sear pork: Hot wok with a little oil. Cook 3 to 4 min, until 145°F. Set aside.
+Stir-fry veggies: Cook the cabbage, sliced carrots and broccoli 3 to 4 min.
+Toss: Add the noodles, pork, soy and hoisin. Toss 1 min.
+Serve: Divide between 2 bowls.
