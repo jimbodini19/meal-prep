@@ -361,13 +361,18 @@ function loadFormatFix(){
   return fetch('seed/format-2026-12.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>(FORMAT_FIX=j)).catch(()=>null);
 }
 const FMT_FIELDS=['ingredients','steps','stepsDetail','tips','storage','equipment','minutes','prepMinutes','tags','notes','macrosPerServing'];
+function cleanDetail(st){
+  return String(st).replace(/[^.]*\b(?:than|unlike)\s+(?:regular|salmon|sweet potato(?:es)?|chicken|beef|pork|shrimp|cod)\b[^.]*\.\s*/gi,'').trim();
+}
 function applyFormatFix(push){
   const P=FORMAT_FIX&&FORMAT_FIX.patches; if(!P) return 0;
   const changed=[];
   state.recipes.forEach(r=>{
     const p=P[r.id]; if(!p || r.fmtRev===FORMAT_FIX.rev) return;
+    // Recipes that already had AI-detailed steps keep them as the "More detail" version.
+    const oldDetail=(!p.stepsDetail && r.stepsDetailed && Array.isArray(r.steps) && r.steps.length) ? r.steps.map(cleanDetail).filter(Boolean) : null;
     FMT_FIELDS.forEach(k=>{ if(p[k]!==undefined) r[k]=structuredClone(p[k]); });
-    if(!p.stepsDetail) delete r.stepsDetail;
+    if(!p.stepsDetail){ if(oldDetail&&oldDetail.length) r.stepsDetail=oldDetail; else if(!r.stepsDetail||r.fmtRev===undefined) delete r.stepsDetail; }
     delete r.stepsShort; delete r.stepsDetailed;
     r.fmtRev=FORMAT_FIX.rev; changed.push(r);
     if(state.cookDone) state.cookDone[r.id]=[];
@@ -428,7 +433,7 @@ function drawTimers(){
   el.style.display=TIMERS.length?'flex':'none';
 }
 setInterval(()=>{ if(TIMERS.length) drawTimers(); },1000);
-function bulkUpHtml(r){ return r.bulkUp?`<div class="bulk"><strong>💪 Bigger portion for Jimmy</strong><span>${esc(r.bulkUp.replace(/^Bigger portion for Jimmy:\s*/,''))}</span></div>`:''; }
+function bulkUpHtml(r){ return r.bulkUp?`<div class="bulk"><strong>💪 Bigger portion for Jimmy</strong><span>${esc(r.bulkUp.replace(/^Bigger portion for Jimmy:\s*/,'').replace(/^./,c=>c.toUpperCase()))}</span></div>`:''; }
 function mergeSeeds(push){
   const added=[];
   [...SEED_RECIPES, ...(HOUSE_SEEDS||[])].forEach(sr=>{
@@ -480,7 +485,7 @@ function meetsFloor(r){ const m=r.macrosPerServing||{}; return (m.protein_g||0)>
 function currentPlan(){ return state.plans.find(p=>p.weekOf===state.week); }
 
 /* ================= SYNC ================= */
-const APP_VERSION='6.0';
+const APP_VERSION='6.1';
 let toastTimer=null;
 function toast(msg, actionLabel, action){
   const el=document.getElementById('toast'); el.textContent=msg;
